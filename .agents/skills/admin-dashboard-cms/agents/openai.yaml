@@ -1,0 +1,6 @@
+interface:
+  display_name: "Türkçe yönetim paneli ve CMS"
+  short_description: "Kodsuz içerik yönetimi akışlarını tasarla"
+  default_prompt: "$admin-dashboard-cms ile kodsuz içerik yönetimi akışlarını tasarla. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

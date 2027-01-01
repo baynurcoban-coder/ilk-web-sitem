@@ -1,0 +1,6 @@
+interface:
+  display_name: "Backend ve veritabanı mimarisi"
+  short_description: "API ve veri modeli seçeneklerini kıyasla"
+  default_prompt: "$backend-database-architecture ile apı ve veri modeli seçeneklerini kıyasla. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

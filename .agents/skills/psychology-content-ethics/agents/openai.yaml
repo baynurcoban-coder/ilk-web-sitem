@@ -1,0 +1,6 @@
+interface:
+  display_name: "Psikoloji içeriği ve meslek etiği"
+  short_description: "Mesleki beyanları ve metinleri değerlendir"
+  default_prompt: "$psychology-content-ethics ile mesleki beyanları ve metinleri değerlendir. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

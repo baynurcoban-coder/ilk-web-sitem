@@ -1,0 +1,6 @@
+interface:
+  display_name: "Arayüz ve kullanıcı deneyimi"
+  short_description: "Mobil düzeni ve marka tutarlılığını incele"
+  default_prompt: "$ui-ux-design ile mobil düzeni ve marka tutarlılığını incele. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

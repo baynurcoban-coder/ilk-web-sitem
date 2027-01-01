@@ -1,0 +1,6 @@
+interface:
+  display_name: "Teknik SEO"
+  short_description: "Sayfa başlıkları ve indekslemeyi denetle"
+  default_prompt: "$technical-seo ile sayfa başlıkları ve indekslemeyi denetle. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

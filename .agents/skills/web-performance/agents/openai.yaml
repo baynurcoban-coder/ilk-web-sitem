@@ -1,0 +1,6 @@
+interface:
+  display_name: "Web performansı"
+  short_description: "Yükleme darboğazlarını ölç ve karşılaştır"
+  default_prompt: "$web-performance ile yükleme darboğazlarını ölç ve karşılaştır. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

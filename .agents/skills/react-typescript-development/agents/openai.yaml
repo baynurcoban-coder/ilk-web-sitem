@@ -1,0 +1,6 @@
+interface:
+  display_name: "React ve TypeScript geliştirme"
+  short_description: "Bileşen ve tür değişikliklerini planla"
+  default_prompt: "$react-typescript-development ile bileşen ve tür değişikliklerini planla. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true
