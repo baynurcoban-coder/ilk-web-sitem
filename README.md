@@ -1,6 +1,6 @@
 # Psikolog Aynur Çoban
 
-Türkçe tanıtım sitesi. React, TypeScript, Vite ve Tailwind CSS kullanır. Sunucu uygulaması, randevu kaydı, form ve izleme kodu içermez. Randevu bağlantıları iletişim açıklamasına gider.
+Türkçe tanıtım sitesi. React, TypeScript, Vite ve Tailwind CSS kullanır. Sunucu uygulaması, randevu kaydı, form ve izleme kodu içermez. İletişim bağlantıları bilgilendirme sayfasına gider.
 
 ## Bilgisayarda çalıştırma
 
@@ -14,12 +14,12 @@ Node.js 24 ve npm kurulu olmalı. Proje klasöründe terminal açın.
 
 ## Dosyalar
 
-- src/main.tsx içinde ortak menü, altbilgi, konu kartları, açılır sorular ve sayfa içerikleri bulunur. Kişisel alanları profile, çalışma konularını topics, yazıları posts üzerinden düzenleyin.
+- src/main.tsx içinde ortak menü, altbilgi, konu kartları, açılır sorular ve sayfa içerikleri bulunur. src/content.json içinde profile, education (profile altında), contact, topics, posts ve questions alanlarını düzenleyin. Yalnızca herkese açık, onaylı bilgiler girin. Boş eğitim, telefon ve e-posta alanları gösterilmez.
 - src/pages.json sayfa yollarını, başlıkları ve arama açıklamalarını içerir. Dizinin sırası menü ve sayfa eşleşmelerinde kullanılır.
 - src/style.css görünümü ve ekran boyutlarına uyumu belirler.
 - public/vadi.webp özgün manzara çizimidir. Manrope ve Lora paketlerden yerel olarak yüklenir.
 - routes.mjs derlemeden sonra her adres için ayrı HTML başlığı ve açıklaması yazar. Sayfa gövdesi tarayıcıda JavaScript ile görüntülenir.
-- test.mjs sekiz sayfayı dört genişlikte kontrol eder. Mobil menüyü, randevu bağlantısını ve klavye ile soru açmayı dener.
+- test.mjs sekiz sayfayı dört genişlikte kontrol eder. Mobil menüyü, iletişim bağlantısını, görselleri, blog geçişini ve klavye ile soru açmayı dener.
 
 ## Yayın öncesi
 

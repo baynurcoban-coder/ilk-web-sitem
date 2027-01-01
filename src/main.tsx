@@ -1,9 +1,9 @@
 import { createRoot } from "react-dom/client";
-import { useState } from "react";
+import { createElement, useState } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
-  CalendarDays,
+  Mail,
   Menu,
   X,
   Waves,
@@ -22,85 +22,67 @@ const current = pages.findIndex(
   ([path]) => path === location.pathname.split("/")[1].replace(/\.html$/, ""),
 );
 const link = (i: number) => "/" + pages[i][0];
-const profile = {
-  education: "Eğitim bilgileri yakında eklenecek.",
-  contact: "İletişim bilgileri henüz yayımlanmadı.",
-};
-const topics = [
-  {
-    icon: Waves,
-    title: "Kaygı ve Stres",
-    body: "Günlük yaşamda baskı hissettiğiniz anları, bedeninizdeki işaretleri ve kaygıya eşlik eden düşünceleri birlikte inceleyebiliriz.",
-  },
-  {
-    icon: HeartHandshake,
-    title: "İlişkiler ve İletişim",
-    body: "Yakın ilişkilerde tekrarlayan çatışmaları, ihtiyaçlarınızı ifade etmeyi ve kişisel sınırlarınızı konuşabiliriz.",
-  },
-  {
-    icon: Sprout,
-    title: "Öz Değer ve Özgüven",
-    body: "Kendinizi başkalarıyla kıyasladığınız anlarda iç sesinizin size nasıl yaklaştığını ve seçimlerinizi nasıl etkilediğini araştırabiliriz.",
-  },
-];
-const questions = [
-  [
-    "İlk görüşmede ne konuşulur?",
-    "Sizi görüşmeye getiren konuyu ve beklentilerinizi anlatabilirsiniz. Nereden başlayacağınızı bilmiyorsanız bunu paylaşmanız da yeterli.",
-  ],
-  [
-    "Online görüşme için neye ihtiyacım var?",
-    "Kamerası ve mikrofonu çalışan bir cihaz, güvenilir bir internet bağlantısı ve konuşmanızı başkalarının duyamayacağı bir ortam hazırlayın.",
-  ],
-  [
-    "Kaç görüşme gerekir?",
-    "Süreç kişisel ihtiyaçlara göre değişir. Görüşmelerin sıklığını ve hedeflerinizi ilk görüşmede konuşabilirsiniz.",
-  ],
-  [
-    "Ücret ve randevu bilgilerine nasıl ulaşabilirim?",
-    "Ücret bilgileri henüz yayımlanmadı. Şu anda bu site üzerinden randevu alınamıyor.",
-  ],
-];
-const posts = [
-  [
-    "Bir duyguyu adlandırmak",
-    "“Kötü hissediyorum” dediğiniz bir anı düşünün. O anı biraz daha yakından tarif etseniz hangi kelimeleri seçerdiniz? Hayal kırıklığı, öfke ve endişe bazen bir arada bulunabilir.",
-    "Örneğin bir arkadaşınız buluşmayı iptal ettiğinde hem üzülmüş hem de rahatlamış olabilirsiniz. Birini seçmek zorunda değilsiniz. Her iki duygunun da size hangi ihtiyacınızı hatırlattığını düşünebilirsiniz.",
-  ],
-  [
-    "Yanıt vermeden önce zaman istemek",
-    "Bir davet geldiğinde takviminize bakmadan evet dediğiniz oluyor mu? Bazen karşımızdakini bekletmemek için kendi ihtiyacımızı düşünmeden yanıt veririz.",
-    "“Planıma bakıp akşam sana dönebilir miyim?” gibi bir cümle size düşünme alanı açabilir. Bu arada hem zamanınızı hem enerjinizi değerlendirebilir, ardından söz verdiğiniz zamanda yanıtınızı paylaşabilirsiniz.",
-  ],
-];
+import content from "./content.json";
+const { profile, topics, questions, posts, contact } = content;
+const icons: Record<string, typeof Waves> = { Waves, HeartHandshake, Sprout };
 function Brand() {
   return (
-    <a href="/" className="flex items-center gap-2 shrink-0">
-      <svg
-        width="44"
-        height="52"
-        viewBox="0 0 50 56"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        aria-hidden="true"
-      >
-        <path d="M10 52Q29 35 32 10M24 34Q8 34 6 15Q21 20 24 34ZM28 26Q40 12 47 16Q43 28 28 26ZM31 17Q22 9 34 2Q36 9 31 17ZM16 44Q24 33 41 36Q31 47 16 44Z" />
-      </svg>
-      <span className="text-center">
-        <small className="block tracking-[.32em] text-[10px] font-bold">
-          PSİKOLOG
-        </small>
-        <span className="serif text-2xl">Aynur Çoban</span>
-      </span>
+    <a href="/" aria-label={profile.name + " ana sayfa"}>
+      <img
+        className="signature"
+        width="1267"
+        height="405"
+        src="/imza.png"
+        alt={profile.name}
+      />
     </a>
   );
 }
-function Appointment() {
+function Intro() {
+  const home = current === 0;
+  return (
+    <section className="intro">
+      <img
+        src="/aynur-480.webp"
+        srcSet="/aynur-480.webp 480w, /aynur-960.webp 960w"
+        sizes="(max-width: 700px) 80vw, 380px"
+        width="960"
+        height="960"
+        alt={profile.role + " " + profile.name}
+      />
+      <div>
+        <span className="label">{profile.role}</span>
+        <h2>
+          Merhaba, ben <em>{profile.name}.</em>
+        </h2>
+        <p>{profile.intro}</p>
+        {!home && (
+          <>
+            <p>{profile.bio}</p>
+            {profile.education.length > 0 && (
+              <>
+                <h3>Eğitimler</h3>
+                <ul>
+                  {profile.education.map((item: string) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </>
+        )}
+        <a className="more" href={link(home ? 1 : 5)}>
+          {home ? "Hakkımda" : "Sıkça sorulan sorular"} <ArrowRight size={18} />
+        </a>
+      </div>
+    </section>
+  );
+}
+function ContactLink() {
   return (
     <a className="button" href={link(6)}>
-      <CalendarDays size={18} />
-      Randevu Al
+      <Mail size={18} />
+      İletişim
     </a>
   );
 }
@@ -115,7 +97,7 @@ function Header() {
         }
       }}
     >
-      <div className="wrap flex justify-between items-center py-5">
+      <div className="wrap flex justify-between items-center py-3">
         <Brand />
         <button
           id="toggle"
@@ -131,7 +113,7 @@ function Header() {
           id="nav"
           className={(open ? "flex" : "hidden") + " xl:flex items-center gap-6"}
         >
-          {pages.slice(0, 7).map(([, title], i) => (
+          {pages.slice(0, 6).map(([, title], i) => (
             <a
               key={title}
               href={link(i)}
@@ -140,7 +122,7 @@ function Header() {
               {i === 5 ? "SSS" : title}
             </a>
           ))}
-          <Appointment />
+          <ContactLink />
         </nav>
       </div>
     </header>
@@ -149,9 +131,9 @@ function Header() {
 function Topics() {
   return (
     <div className="grid md:grid-cols-3 gap-5">
-      {topics.map(({ icon: Icon, title, body }, i) => (
+      {topics.map(({ icon, title, body }, i) => (
         <article key={title} id={"alan-" + i} className="rounded-3xl p-7">
-          <Icon size={38} strokeWidth={1.4} />
+          {createElement(icons[icon] ?? Waves, { size: 38, strokeWidth: 1.4 })}
           <h3>{title}</h3>
           <p>{body}</p>
           {current === 0 && (
@@ -168,8 +150,13 @@ function Topics() {
 function Rows({ items }: { items: string[][] }) {
   return (
     <>
-      {items.map(([title, ...body]) => (
-        <details key={title} className="border-b border-green-900/20 py-5">
+      {items.map(([title, ...body], i) => (
+        <details
+          id={current === 4 ? "yazi-" + i : undefined}
+          open={current === 4 && location.hash === "#yazi-" + i}
+          key={title}
+          className="border-b border-green-900/20 py-5"
+        >
           <summary className="flex justify-between gap-4 cursor-pointer font-semibold">
             {title}
             <Plus className="shrink-0" />
@@ -189,7 +176,9 @@ function Home() {
     <>
       <section className="hero">
         <div className="wrap">
-          <div className="label">Psikolog Aynur Çoban</div>
+          <div className="label">
+            {profile.role} {profile.name}
+          </div>
           <h1>
             Kendinize bir
             <br />
@@ -200,14 +189,17 @@ function Home() {
             konuşmak için ilk adımı kendi hızınızda atın.
           </p>
           <div className="flex gap-4 flex-wrap mt-8">
-            <Appointment />
+            <ContactLink />
             <a className="button outline-btn" href={link(3)}>
               Online Terapi <ArrowRight size={18} />
             </a>
           </div>
         </div>
       </section>
-      <section className="wrap py-16">
+      <div className="wrap">
+        <Intro />
+      </div>
+      <section className="wrap py-16 border-t border-green-900/15">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <h2>Çalışma Alanlarım</h2>
           <a className="more" href={link(2)}>
@@ -216,9 +208,61 @@ function Home() {
         </div>
         <Topics />
       </section>
-      <section className="wrap pb-20">
+      <section className="process">
+        <div className="wrap split">
+          <div>
+            <span className="label">Online görüşme</span>
+            <h2>İlk görüşmeye hazırlanırken</h2>
+            <a className="more" href={link(3)}>
+              Süreci inceleyin <ArrowRight size={18} />
+            </a>
+          </div>
+          <ol>
+            {[
+              "Rahatça konuşabileceğiniz özel bir alan seçin.",
+              "Kameranızı, kulaklığınızı ve bağlantınızı deneyin.",
+              "İlk görüşmede sormak istediklerinizi not edin.",
+            ].map((step, i) => (
+              <li key={step}>
+                <em>0{i + 1}</em>
+                {step}
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+      <section className="wrap py-16">
+        <div className="flex items-center justify-between mb-8">
+          <h2>Blog</h2>
+          <a className="more" href={link(4)}>
+            Tüm yazılar <ArrowRight size={18} />
+          </a>
+        </div>
+        <div className="grid md:grid-cols-2 gap-8">
+          {posts.slice(0, 2).map(([title, lead], i) => (
+            <a className="reading" key={title} href={link(4) + "#yazi-" + i}>
+              <h3>
+                {title} <ArrowUpRight size={22} />
+              </h3>
+              <p>{lead}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+      <section className="wrap split py-16 border-t border-green-900/15">
         <h2>Sıkça Sorulan Sorular</h2>
-        <Rows items={questions} />
+        <div>
+          <Rows items={questions} />
+        </div>
+      </section>
+      <section className="wrap contact">
+        <div>
+          <h2>İletişim</h2>
+          <p>{contact.notice}</p>
+        </div>
+        <a className="button" href={link(6)}>
+          İletişim bilgileri <ArrowRight size={18} />
+        </a>
       </section>
     </>
   );
@@ -226,20 +270,7 @@ function Home() {
 function Content() {
   switch (current) {
     case 1:
-      return (
-        <>
-          <h2>Merhaba, ben Aynur Çoban.</h2>
-          <p>
-            Psikoloğum. Burada online görüşmelerin nasıl ilerleyebileceğini ve
-            hangi konuları birlikte ele alabileceğimizi anlatıyorum. Başlamak
-            için aklınızdaki sorulara göz atabilirsiniz.
-          </p>
-          <p>{profile.education}</p>
-          <a className="more" href={link(5)}>
-            Sıkça sorulan sorular <ArrowRight />
-          </a>
-        </>
-      );
+      return <Intro />;
     case 2:
       return (
         <>
@@ -270,7 +301,7 @@ function Content() {
             ücretleri konuşabilirsiniz. Anlatmaya hazır olmadığınız konuları
             sonraya bırakabilirsiniz.
           </p>
-          <Appointment />
+          <ContactLink />
         </>
       );
     case 4:
@@ -289,10 +320,17 @@ function Content() {
       return (
         <>
           <h2>Randevu ve iletişim</h2>
-          <p>
-            Bu bölüm hazırlık aşamasında. Şu anda randevu veya mesaj kabul
-            edilmiyor. {profile.contact}
-          </p>
+          <p>{contact.notice}</p>
+          {contact.phone && (
+            <p>
+              <a href={"tel:" + contact.phone}>{contact.phone}</a>
+            </p>
+          )}
+          {contact.email && (
+            <p>
+              <a href={"mailto:" + contact.email}>{contact.email}</a>
+            </p>
+          )}
           <a className="more" href={link(3)}>
             <Video /> Online görüşmeye hazırlık
           </a>
@@ -348,7 +386,8 @@ function App() {
             </div>
             <section
               className={
-                "wrap content py-16 " + (current === 2 ? "" : "narrow")
+                "wrap content py-16 " +
+                (current === 2 || current === 1 ? "" : "narrow")
               }
             >
               <Content />

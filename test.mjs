@@ -1,11 +1,12 @@
-import { chromium } from "playwright";
+import { chromium, firefox } from "playwright";
 import assert from "node:assert/strict";
 import pages from "./src/pages.json" with { type: "json" };
-const browser = await chromium.launch({
-  executablePath: process.env.CHROME_PATH,
+const engine = process.env.BROWSER === "firefox" ? firefox : chromium;
+const browser = await engine.launch({
+  executablePath: engine === chromium ? process.env.CHROME_PATH : undefined,
 });
 try {
-  const tab = await browser.newPage({ baseURL: "http://localhost:4173" });
+  const tab = await browser.newPage({ baseURL: "http://127.0.0.1:4173" });
   const errors = [];
   tab.on("pageerror", (e) => errors.push(e));
   for (const width of [1440, 768, 375, 320]) {
@@ -27,6 +28,17 @@ try {
         path + " " + width,
       );
       if (!path) {
+        assert.equal(await tab.locator(".hero + div .intro img").count(), 1);
+        assert.ok(
+          await tab.evaluate(async () => {
+            await Promise.all([...document.images].map((img) => img.decode()));
+            return [...document.images].every((img) => img.naturalWidth > 0);
+          }),
+        );
+        assert.equal(await tab.locator(".reading").count(), 2);
+        await tab.locator(".reading").first().click();
+        await tab.waitForSelector("details[open]");
+        await tab.goto("/");
         if (process.env.SHOTS)
           await tab.screenshot({ path: "/tmp/" + width + ".png" });
         if (width < 1280) {

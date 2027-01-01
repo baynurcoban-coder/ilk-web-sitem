@@ -1,0 +1,61 @@
+{
+  "profile": {
+    "name": "Aynur Çoban",
+    "role": "Psikolog",
+    "intro": "Bir görüşmeye nereden başlayacağınızı bilmeden de gelebilirsiniz. Son günlerde aklınıza takılan bir düşünce, tekrarlanan bir konuşma ya da adını koyamadığınız bir duygu başlangıç olabilir.",
+    "bio": "Bu sayfalarda görüşmelerin nasıl ilerleyebileceğini ve hangi konuları birlikte ele alabileceğimizi anlatıyorum. İlk görüşme öncesinde merak ettiklerinizi sıkça sorulan sorularda bulabilirsiniz.",
+    "education": []
+  },
+  "contact": {
+    "notice": "Şu anda bu site üzerinden randevu veya mesaj kabul edilmiyor.",
+    "phone": "",
+    "email": ""
+  },
+  "topics": [
+    {
+      "icon": "Waves",
+      "title": "Kaygı ve Stres",
+      "body": "Günlük yaşamda baskı hissettiğiniz anları, bedeninizdeki işaretleri ve kaygıya eşlik eden düşünceleri birlikte inceleyebiliriz."
+    },
+    {
+      "icon": "HeartHandshake",
+      "title": "İlişkiler ve İletişim",
+      "body": "Yakın ilişkilerde tekrarlayan çatışmaları, ihtiyaçlarınızı ifade etmeyi ve kişisel sınırlarınızı konuşabiliriz."
+    },
+    {
+      "icon": "Sprout",
+      "title": "Öz Değer ve Özgüven",
+      "body": "Kendinizi başkalarıyla kıyasladığınız anlarda iç sesinizin size nasıl yaklaştığını ve seçimlerinizi nasıl etkilediğini araştırabiliriz."
+    }
+  ],
+  "questions": [
+    [
+      "İlk görüşmede ne konuşulur?",
+      "Sizi görüşmeye getiren konuyu ve beklentilerinizi anlatabilirsiniz. Nereden başlayacağınızı bilmiyorsanız bunu paylaşmanız da yeterli."
+    ],
+    [
+      "Online görüşme için neye ihtiyacım var?",
+      "Kamerası ve mikrofonu çalışan bir cihaz, güvenilir bir internet bağlantısı ve konuşmanızı başkalarının duyamayacağı bir ortam hazırlayın."
+    ],
+    [
+      "Kaç görüşme gerekir?",
+      "Süreç kişisel ihtiyaçlara göre değişir. Görüşmelerin sıklığını ve hedeflerinizi ilk görüşmede konuşabilirsiniz."
+    ],
+    [
+      "Ücret ve randevu bilgilerine nasıl ulaşabilirim?",
+      "Ücret bilgileri henüz yayımlanmadı. Şu anda bu site üzerinden randevu alınamıyor."
+    ]
+  ],
+  "posts": [
+    [
+      "Bir duyguyu adlandırmak",
+      "“Kötü hissediyorum” dediğiniz bir anı düşünün. O anı biraz daha yakından tarif etseniz hangi kelimeleri seçerdiniz? Hayal kırıklığı, öfke ve endişe bazen bir arada bulunabilir.",
+      "Örneğin bir arkadaşınız buluşmayı iptal ettiğinde hem üzülmüş hem de rahatlamış olabilirsiniz. Birini seçmek zorunda değilsiniz. Her iki duygunun da size hangi ihtiyacınızı hatırlattığını düşünebilirsiniz."
+    ],
+    [
+      "Yanıt vermeden önce zaman istemek",
+      "Bir davet geldiğinde takviminize bakmadan evet dediğiniz oluyor mu? Bazen karşımızdakini bekletmemek için kendi ihtiyacımızı düşünmeden yanıt veririz.",
+      "“Planıma bakıp akşam sana dönebilir miyim?” gibi bir cümle size düşünme alanı açabilir. Bu arada hem zamanınızı hem enerjinizi değerlendirebilir, ardından söz verdiğiniz zamanda yanıtınızı paylaşabilirsiniz."
+    ]
+  ]
+}
