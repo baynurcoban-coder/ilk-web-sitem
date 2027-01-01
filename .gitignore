@@ -1,3 +1,12 @@
 node_modules/
 dist/
 .env*
+
+# Test reports and local browser state
+/test-results/
+/playwright-report/
+/blob-report/
+/reports/
+/playwright/.cache/
+/.playwright/
+*.trace.zip
