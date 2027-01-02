@@ -50,6 +50,14 @@ try {
         await tab.click(".hero .button");
         await tab.waitForURL("**/iletisim", { timeout: 3000 });
       }
+      if (["gizlilik-kvkk", "kvkk-aydinlatma", "cerez-politikasi"].includes(path)) {
+        assert.equal(await tab.locator(".legal-policy").count(), 1);
+        assert.equal(await tab.locator(".legal-draft-status").count(), 1);
+        assert.ok(await tab.locator(".legal-policy section").count() >= 4);
+        assert.equal(await tab.locator(".legal-policy form").count(), 0);
+        assert.equal(await tab.locator("footer a[href='/kvkk-aydinlatma']").count(), 1);
+        assert.equal(await tab.locator("footer a[href='/cerez-politikasi']").count(), 1);
+      }
       if (path === "iletisim") {
         assert.equal(await tab.locator(".contact-channel").count(), 3);
         assert.equal(await tab.locator("a[href='https://wa.me/905438561248']").count(), 1);
