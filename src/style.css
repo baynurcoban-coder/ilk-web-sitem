@@ -341,3 +341,32 @@ details[open] svg {
   font-size: 14px;
 }
 .working-areas article:target { outline: 3px solid #304b40; outline-offset: 5px; }
+
+/* Psikoloji Konuları: konu kütüphanesi ve alt kategori sayfaları */
+.psychology-topics, .psychology-category { width: 100%; }
+.topics-lead { max-width: 75ch; margin-bottom: 36px; font-size: clamp(16px, 1.7vw, 19px); }
+.topic-category-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.topic-category-card {
+  display: flex; flex-direction: column; min-width: 0;
+  background: #f7faf9; border: 1px solid #bacbbe;
+  color: #304b40; padding: clamp(22px, 2.5vw, 34px);
+  border-radius: 22px; text-decoration: none;
+  transition: transform .2s ease, border-color .2s ease;
+}
+.topic-category-card:nth-child(3n + 2) { background: #d7e9ef; }
+.topic-category-card:nth-child(3n) { background: #e5ede6; }
+.topic-category-card:hover, .topic-category-card:focus-visible { border-color: #304b40; text-decoration: none; transform: translateY(-2px); }
+.topic-category-label { font-size: 10px; font-weight: 700; letter-spacing: .15em; color: #52665a; }
+.topic-category-card h2 { margin: 18px 0 14px; font-size: clamp(23px, 2.2vw, 30px); line-height: 1.22; }
+.topic-category-card p { font-size: 15px; line-height: 1.65; }
+.topic-category-link { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 22px; font-size: 14px; font-weight: 700; }
+.psychology-category { max-width: 850px; margin-inline: auto; }
+.psychology-category .back-arrow { transform: rotate(180deg); }
+.psychology-category .topics-lead { margin: 32px 0 42px; }
+.psychology-category h2 { font-size: clamp(26px, 3vw, 40px); margin-bottom: 22px; }
+.category-subtopics { list-style: disc; padding-left: 25px; }
+.category-subtopics li { padding: 10px 0; line-height: 1.65; }
+.category-editorial-note { font-size: 14px; margin-top: 32px; border-top: 1px solid #bacbbe; padding-top: 22px; }
+@media (max-width: 900px) { .topic-category-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 620px) { .topic-category-grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .topic-category-card { transition: none; } }
