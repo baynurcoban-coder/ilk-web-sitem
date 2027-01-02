@@ -400,19 +400,17 @@ function Home() {
         </div>
       </section>
       <section className="wrap py-16">
-        <div className="flex items-center justify-between mb-8">
-          <h2>Blog</h2>
-          <a className="more" href={link(4)}>
+        <div className="flex items-center justify-between mb-8 gap-4 flex-wrap">
+          <h2>Psikoloji Yazıları</h2>
+          <a className="more" href="/psikoloji-yazilari">
             Tüm yazılar <ArrowRight size={18} />
           </a>
         </div>
         <div className="grid md:grid-cols-2 gap-8">
-          {posts.slice(0, 2).map(([title, lead], i) => (
-            <a className="reading" key={title} href={link(4) + "#yazi-" + i}>
-              <h3>
-                {title} <ArrowUpRight size={22} />
-              </h3>
-              <p>{lead}</p>
+          {psychologyPosts.slice(0, 2).map((post) => (
+            <a className="reading" key={post.slug} href={"/psikoloji-yazilari/" + post.slug}>
+              <h3>{post.title} <ArrowUpRight size={22} /></h3>
+              <p>{post.intro}</p>
             </a>
           ))}
         </div>
