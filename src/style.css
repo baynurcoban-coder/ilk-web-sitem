@@ -296,3 +296,26 @@ details[open] svg {
     letter-spacing: 0.12em;
   }
 }
+
+/* Hakkımda: uzun metinleri okunabilir, nefes alan bölümlere ayır. */
+.about-sections {
+  max-width: 850px;
+  margin: clamp(48px, 6vw, 88px) auto 0;
+}
+.about-sections section + section {
+  margin-top: clamp(48px, 6vw, 80px);
+  padding-top: clamp(36px, 5vw, 58px);
+  border-top: 1px solid #304b4026;
+}
+.about-sections h2 {
+  color: #304b40;
+  font-size: clamp(28px, 3vw, 42px);
+  margin-bottom: 24px;
+}
+.about-sections p {
+  max-width: 74ch;
+  line-height: 1.85;
+}
+.about-sections p + p {
+  margin-top: 18px;
+}
