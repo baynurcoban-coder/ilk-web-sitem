@@ -36,8 +36,8 @@
   ],
   [
     "gizlilik-kvkk",
-    "Gizlilik ve KVKK",
-    "Sitenin veri kullanımı ve gizlilik hakkında ön bilgilendirme taslağı."
+    "Gizlilik Politikası",
+    "Site gizliliği, iletişim kanalları ve teknik veri işleme hakkında yayın öncesi bilgilendirme taslağı."
   ],
   [
     "psikoloji-konulari",
@@ -408,5 +408,15 @@
     "arastirmalar-literatur/uretimci-yapay-zeka-ve-yazma",
     "Yapay zekâ profesyonel yazma görevlerini nasıl değiştirdi?",
     "Bir metni yazarken bazen ilk cümleyi kurmak en zor aşama olabilir. Üretken yapay zekâ, özellikle taslak oluşturma veya düzenleme gibi işlerin akışını değiş"
+  ],
+  [
+    "kvkk-aydinlatma",
+    "KVKK Aydınlatma Metni",
+    "6698 sayılı Kanun kapsamında veri işleme faaliyetleri ve ilgili kişi hakları için yayın öncesi taslak."
+  ],
+  [
+    "cerez-politikasi",
+    "Çerez Politikası",
+    "Çerez ve benzeri teknolojilerin yayın öncesi kontrolü hakkında bilgilendirme taslağı."
   ]
 ]
