@@ -56,26 +56,38 @@ function Intro() {
           Merhaba, ben <em>{profile.name}.</em>
         </h2>
         <p>{profile.intro}</p>
-        {!home && (
-          <>
-            <p>{profile.bio}</p>
-            {profile.education.length > 0 && (
-              <>
-                <h3>Eğitimler</h3>
-                <ul>
-                  {profile.education.map((item: string) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </>
-            )}
-          </>
-        )}
         <a className="more" href={link(home ? 1 : 5)}>
           {home ? "Hakkımda" : "Sıkça sorulan sorular"} <ArrowRight size={18} />
         </a>
       </div>
     </section>
+  );
+}
+function About() {
+  return (
+    <>
+      <Intro />
+      <div className="about-sections">
+        <section aria-labelledby="mesleki-yolculugum">
+          <h2 id="mesleki-yolculugum">Mesleki Yolculuğum</h2>
+          <p>Mesleki yaşamıma özel eğitim ve rehabilitasyon alanında psikolog olarak başladım. Bu süreçte bireylerin gelişimsel ve psikolojik ihtiyaçlarını değerlendirme, ailelerle psikolojik danışmanlık görüşmeleri yürütme, bireysel ve grup çalışmaları gerçekleştirme ve psikoeğitim faaliyetleri düzenleme fırsatı buldum. Danışanlarla yürüttüğüm görüşmeler, her bireyin yaşadığı güçlükleri kendi yaşam öyküsü, ilişkileri ve içinde bulunduğu koşullar çerçevesinde değerlendirmenin önemini daha yakından görmemi sağladı.</p>
+          <p>Bireysel psikolojik danışmanlık çalışmalarımda empatik ve yargılamayan bir dinleme yaklaşımını, bilimsel bilgiye dayalı ve yapılandırılmış değerlendirme süreçleriyle bir arada ele almayı önemsiyorum. Danışanların duygu, düşünce ve davranışlarını daha iyi anlamalarına, kendi ihtiyaçlarını fark etmelerine ve kendilerini keşfetme süreçlerine destek olmayı mesleki yaklaşımımın önemli bir parçası olarak görüyorum.</p>
+          <p>Mesleki yolculuğumun ilerleyen dönemlerinde çalışma yaşamının psikolojik boyutlarına da yöneldim. Kurumlarda çalışan ilişkileri, çalışan deneyimi, aidiyet, iletişim ve organizasyonel gelişim alanlarında görev almak, insan davranışlarını yalnızca bireysel değil, sosyal ve örgütsel bağlamda da değerlendirmeme katkı sağladı.</p>
+          <p>Bireysel psikoloji alanındaki deneyimlerimle örgüt psikolojisi alanındaki çalışmalarımı bir araya getirmek, insanı farklı yaşam alanları içerisinde daha bütüncül bir bakış açısıyla değerlendirmemi sağlıyor.</p>
+        </section>
+        <section aria-labelledby="egitim-ve-akademik-gecmisim">
+          <h2 id="egitim-ve-akademik-gecmisim">Eğitim ve Akademik Geçmişim</h2>
+          <p>Psikoloji lisans eğitimimi 2020 yılında İzmir Kâtip Çelebi Üniversitesinde onur derecesiyle tamamladım. Bunun yanı sıra İstanbul Üniversitesinde Çocuk Gelişimi lisans eğitimi aldım. Bu iki alan, insan davranışlarını ve gelişimsel süreçleri farklı açılardan değerlendirebilmem için birbirini tamamlayan bir akademik temel oluşturdu.</p>
+          <p>Akademik gelişimimi İstanbul Bilgi Üniversitesi Endüstri ve Örgüt Psikolojisi tezli yüksek lisans programında sürdürüyorum. Şu anda tez aşamasında olduğum bu programda, psikolojik süreçlerin çalışma yaşamındaki yansımalarına odaklanıyorum.</p>
+          <p>Özellikle psikolojik esneklik, duygu düzenleme, çalışan iyi oluşu ve teknolojinin insan davranışları üzerindeki etkileri akademik ilgi alanlarım arasında yer alıyor.</p>
+        </section>
+        <section aria-labelledby="psikolojiye-yaklasimim">
+          <h2 id="psikolojiye-yaklasimim">Psikolojiye Yaklaşımım</h2>
+          <p>Her bireyin kendine özgü bir yaşam öyküsü ve dünyayı anlamlandırma biçimi olduğuna inanıyorum. Bu nedenle mesleki yaklaşımımda empatik, önyargısız ve açık fikirli bir tutumu benimsiyor; insanları kendi deneyimleri ve yaşam koşulları içinde anlamayı önemsiyorum.</p>
+          <p>Bilimsel bilgiye ve yapılandırılmış değerlendirmeye dayanan yaklaşımımı, anlayışlı ve yargılamayan bir dinleme biçimiyle birleştiriyorum. Amacım, kişinin kendisini daha yakından tanımasına, duygu ve düşüncelerini keşfetmesine ve kendi yaşamına ilişkin farkındalık geliştirmesine destek olmak.</p>
+        </section>
+      </div>
+    </>
   );
 }
 function ContactLink() {
@@ -270,7 +282,7 @@ function Home() {
 function Content() {
   switch (current) {
     case 1:
-      return <Intro />;
+      return <About />;
     case 2:
       return (
         <>
