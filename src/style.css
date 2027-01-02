@@ -319,3 +319,25 @@ details[open] svg {
 .about-sections p + p {
   margin-top: 18px;
 }
+
+/* Çalışma alanları: yedi kart ve ana sayfada üçlü seçki. */
+.working-areas article {
+  min-width: 0;
+  background: #e5ede6;
+  border: 1px solid #304b4018;
+}
+.working-areas article:nth-child(3n + 2) { background: #d7e9ef; }
+.working-areas article:nth-child(3n) { background: #f0f3ec; }
+.working-areas h3 { color: #304b40; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25; }
+.working-areas p { font-size: 15px; }
+.working-intro { max-width: 790px; margin: 0 auto 36px; }
+.working-intro p { font-size: 17px; }
+.working-disclaimer {
+  max-width: 850px;
+  margin: 34px auto 0;
+  padding: 16px 20px;
+  border-left: 3px solid #bacbbe;
+  background: #f7faf9;
+  font-size: 14px;
+}
+.working-areas article:target { outline: 3px solid #304b40; outline-offset: 5px; }
