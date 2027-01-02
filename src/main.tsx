@@ -28,6 +28,7 @@ import psychologyCategories from "./psychology-categories.json";
 import psychologyArticles from "./psychology-articles.json";
 import psychologyPosts from "./psychology-posts.json";
 import researchReviews from "./research-reviews.json";
+import legalPolicies from "./legal-policies.json";
 import faqItems from "./faq.json";
 
 const currentPath = decodeURI(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
@@ -563,14 +564,41 @@ function ContactPage() {
           <p>{contact.notice}</p>
           <p>WhatsApp ve e-posta bağlantıları üçüncü taraf uygulamalara yönlendirir. Bu kanallarda paylaşılan bilgilerin işlenmesi ilgili hizmet sağlayıcıların koşullarına da tabidir.</p>
           <p>Bu sayfada çalışan bir mesaj gönderme veya randevu formu bulunmuyor. Site üzerinden terapi, danışmanlık veya acil müdahale hizmeti sunulmuyor.</p>
-          <a className="more" href={link(7)}>Gizlilik ve KVKK ön bilgilendirmesi <ArrowRight size={17} aria-hidden="true" /></a>
+          <div className="contact-legal-links">
+            <a className="more" href={link(7)}>Gizlilik Politikası <ArrowRight size={17} aria-hidden="true" /></a>
+            <a className="more" href="/kvkk-aydinlatma">KVKK Aydınlatma <ArrowRight size={17} aria-hidden="true" /></a>
+            <a className="more" href="/cerez-politikasi">Çerez Politikası <ArrowRight size={17} aria-hidden="true" /></a>
+          </div>
         </div>
       </section>
       <p className="contact-emergency">Acil bir güvenlik tehlikesi yaşıyorsanız Türkiye'de 112'yi arayın veya en yakın acil servise başvurun. Bu iletişim kanalları acil destek hattı değildir.</p>
     </div>
   );
 }
+function LegalPolicyPage() {
+  const policy = legalPolicies.find((item) => item.slug === currentPath);
+  if (!policy) return <p>Bilgilendirme sayfası bulunamadı.</p>;
+  return (
+    <div className="legal-policy">
+      <p className="legal-draft-status"><ShieldCheck size={20} aria-hidden="true"/> Yayın öncesi taslak — hukuki ve teknik doğrulama bekleniyor</p>
+      <p className="topics-lead">{policy.intro}</p>
+      <nav aria-label="Diğer bilgilendirme sayfaları" className="legal-links">
+        {legalPolicies.filter((item) => item.slug !== policy.slug).map((item) => (
+          <a key={item.slug} href={"/" + item.slug}>{item.title} <ArrowUpRight size={14} aria-hidden="true" /></a>
+        ))}
+      </nav>
+      {policy.sections.map((section, i) => (
+        <section key={section.title} aria-labelledby={"legal-section-" + i}>
+          <h2 id={"legal-section-" + i}>{section.title}</h2>
+          {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </section>
+      ))}
+      <p className="legal-policy-footer">İletişim: <a href={"mailto:" + contact.email}>{contact.email}</a>. Bu adres, KVKK kapsamındaki başvurular için kesinleşmiş resmî bir başvuru kanalı olarak ilan edilmemektedir.</p>
+    </div>
+  );
+}
 function Content() {
+  if (legalPolicies.some((item) => item.slug === currentPath)) return <LegalPolicyPage />;
   if (currentPath.startsWith("arastirmalar-literatur/")) return <ResearchDetail />;
   if (currentPath === "arastirmalar-literatur") return <ResearchIndex />;
   if (currentPath.startsWith("psikoloji-yazilari/")) return <PsychologyPost />;
@@ -694,7 +722,9 @@ function App() {
         <div className="wrap flex flex-wrap items-center justify-between gap-6 py-10">
           <Brand />
           <a href={link(6)}>İletişim</a>
-          <a href={link(7)}>Gizlilik ve KVKK</a>
+          <a href={link(7)}>Gizlilik Politikası</a>
+          <a href="/kvkk-aydinlatma">KVKK Aydınlatma</a>
+          <a href="/cerez-politikasi">Çerez Politikası</a>
         </div>
       </footer>
     </>
