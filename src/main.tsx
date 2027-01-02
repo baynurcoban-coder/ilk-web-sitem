@@ -458,13 +458,13 @@ function Home() {
             <em>alan açın.</em>
           </h1>
           <p className="max-w-[485px]">
-            Duygularınızı anlamak, kendinizi tanımak ve yaşamınızdaki zorlukları
-            konuşmak için ilk adımı kendi hızınızda atın.
+            Günlük hayatta hissettiklerimizi ve ilişkilerimizi psikoloji
+            araştırmaları ışığında ele alıyorum.
           </p>
           <div className="flex gap-4 flex-wrap mt-8">
             <ContactLink />
-            <a className="button outline-btn" href={link(3)}>
-              Online Terapi <ArrowRight size={18} />
+            <a className="button outline-btn" href="/psikoloji-konulari">
+              Psikoloji Konuları <ArrowRight size={18} />
             </a>
           </div>
         </div>
@@ -479,22 +479,23 @@ function Home() {
             Tüm alanları gör <ArrowRight size={18} />
           </a>
         </div>
+        <p className="mb-6">Bu başlıklar eğitimimi, geçmiş deneyimlerimi ve bilimsel ilgi alanlarımı tanıtır. Aktif hizmet veya randevu duyurusu içermez.</p>
         <Topics />
       </section>
       <section className="process">
         <div className="wrap split">
           <div>
-            <span className="label">Online görüşme</span>
-            <h2>İlk görüşmeye hazırlanırken</h2>
-            <a className="more" href={link(3)}>
-              Süreci inceleyin <ArrowRight size={18} />
+            <span className="label">Araştırmalar ve literatür</span>
+            <h2>Bir araştırmayı okurken</h2>
+            <a className="more" href="/arastirmalar-literatur">
+              Araştırmaları inceleyin <ArrowRight size={18} />
             </a>
           </div>
           <ol>
             {[
-              "Rahatça konuşabileceğiniz özel bir alan seçin.",
-              "Kameranızı, kulaklığınızı ve bağlantınızı deneyin.",
-              "İlk görüşmede sormak istediklerinizi not edin.",
+              "Araştırmacılar hangi soruya yanıt aradı?",
+              "Çalışmaya kimler katıldı?",
+              "Bulgular neyi açıklıyor, hangi sorular açık kalıyor?",
             ].map((step, i) => (
               <li key={step}>
                 <em>0{i + 1}</em>
@@ -536,18 +537,18 @@ function Home() {
 function ContactPage() {
   return (
     <div className="contact-page">
-      <p className="topics-lead">Psikoloji içerikleri hakkında bir sorunuz mu var? Sitedeki yazılara ilişkin görüşlerinizi ya da genel sorularınızı aşağıdaki iletişim kanallarından paylaşabilirsiniz.</p>
+      <p className="topics-lead">Bu kanallar genel sorular ve yazılarla ilgili geri bildirimler içindir. Telefon, WhatsApp veya e-posta üzerinden kişisel klinik değerlendirme ya da acil müdahale yapılmaz. Acil bir tehlike varsa Türkiye’de 112’yi arayın.</p>
       <div className="contact-channel-grid">
         <section className="contact-channel" aria-labelledby="contact-whatsapp">
           <MessageCircle size={30} strokeWidth={1.6} aria-hidden="true" />
           <h2 id="contact-whatsapp">WhatsApp</h2>
-          <p>Genel sorularınız için WhatsApp üzerinden iletişim kurabilirsiniz. Bu bağlantı WhatsApp uygulamasını veya web sitesini açar.</p>
+          <p>Bu bağlantı WhatsApp’ı açar. Lütfen mesajınızda sağlık bilgilerinizi paylaşmayın.</p>
           <a className="more" href={"https://wa.me/" + contact.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp'ta iletişime geç <ArrowUpRight size={17} aria-hidden="true" /></a>
         </section>
         <section className="contact-channel" aria-labelledby="contact-email">
           <Mail size={30} strokeWidth={1.6} aria-hidden="true" />
           <h2 id="contact-email">E-posta</h2>
-          <p>Site içeriğine ilişkin öneri, geri bildirim ve genel sorularınız için yazabilirsiniz.</p>
+          <p>Yazılar hakkında görüşlerinizi iletebilirsiniz. Lütfen sağlık bilgisi veya tıbbi belge göndermeyin.</p>
           <a className="more" href={"mailto:" + contact.email}>{contact.email} <ArrowUpRight size={17} aria-hidden="true" /></a>
         </section>
         <section className="contact-channel" aria-labelledby="contact-phone">
@@ -561,7 +562,7 @@ function ContactPage() {
         <ShieldCheck size={26} strokeWidth={1.6} aria-hidden="true"/>
         <div>
           <h2 id="contact-safety-heading">İletişim ve gizlilik hakkında</h2>
-          <p>{contact.notice}</p>
+          <p>Mesajınızda yalnızca sorunuz için gerekli bilgilere yer verin.</p>
           <p>WhatsApp ve e-posta bağlantıları üçüncü taraf uygulamalara yönlendirir. Bu kanallarda paylaşılan bilgilerin işlenmesi ilgili hizmet sağlayıcıların koşullarına da tabidir.</p>
           <p>Bu sayfada çalışan bir mesaj gönderme veya randevu formu bulunmuyor. Site üzerinden terapi, danışmanlık veya acil müdahale hizmeti sunulmuyor.</p>
           <div className="contact-legal-links">
@@ -614,6 +615,7 @@ function Content() {
       return (
         <>
           <div className="working-intro">
+            <p>Bu bölümde eğitimimi, geçmiş mesleki deneyimlerimi ve bilimsel ilgi alanlarımı anlatıyorum. Aşağıdaki başlıklar aktif danışmanlık veya terapi hizmeti duyurusu değildir.</p>
             <p>
               Psikoloji alanındaki mesleki deneyimlerim ve farklı disiplinlerdeki eğitimlerim,
               bireyi yalnızca yaşadığı güçlükler üzerinden değil; gelişimi, ilişkileri ve
@@ -622,31 +624,19 @@ function Content() {
           </div>
           <Topics />
           <p className="working-disclaimer">
-            Bu başlıklar eğitim, geçmiş deneyim ve mesleki ilgi alanlarımı tanıtır.
-            Her biri aktif olarak sunulan bağımsız bir danışmanlık veya terapi hizmeti anlamına gelmez.
+            Bu site üzerinden görüşme veya randevu talebi alınmıyor.
           </p>
         </>
       );
     case 3:
       return (
         <>
-          <p>
-            Online terapi, psikologla farklı mekânlardan görüntülü olarak
-            görüşmenizi sağlar. Bu yöntemin size uygunluğunu psikologla birlikte
-            değerlendirebilirsiniz.
-          </p>
-          <h3>Görüşmeden önce</h3>
-          <p>
-            Özel bir alan seçin. Kulaklığınızı ve bağlantınızı deneyin. Bağlantı
-            kesilirse nasıl devam edeceğinizi önceden konuşun.
-          </p>
-          <h3>İlk görüşmede</h3>
-          <p>
-            Beklentilerinizi, gizliliği ve sınırlarını, görüşme sıklığını ve
-            ücretleri konuşabilirsiniz. Anlatmaya hazır olmadığınız konuları
-            sonraya bırakabilirsiniz.
-          </p>
-          <ContactLink />
+          <p><strong>Bilgilendirme taslağı.</strong> Bu sitede çevrim içi görüşme yapılmıyor ve randevu alınmıyor.</p>
+          <h3>Mahremiyet</h3>
+          <p>Çevrim içi görüşmelerde konuşmanın kimler tarafından duyulabileceği ve kişisel bilgilerin nasıl korunduğu önemlidir.</p>
+          <h3>Bağlantı güvenliği</h3>
+          <p>Kullanılan uygulamanın verileri nerede sakladığı ve bağlantı kesilirse nasıl iletişim kurulacağı önceden açıklığa kavuşturulmalıdır.</p>
+          <a className="more" href="/sss">Sık sorulan sorular <ArrowRight size={18} /></a>
         </>
       );
     case 4:

@@ -7,7 +7,7 @@ for (const [path, title, description] of pages) {
     "dist/" + (path || "index") + ".html",
     html
       .replace("Psikolog Aynur Çoban", title + " | Psikolog Aynur Çoban")
-      .replace('content="Online terapi"', 'content="' + description + '"'),
+      .replace('content="Psikoloji yazıları ve araştırma incelemeleri"', 'content="' + description + '"'),
   );
 }
 writeFileSync(

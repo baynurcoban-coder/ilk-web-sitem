@@ -1,8 +1,8 @@
 [
   {
     "id": "sss-01",
-    "question": "İlk görüşmede ne konuşulur?",
-    "answer": "Sizi görüşmeye getiren konuyu ve beklentilerinizi anlatabilirsiniz. Nereden başlayacağınızı bilmiyorsanız bunu paylaşmanız da yeterli.",
+    "question": "İlk psikolojik görüşmede neler konuşulabilir?",
+    "answer": "Genellikle kişinin hangi konuda destek aradığı ve görüşmeden ne beklediği konuşulur. Nereden başlayacağını bilememek de ilk konuşmanın bir parçası olabilir.",
     "category": "Görüşmeler hakkında",
     "status": "editorial-review"
   },
@@ -29,8 +29,8 @@
   },
   {
     "id": "sss-05",
-    "question": "Kaç görüşme gerekir?",
-    "answer": "Süreç kişisel ihtiyaçlara göre değişir. Görüşmelerin sıklığını ve hedeflerinizi ilk görüşmede konuşabilirsiniz.",
+    "question": "Psikolojik destek süresi neye göre değişir?",
+    "answer": "Herkes için geçerli bir görüşme sayısı yoktur. Süre, kişinin ihtiyaçlarına ve desteğin amacına göre değişebilir.",
     "category": "Görüşmeler hakkında",
     "status": "editorial-review"
   },
@@ -99,22 +99,22 @@
   },
   {
     "id": "sss-15",
-    "question": "Online görüşme için neye ihtiyacım var?",
-    "answer": "Kamerası ve mikrofonu çalışan bir cihaz, güvenilir bir internet bağlantısı ve konuşmanızı başkalarının duyamayacağı bir ortam hazırlayın.",
+    "question": "Çevrim içi görüşmelerde hangi koşullar önemlidir?",
+    "answer": "Güvenli bir bağlantı, uygun bir cihaz ve konuşmaların başkaları tarafından duyulmadığı bir ortam önemlidir. Bu sitede çevrim içi görüşme yapılmıyor.",
     "category": "Online görüşme hakkında",
     "status": "editorial-review"
   },
   {
     "id": "sss-16",
-    "question": "Online görüşmeye nasıl hazırlanabilirim?",
-    "answer": "Sessiz ve özel bir alan seçmek, cihazın kamerasını ve mikrofonunu önceden denemek ve görüşmede sormak istediğiniz konuları not etmek yararlı olabilir. Bu bilgi, sitede aktif online görüşme hizmeti sunulduğu anlamına gelmez.",
+    "question": "Çevrim içi görüşme öncesinde neler sorulabilir?",
+    "answer": "Görüşmeyi kimin yürüteceği, hangi uygulamanın kullanılacağı ve kişisel bilgilerin nasıl korunacağı önceden sorulabilir.",
     "category": "Online görüşme hakkında",
     "status": "editorial-review"
   },
   {
     "id": "sss-17",
     "question": "Online görüşmede bağlantı kesilirse ne yapılır?",
-    "answer": "Gerçek bir online görüşme hizmetinde bağlantı kesintileri için önceden alternatif bir iletişim yolu ve devam planı belirlenmesi uygun olur. Bu sitede henüz aktif online görüşme ve randevu altyapısı bulunmuyor.",
+    "answer": "Bağlantı kesilirse hangi kanaldan yeniden iletişim kurulacağının önceden belirlenmesi yararlı olur.",
     "category": "Online görüşme hakkında",
     "status": "editorial-review"
   },
@@ -135,14 +135,14 @@
   {
     "id": "sss-20",
     "question": "Bu siteden randevu alınabiliyor mu?",
-    "answer": "Şu anda bu site üzerinden randevu alınmıyor. Online terapi veya danışmanlık hizmeti sunulduğuna dair bir ilan da bulunmuyor.",
+    "answer": "Hayır. Bu site psikoloji konularında bilgi sunar. İletişim kanallarından da randevu verilmiyor.",
     "category": "Gizlilik ve iletişim",
     "status": "editorial-review"
   },
   {
     "id": "sss-21",
-    "question": "Ücret ve randevu bilgilerine nasıl ulaşabilirim?",
-    "answer": "Ücret bilgileri henüz yayımlanmadı. Şu anda bu site üzerinden randevu alınamıyor.",
+    "question": "Bu sitede ücret bilgisi veya randevu hizmeti var mı?",
+    "answer": "Hayır. Sitede ücret bilgisi paylaşılmıyor ve randevu alınmıyor.",
     "category": "Gizlilik ve iletişim",
     "status": "editorial-review"
   },
@@ -156,7 +156,7 @@
   {
     "id": "sss-23",
     "question": "İletişim mesajında sağlık bilgilerimi paylaşmalı mıyım?",
-    "answer": "Kamuya açık yorum alanlarında veya güvenliği ve veri işleme koşulları netleşmemiş formlarda hassas sağlık bilgileri paylaşmamanız önerilir. Siteye ileride iletişim formu eklenirse veri işleme bilgilendirmesi ayrıca yapılacaktır.",
+    "answer": "Hayır. Lütfen WhatsApp veya e-posta üzerinden sağlık geçmişinizi, tanı bilgilerinizi, raporlarınızı ya da başkalarına ait özel bilgileri göndermeyin.",
     "category": "Gizlilik ve iletişim",
     "status": "editorial-review"
   },

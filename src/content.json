@@ -2,12 +2,12 @@
   "profile": {
     "name": "Aynur Çoban",
     "role": "Psikolog",
-    "intro": "Bir görüşmeye nereden başlayacağınızı bilmeden de gelebilirsiniz. Son günlerde aklınıza takılan bir düşünce, tekrarlanan bir konuşma ya da adını koyamadığınız bir duygu başlangıç olabilir.",
-    "bio": "Bu sayfalarda görüşmelerin nasıl ilerleyebileceğini ve hangi konuları birlikte ele alabileceğimizi anlatıyorum. İlk görüşme öncesinde merak ettiklerinizi sıkça sorulan sorularda bulabilirsiniz.",
+    "intro": "Bazen bir konuşma bittikten sonra da aklımızda sürer. Yazılarımda böyle gündelik deneyimlerden yola çıkarak duygularımızı, düşüncelerimizi ve ilişkilerimizi ele alıyorum.",
+    "bio": "Bu sayfalarda eğitimimi, geçmiş çalışmalarımı ve psikoloji alanındaki ilgi konularımı anlatıyorum.",
     "education": []
   },
   "contact": {
-    "notice": "Web sitem üzerinden henüz mesaj veya randevu formu kullanılmıyor. Genel sorularınız ve site içeriğine ilişkin görüşleriniz için aşağıdaki doğrudan iletişim kanallarını kullanabilirsiniz. Lütfen ilk mesajınızda hassas sağlık bilgilerinizi paylaşmayın.",
+    "notice": "Genel sorularınız ve yazılarla ilgili görüşleriniz için iletişim kanallarını kullanabilirsiniz. Lütfen sağlık bilgilerinizi veya başkalarına ait özel bilgileri paylaşmayın.",
     "phone": "+90 543 856 12 48",
     "whatsapp": "905438561248",
     "email": "b.aynurcoban@gmail.com"
@@ -51,20 +51,20 @@
   ],
   "questions": [
     [
-      "İlk görüşmede ne konuşulur?",
-      "Sizi görüşmeye getiren konuyu ve beklentilerinizi anlatabilirsiniz. Nereden başlayacağınızı bilmiyorsanız bunu paylaşmanız da yeterli."
+      "İlk psikolojik görüşmede neler konuşulabilir?",
+      "Genellikle kişinin hangi konuda destek aradığı ve görüşmeden ne beklediği konuşulur. Nereden başlayacağını bilememek de ilk konuşmanın bir parçası olabilir."
     ],
     [
-      "Online görüşme için neye ihtiyacım var?",
-      "Kamerası ve mikrofonu çalışan bir cihaz, güvenilir bir internet bağlantısı ve konuşmanızı başkalarının duyamayacağı bir ortam hazırlayın."
+      "Çevrim içi görüşmelerde hangi koşullar önemlidir?",
+      "Güvenli bir bağlantı, uygun bir cihaz ve konuşmaların başkaları tarafından duyulmadığı bir ortam önemlidir. Bu sitede çevrim içi görüşme yapılmıyor."
     ],
     [
-      "Kaç görüşme gerekir?",
-      "Süreç kişisel ihtiyaçlara göre değişir. Görüşmelerin sıklığını ve hedeflerinizi ilk görüşmede konuşabilirsiniz."
+      "Psikolojik destek süresi neye göre değişir?",
+      "Herkes için geçerli bir görüşme sayısı yoktur. Süre, kişinin ihtiyaçlarına ve desteğin amacına göre değişebilir."
     ],
     [
-      "Ücret ve randevu bilgilerine nasıl ulaşabilirim?",
-      "Ücret bilgileri henüz yayımlanmadı. Şu anda bu site üzerinden randevu alınamıyor."
+      "Bu sitede ücret bilgisi veya randevu hizmeti var mı?",
+      "Hayır. Sitede ücret bilgisi paylaşılmıyor ve randevu alınmıyor."
     ]
   ],
   "posts": [
