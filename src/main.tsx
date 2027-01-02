@@ -25,12 +25,13 @@ import psychologyCategories from "./psychology-categories.json";
 import psychologyArticles from "./psychology-articles.json";
 import psychologyPosts from "./psychology-posts.json";
 import researchReviews from "./research-reviews.json";
+import faqItems from "./faq.json";
 
 const currentPath = decodeURI(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
 const current = pages.findIndex(([path]) => path === currentPath);
 const link = (i: number) => "/" + pages[i][0];
 import content from "./content.json";
-const { profile, topics, questions, posts, contact } = content;
+const { profile, topics, posts, contact } = content;
 const icons: Record<string, typeof Waves> = { Waves, HeartHandshake, Sprout, UsersRound, House, MessagesSquare, BriefcaseBusiness };
 function Brand() {
   return (
@@ -361,6 +362,60 @@ function ResearchDetail() {
     </div>
   );
 }
+function normalizeFaqSearch(value: string) {
+  return value.toLocaleLowerCase("tr-TR").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+}
+function FaqPreview() {
+  return (
+    <section className="wrap faq-preview py-16 border-t border-green-900/15" aria-labelledby="faq-preview-title">
+      <div>
+        <h2 id="faq-preview-title">Sıkça Sorulan Sorular</h2>
+        <p>Psikolojik bilgilendirme ve site hakkında merak edilenler.</p>
+        <a className="more" href="/sss">Tüm soruları gör <ArrowRight size={18} aria-hidden="true" /></a>
+      </div>
+      <div>
+        {faqItems.slice(0, 2).map((item) => (
+          <details key={item.id} className="faq-item">
+            <summary>{item.question} <Plus aria-hidden="true" size={19} /></summary>
+            <p>{item.answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  );
+}
+function FaqPage() {
+  const [query, setQuery] = useState("");
+  const normalized = normalizeFaqSearch(query);
+  const filtered = faqItems.filter((item) => normalizeFaqSearch(item.question + " " + item.answer).includes(normalized));
+  return (
+    <div className="faq-page">
+      <p className="topics-lead">Psikoloji, yazılarımız, iletişim ve genel görüşme süreçleri hakkında merak edilen soruları burada bulabilirsiniz. Bu sayfa bilgilendirme amaçlıdır ve aktif randevu hizmeti sunulduğu anlamına gelmez.</p>
+      <div className="faq-search">
+        <label htmlFor="faq-query">Sorular arasında ara</label>
+        <input id="faq-query" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Örneğin gizlilik, online görüşme, kaygı..." autoComplete="off" aria-describedby="faq-results" />
+        <p id="faq-results" aria-live="polite" role="status">{filtered.length} soru bulundu.</p>
+      </div>
+      {filtered.length === 0 ? (
+        <p className="faq-no-results">Aramanızla eşleşen soru bulunamadı. Başka bir kelime deneyebilir veya iletişim sayfasını inceleyebilirsiniz.</p>
+      ) : (
+        <div className="faq-results-list">
+          {filtered.map((item) => (
+            <details className="faq-item" key={item.id}>
+              <summary>{item.question} <Plus aria-hidden="true" size={19} /></summary>
+              <p>{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      )}
+      <section className="faq-contact" aria-labelledby="faq-contact-title">
+        <h2 id="faq-contact-title">Aradığınız cevabı bulamadınız mı?</h2>
+        <p>Sorularınız ve görüşleriniz için iletişim sayfasını inceleyebilirsiniz. Henüz etkin bir mesaj formu yoktur; hassas sağlık bilgilerinizi açık kanallarda paylaşmayın.</p>
+        <a className="button" href="/iletisim">İletişim bilgilerine git <ArrowRight size={18} aria-hidden="true" /></a>
+      </section>
+    </div>
+  );
+}
 function Rows({ items }: { items: string[][] }) {
   return (
     <>
@@ -461,12 +516,7 @@ function Home() {
           ))}
         </div>
       </section>
-      <section className="wrap split py-16 border-t border-green-900/15">
-        <h2>Sıkça Sorulan Sorular</h2>
-        <div>
-          <Rows items={questions} />
-        </div>
-      </section>
+      <FaqPreview />
       <section className="wrap contact">
         <div>
           <h2>İletişim</h2>
@@ -541,7 +591,7 @@ function Content() {
         </>
       );
     case 5:
-      return <Rows items={questions} />;
+      return <FaqPage />;
     case 6:
       return (
         <>
