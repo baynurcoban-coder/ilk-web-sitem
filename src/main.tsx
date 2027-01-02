@@ -22,6 +22,7 @@ import "@fontsource-variable/lora/wght-italic.css";
 import "./style.css";
 import pages from "./pages.json";
 import psychologyCategories from "./psychology-categories.json";
+import psychologyArticles from "./psychology-articles.json";
 
 const currentPath = decodeURI(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
 const current = pages.findIndex(([path]) => path === currentPath);
@@ -191,12 +192,73 @@ function PsychologyCategory() {
     <div className="psychology-category">
       <a className="more" href="/psikoloji-konulari"><ArrowRight className="back-arrow" size={17} aria-hidden="true" /> Tüm psikoloji konuları</a>
       <p className="topics-lead">{category.description}</p>
-      <h2>Bu kategoride ele alınacak konular</h2>
+      <h2>Bu kategorinin başlangıç rehberi</h2>
+      {psychologyArticles.filter((article) => article.categorySlug === category.slug).map((article) => (
+        <a className="category-guide-link" key={article.slug} href={"/psikoloji-konulari/" + article.categorySlug + "/" + article.slug}>
+          <strong>{article.title}</strong>
+          <span>Rehberi oku <ArrowUpRight size={17} aria-hidden="true" /></span>
+        </a>
+      ))}
+      <h2>Gelecek yazıların konu başlıkları</h2>
       <ul className="category-subtopics">
         {category.subtopics.map((topic) => <li key={topic}>{topic}</li>)}
       </ul>
       <p className="category-editorial-note">Bu başlıkların ayrıntılı yazıları editoryal hazırlık aşamasındadır. Henüz yayımlanmamış yazılara yönlendiren bağlantılar bulunmamaktadır.</p>
     </div>
+  );
+}
+function PsychologyArticle() {
+  const article = psychologyArticles.find((item) => "psikoloji-konulari/" + item.categorySlug + "/" + item.slug === currentPath);
+  if (!article) return <p>Aradığınız yazı bulunamadı.</p>;
+  const category = psychologyCategories.find((item) => item.slug === article.categorySlug);
+  const related = article.related.map((slug) => psychologyArticles.find((item) => item.categorySlug === slug)).filter((item) => item !== undefined);
+  return (
+    <article className="psychology-article">
+      <nav aria-label="İçerik yolu" className="article-breadcrumbs">
+        <a href="/psikoloji-konulari">Psikoloji Konuları</a>
+        <span aria-hidden="true">/</span>
+        <a href={"/psikoloji-konulari/" + article.categorySlug}>{category?.title}</a>
+      </nav>
+      <p className="article-lead">{article.lead}</p>
+      <section aria-labelledby="kisa-yanit">
+        <h2 id="kisa-yanit">Kısa yanıt</h2>
+        <p>{article.shortAnswer}</p>
+      </section>
+      <nav aria-label="Bu yazının içindekiler" className="article-toc">
+        <h2>Bu yazıda</h2>
+        <ul>
+          <li><a href="#kisa-yanit">Kısa yanıt</a></li>
+          {article.sections.map((section) => <li key={section.id}><a href={"#" + section.id}>{section.title}</a></li>)}
+          <li><a href="#kaynaklar">Temel kaynaklar</a></li>
+          <li><a href="#ilgili-okumalar">İlgili okumalar</a></li>
+        </ul>
+      </nav>
+      {article.sections.map((section) => (
+        <section key={section.id} aria-labelledby={section.id}>
+          <h2 id={section.id}>{section.title}</h2>
+          {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </section>
+      ))}
+      <section aria-labelledby="kaynaklar">
+        <h2 id="kaynaklar">Temel kaynaklar</h2>
+        <ul className="article-references">
+          {article.references.map((reference) => <li key={reference.url}><a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.label} <ArrowUpRight size={14} aria-hidden="true" /></a></li>)}
+        </ul>
+        <p className="article-editor-note">Bu sayfadaki kaynaklar genel kavramsal çerçeveye yönlendirir. İddiaların doğrudan araştırmalarla eşleştirilmesi ve yayın öncesi editoryal kontrol sürmektedir.</p>
+      </section>
+      <section aria-labelledby="ilgili-okumalar">
+        <h2 id="ilgili-okumalar">İlgili okumalar</h2>
+        <div className="article-related">
+          {related.map((item) => (
+            <a href={"/psikoloji-konulari/" + item.categorySlug + "/" + item.slug} key={item.categorySlug}>
+              <strong>{item.title}</strong>
+              <span>Rehberi oku <ArrowUpRight size={16} aria-hidden="true" /></span>
+            </a>
+          ))}
+        </div>
+      </section>
+      <p className="article-editor-note">Bu yazı genel psikoeğitim amaçlıdır; tanı, tedavi veya kişisel değerlendirme yerine geçmez.</p>
+    </article>
   );
 }
 function Rows({ items }: { items: string[][] }) {
@@ -320,6 +382,7 @@ function Home() {
   );
 }
 function Content() {
+  if (currentPath.split("/").length === 3 && currentPath.startsWith("psikoloji-konulari/")) return <PsychologyArticle />;
   if (current > 8) return <PsychologyCategory />;
   switch (current) {
     case 1:
