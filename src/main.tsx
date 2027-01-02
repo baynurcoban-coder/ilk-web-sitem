@@ -23,6 +23,7 @@ import "./style.css";
 import pages from "./pages.json";
 import psychologyCategories from "./psychology-categories.json";
 import psychologyArticles from "./psychology-articles.json";
+import psychologyPosts from "./psychology-posts.json";
 
 const currentPath = decodeURI(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
 const current = pages.findIndex(([path]) => path === currentPath);
@@ -130,11 +131,11 @@ function Header() {
           id="nav"
           className={(open ? "flex" : "hidden") + " xl:flex items-center gap-6"}
         >
-          {[0, 1, 8, 2, 4, 5].map((i) => (
+          {[0, 1, 8, 45, 2, 5].map((i) => (
             <a
               key={pages[i][0]}
               href={link(i)}
-              aria-current={current === i || (i === 8 && current > 8) ? "page" : undefined}
+              aria-current={current === i || (i === 8 && currentPath.startsWith("psikoloji-konulari/")) || (i === 45 && currentPath.startsWith("psikoloji-yazilari/")) ? "page" : undefined}
             >
               {i === 5 ? "SSS" : pages[i][1]}
             </a>
@@ -261,6 +262,59 @@ function PsychologyArticle() {
     </article>
   );
 }
+function PsychologyPostsIndex() {
+  return (
+    <div className="psychology-posts-index">
+      <p className="topics-lead">Gündelik yaşamda bazen fark ettiğimiz ama adını koymakta zorlandığımız düşünce, duygu ve ilişkileri birlikte keşfetmek için yazılmış okumalar. Bu yazılar genel bilgilendirme amaçlıdır; kişisel değerlendirme yerine geçmez.</p>
+      <div className="topic-category-grid">
+        {psychologyPosts.map((post) => (
+          <a className="topic-category-card" key={post.slug} href={"/psikoloji-yazilari/" + post.slug}>
+            <span className="topic-category-label">{post.category}</span>
+            <h2>{post.title}</h2>
+            <p>{post.intro}</p>
+            <span className="topic-category-link">Yazıyı oku <ArrowUpRight size={17} aria-hidden="true"/></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+}
+function PsychologyPost() {
+  const post = psychologyPosts.find((item) => "psikoloji-yazilari/" + item.slug === currentPath);
+  if (!post) return <p>Aradığınız yazı bulunamadı.</p>;
+  const related = post.related.map((slug) => psychologyPosts.find((item) => item.slug === slug)).filter((item) => item !== undefined);
+  return (
+    <div className="psychology-article psychology-post">
+      <nav aria-label="İçerik yolu" className="article-breadcrumbs">
+        <a href="/psikoloji-yazilari">Psikoloji Yazıları</a>
+        <span aria-hidden="true">/</span>
+        <span>{post.category}</span>
+      </nav>
+      <p className="article-lead">{post.intro}</p>
+      <nav aria-label="Bu yazının içindekiler" className="article-toc">
+        <h2>Bu yazıda</h2>
+        <ul>{post.sections.map((section) => <li key={section.id}><a href={"#" + section.id}>{section.title}</a></li>)}</ul>
+      </nav>
+      {post.sections.map((section) => (
+        <section key={section.id} aria-labelledby={section.id}>
+          <h2 id={section.id}>{section.title}</h2>
+          {section.body.split(/\n\n+/).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+        </section>
+      ))}
+      {post.closing && <p className="post-closing">{post.closing}</p>}
+      <section aria-labelledby="ilgili-okumalar">
+        <h2 id="ilgili-okumalar">İlginizi çekebilecek üç yazı</h2>
+        <div className="article-related">{related.map((item) => (
+          <a key={item.slug} href={"/psikoloji-yazilari/" + item.slug}>
+            <strong>{item.title}</strong>
+            <span>Yazıyı oku <ArrowUpRight size={16} aria-hidden="true"/></span>
+          </a>
+        ))}</div>
+      </section>
+      <p className="article-editor-note">Bu yazı genel bilgilendirme amaçlıdır; tanı veya kişiye özel değerlendirme değildir. Bilimsel dayanakların yazıdaki iddialarla eşleştirilmesine yönelik editoryal kontrol sürmektedir.</p>
+    </div>
+  );
+}
 function Rows({ items }: { items: string[][] }) {
   return (
     <>
@@ -382,6 +436,8 @@ function Home() {
   );
 }
 function Content() {
+  if (currentPath.startsWith("psikoloji-yazilari/")) return <PsychologyPost />;
+  if (currentPath === "psikoloji-yazilari") return <PsychologyPostsIndex />;
   if (currentPath.split("/").length === 3 && currentPath.startsWith("psikoloji-konulari/")) return <PsychologyArticle />;
   if (current > 8) return <PsychologyCategory />;
   switch (current) {
