@@ -38,5 +38,100 @@
     "gizlilik-kvkk",
     "Gizlilik ve KVKK",
     "Sitenin veri kullanımı ve gizlilik hakkında ön bilgilendirme taslağı."
+  ],
+  [
+    "psikoloji-konulari",
+    "Psikoloji Konuları",
+    "Kaygı, ilişkiler, gelişim ve çalışma yaşamı dahil 18 psikoloji konu başlığını keşfedin."
+  ],
+  [
+    "psikoloji-konulari/kaygi-stres",
+    "Kaygı ve Stres",
+    "Kaygı, endişe ve stresin günlük yaşamdaki yansımalarını anlamaya yönelik içerik alanı."
+  ],
+  [
+    "psikoloji-konulari/duygu-duzenleme",
+    "Duygular ve Duygu Düzenleme",
+    "Duyguları tanıma, ifade etme ve zorlayıcı duygularla ilişki kurmaya dair başlıklar."
+  ],
+  [
+    "psikoloji-konulari/oz-deger-ozguven",
+    "Öz Değer ve Özgüven",
+    "Kendilik algısı, öz eleştiri ve kişinin kendi değerini değerlendirme biçimleri."
+  ],
+  [
+    "psikoloji-konulari/romantik-iliskiler-baglanma",
+    "Romantik İlişkiler ve Bağlanma",
+    "Yakın ilişkilerde bağ kurma, beklentiler ve ilişkisel örüntüler üzerine okumalar."
+  ],
+  [
+    "psikoloji-konulari/aile-iliskileri",
+    "Aile İlişkileri",
+    "Aile içi roller, iletişim biçimleri ve aile yaşamının psikolojik yönleri."
+  ],
+  [
+    "psikoloji-konulari/ergenlik",
+    "Ergenlik ve Genç Yetişkinlik",
+    "Kimlik gelişimi, bağımsızlaşma ve sosyal ilişkilerde yaşanan değişimler."
+  ],
+  [
+    "psikoloji-konulari/yas-kayip",
+    "Yas ve Kayıp",
+    "Kayıp deneyiminin duygusal ve sosyal yönlerini ele alan bilgilendirici başlıklar."
+  ],
+  [
+    "psikoloji-konulari/travma-zorlayici-yasantilar",
+    "Travma ve Zorlayıcı Yaşantılar",
+    "Zorlayıcı olayların etkilerini ve güvenlik duygusuyla ilişkisini anlamaya yönelik içerikler."
+  ],
+  [
+    "psikoloji-konulari/dusunceler-davranislar",
+    "Düşünceler ve Davranışlar",
+    "Düşünce kalıpları, alışkanlıklar ve karar verme süreçleri üzerine bilgiler."
+  ],
+  [
+    "psikoloji-konulari/is-orgut-psikolojisi",
+    "İş ve Örgüt Psikolojisi",
+    "Çalışma yaşamı, çalışan iyi oluşu, aidiyet ve iş ilişkilerine psikolojik bakış."
+  ],
+  [
+    "psikoloji-konulari/uyku-dinlenme",
+    "Uyku ve Dinlenme",
+    "Uyku alışkanlıkları, dinlenme ve psikolojik iyilik hâli arasındaki bağlantılar."
+  ],
+  [
+    "psikoloji-konulari/beden-yeme-aliskanliklari",
+    "Beden Algısı ve Yeme Davranışları",
+    "Beden algısı, yemekle ilişki ve öz değerlendirme süreçleri hakkında içerikler."
+  ],
+  [
+    "psikoloji-konulari/sosyal-iliskiler",
+    "Sosyal İlişkiler ve İletişim",
+    "Arkadaşlık, sosyal aidiyet, yalnızlık ve kişilerarası sınırlarla ilgili başlıklar."
+  ],
+  [
+    "psikoloji-konulari/kisilik-bireysel-farkliliklar",
+    "Kişilik ve Bireysel Farklılıklar",
+    "Kişilik özellikleri, mizaç ve bireysel farklılıkların gündelik yaşama yansımaları."
+  ],
+  [
+    "psikoloji-konulari/gelisim-norocesitlilik",
+    "Gelişim ve Nöroçeşitlilik",
+    "Yaşam boyu gelişim ile farklı gelişim ve öğrenme örüntülerine ilişkin temel bilgiler."
+  ],
+  [
+    "psikoloji-konulari/dijital-yasam-yapay-zeka",
+    "Dijital Yaşam ve Yapay Zekâ",
+    "Dijital teknolojiler, sosyal medya ve yapay zekâ etkileşimlerinin psikolojik yönleri."
+  ],
+  [
+    "psikoloji-konulari/psikolojik-degerlendirme",
+    "Psikolojik Değerlendirme ve Psikoeğitim",
+    "Psikolojik kavramları, değerlendirme süreçlerini ve bilimsel bilginin sınırlarını tanıtan içerikler."
+  ],
+  [
+    "psikoloji-konulari/yasam-donemleri-yakinlik",
+    "Yaşam Dönemleri ve Yakınlık",
+    "Yaşam geçişleri, yakınlık, kişisel sınırlar ve ilişkisel değişimler üzerine bilgiler."
   ]
 ]
