@@ -19,7 +19,8 @@ try {
         await tab.locator("meta[name=description]").getAttribute("content"),
         desc,
       );
-      assert.equal(await tab.locator("input,form,textarea").count(), 0);
+      assert.equal(await tab.locator("form,textarea").count(), 0);
+      assert.equal(await tab.locator("input").count(), path === "sss" ? 1 : 0);
       await tab.evaluate(() => document.fonts.ready);
       assert.ok(
         await tab.evaluate(
@@ -37,7 +38,7 @@ try {
         );
         assert.equal(await tab.locator(".reading").count(), 2);
         await tab.locator(".reading").first().click();
-        await tab.waitForSelector("details[open]");
+        await tab.waitForSelector(".psychology-post .article-toc");
         await tab.goto("/");
         if (process.env.SHOTS)
           await tab.screenshot({ path: "/tmp/" + width + ".png" });
@@ -50,8 +51,19 @@ try {
         await tab.waitForURL("**/iletisim", { timeout: 3000 });
       }
       if (path === "sss") {
-        await tab.locator("summary").first().press("Enter");
-        assert.equal(await tab.locator("details[open]").count(), 1);
+        assert.equal(await tab.locator(".faq-results-list details").count(), 24);
+        await tab.locator(".faq-item summary").first().press("Enter");
+        assert.equal(await tab.locator(".faq-results-list details[open]").count(), 1);
+        await tab.locator("#faq-query").fill("ucret");
+        assert.ok(await tab.locator(".faq-results-list details").count() >= 1);
+        await tab.locator("#faq-query").fill("psikoeğitim");
+        assert.ok(await tab.locator(".faq-results-list details").count() >= 1);
+        await tab.locator("#faq-query").fill("zzzyok");
+        assert.equal(await tab.locator(".faq-results-list details").count(), 0);
+        assert.ok(await tab.locator(".faq-no-results").isVisible());
+        await tab.locator("#faq-query").fill("");
+        assert.equal(await tab.locator(".faq-results-list details").count(), 24);
+        assert.equal(await tab.locator(".faq-contact a[href='/iletisim']").count(), 1);
       }
     }
     console.log(width, "OK");
