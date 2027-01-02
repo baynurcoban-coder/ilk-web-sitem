@@ -1,7 +1,8 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import pages from "./src/pages.json" with { type: "json" };
 const html = readFileSync("dist/index.html", "utf8");
 for (const [path, title, description] of pages) {
+  if (path.includes("/")) mkdirSync("dist/" + path.slice(0, path.lastIndexOf("/")), { recursive: true });
   writeFileSync(
     "dist/" + (path || "index") + ".html",
     html
