@@ -21,10 +21,10 @@ import "@fontsource-variable/lora";
 import "@fontsource-variable/lora/wght-italic.css";
 import "./style.css";
 import pages from "./pages.json";
+import psychologyCategories from "./psychology-categories.json";
 
-const current = pages.findIndex(
-  ([path]) => path === location.pathname.split("/")[1].replace(/\.html$/, ""),
-);
+const currentPath = decodeURI(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
+const current = pages.findIndex(([path]) => path === currentPath);
 const link = (i: number) => "/" + pages[i][0];
 import content from "./content.json";
 const { profile, topics, questions, posts, contact } = content;
@@ -129,13 +129,13 @@ function Header() {
           id="nav"
           className={(open ? "flex" : "hidden") + " xl:flex items-center gap-6"}
         >
-          {pages.slice(0, 6).map(([, title], i) => (
+          {[0, 1, 8, 2, 4, 5].map((i) => (
             <a
-              key={title}
+              key={pages[i][0]}
               href={link(i)}
-              aria-current={current === i ? "page" : undefined}
+              aria-current={current === i || (i === 8 && current > 8) ? "page" : undefined}
             >
-              {i === 5 ? "SSS" : title}
+              {i === 5 ? "SSS" : pages[i][1]}
             </a>
           ))}
           <ContactLink />
@@ -164,6 +164,38 @@ function Topics() {
           </article>
         );
       })}
+    </div>
+  );
+}
+function PsychologyTopicsIndex() {
+  return (
+    <div className="psychology-topics">
+      <p className="topics-lead">İnsan davranışını, duyguları ve ilişkileri farklı yönleriyle anlamak için hazırlanan konu rehberlerini keşfedebilirsiniz. Bu alan genel psikoeğitim amaçlıdır; tanı veya kişisel değerlendirme yerine geçmez.</p>
+      <div className="topic-category-grid">
+        {psychologyCategories.map((category) => (
+          <a className="topic-category-card" key={category.slug} href={"/psikoloji-konulari/" + category.slug}>
+            <span className="topic-category-label">PSİKOLOJİ KONULARI</span>
+            <h2>{category.title}</h2>
+            <p>{category.description}</p>
+            <span className="topic-category-link">Konuları keşfet <ArrowUpRight size={17} aria-hidden="true" /></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+}
+function PsychologyCategory() {
+  const category = psychologyCategories.find((item) => "/psikoloji-konulari/" + item.slug === "/" + currentPath);
+  if (!category) return <p>Bu kategori henüz hazırlanmadı.</p>;
+  return (
+    <div className="psychology-category">
+      <a className="more" href="/psikoloji-konulari"><ArrowRight className="back-arrow" size={17} aria-hidden="true" /> Tüm psikoloji konuları</a>
+      <p className="topics-lead">{category.description}</p>
+      <h2>Bu kategoride ele alınacak konular</h2>
+      <ul className="category-subtopics">
+        {category.subtopics.map((topic) => <li key={topic}>{topic}</li>)}
+      </ul>
+      <p className="category-editorial-note">Bu başlıkların ayrıntılı yazıları editoryal hazırlık aşamasındadır. Henüz yayımlanmamış yazılara yönlendiren bağlantılar bulunmamaktadır.</p>
     </div>
   );
 }
@@ -288,9 +320,12 @@ function Home() {
   );
 }
 function Content() {
+  if (current > 8) return <PsychologyCategory />;
   switch (current) {
     case 1:
       return <About />;
+    case 8:
+      return <PsychologyTopicsIndex />;
     case 2:
       return (
         <>
@@ -413,7 +448,7 @@ function App() {
             <section
               className={
                 "wrap content py-16 " +
-                (current === 2 || current === 1 ? "" : "narrow")
+                (current === 2 || current === 1 || current >= 8 ? "" : "narrow")
               }
             >
               <Content />
