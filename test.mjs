@@ -50,6 +50,14 @@ try {
         await tab.click(".hero .button");
         await tab.waitForURL("**/iletisim", { timeout: 3000 });
       }
+      if (path === "iletisim") {
+        assert.equal(await tab.locator(".contact-channel").count(), 3);
+        assert.equal(await tab.locator("a[href='https://wa.me/905438561248']").count(), 1);
+        assert.equal(await tab.locator("a[href='mailto:b.aynurcoban@gmail.com']").count(), 1);
+        assert.equal(await tab.locator("a[href='tel:+905438561248']").count(), 1);
+        assert.equal(await tab.locator(".contact-page form").count(), 0);
+        assert.ok(await tab.locator(".contact-safety").isVisible());
+      }
       if (path === "sss") {
         assert.equal(await tab.locator(".faq-results-list details").count(), 24);
         await tab.locator(".faq-item summary").first().press("Enter");
