@@ -13,14 +13,14 @@ header {
   z-index: 2;
   border-bottom: 1px solid #273e3112;
 }
-nav,
+#nav,
 .more,
 .button,
 footer {
   font-size: 14px;
   font-weight: 650;
 }
-nav a[aria-current],
+#nav a[aria-current],
 a:hover {
   text-decoration: underline;
   text-underline-offset: 8px;
@@ -39,7 +39,7 @@ a:hover {
   padding: 16px 26px;
   transition: 0.25s;
 }
-nav .button {
+#nav .button {
   padding: 13px 21px;
   margin-left: 12px;
 }
@@ -115,6 +115,7 @@ article:nth-child(3) {
   background-position: right 60%;
 }
 .inner h1 {
+  overflow-wrap: anywhere;
   font-size: clamp(36px, 4vw, 72px);
   max-width: 55%;
 }
@@ -132,7 +133,7 @@ details[open] svg {
   outline-offset: 4px;
 }
 @media (max-width: 1279px) {
-  nav {
+  #nav {
     position: absolute;
     inset: 100% 0 auto;
     background: #fffdf8;
@@ -268,7 +269,7 @@ details[open] svg {
   flex: none;
 }
 @media (max-width: 1279px) {
-  nav {
+  #nav {
     max-height: calc(100dvh - 90px);
     overflow: auto;
   }

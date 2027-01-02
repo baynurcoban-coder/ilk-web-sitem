@@ -9,7 +9,7 @@ try {
   const tab = await browser.newPage({ baseURL: "http://127.0.0.1:4173" });
   const errors = [];
   tab.on("pageerror", (e) => errors.push(e));
-  for (const width of [1440, 768, 375, 320]) {
+  for (const width of [1440, 1280, 768, 375, 320]) {
     await tab.setViewportSize({ width, height: 900 });
     for (const [path, title, desc] of pages) {
       await tab.goto("/" + path);
@@ -28,6 +28,12 @@ try {
         ),
         path + " " + width,
       );
+      assert.ok(await tab.evaluate(() =>
+        [...document.querySelectorAll("main nav")].every((nav) =>
+          getComputedStyle(nav).position === "static" &&
+          nav.scrollWidth <= nav.clientWidth && nav.scrollHeight <= nav.clientHeight
+        )
+      ), path + " navigation " + width);
       if (!path) {
         assert.equal(await tab.locator(".hero + div .intro img").count(), 1);
         assert.ok(
@@ -45,7 +51,7 @@ try {
         if (width < 1280) {
           await tab.click("#toggle");
           await tab.keyboard.press("Escape");
-          assert.ok(await tab.locator("nav").isHidden());
+          assert.ok(await tab.locator("#nav").isHidden());
         }
         await tab.click(".hero .button");
         await tab.waitForURL("**/iletisim", { timeout: 3000 });

@@ -13,9 +13,9 @@ Vite önizlemeleri yalnızca 127.0.0.1 üzerinde açılır. Playwright 4289, Lig
 
 ## Kapsam
 
-- Eski test.mjs ve npm test korunur. Bu komut için ayrı terminalde npm run preview ile 4173 üzerinde derlenmiş site açık olmalı. BROWSER=firefox seçeneği mevcut. SHOTS ayarlamayın, eski komut maskesiz yerel görüntü üretebilir.
-- 72 işlev testi sekiz rotayı üç motor ve üç boyutta açar. Ekran boyutları 1440×900, 768×1024 ve 390×844. Tablet ve telefonda dokunma etkin. Fiziksel cihaz testi değildir.
-- 24 axe denetimi Chromium üzerinde üç boyutta çalışır. WCAG 2.0, 2.1 ve 2.2 A/AA ile ilişkili seçili axe etiketleri kullanılır. İhlaller testi durdurur. İnsan incelemesi gereken kural kimlikleri rapordaki audit ekinde bulunur. Tek başına uygunluk beyanı sağlamaz.
+- npm test, 84 rotayı 1440, 1280, 768, 375 ve 320 piksel genişlikte denetler. Bu komut için ayrı terminalde npm run preview ile 4173 üzerinde derlenmiş site açık olmalı. BROWSER=firefox seçeneği mevcut. SHOTS ayarlamayın, eski komut maskesiz yerel görüntü üretebilir.
+- 756 işlev testi 84 rotayı üç motor ve üç boyutta açar. Ekran boyutları 1440×900, 768×1024 ve 390×844. Tablet ve telefonda dokunma etkin. Fiziksel cihaz testi değildir.
+- 252 axe denetimi Chromium üzerinde üç boyutta çalışır. WCAG 2.0, 2.1 ve 2.2 A/AA ile ilişkili seçili axe etiketleri kullanılır. İhlaller testi durdurur. İnsan incelemesi gereken kural kimlikleri rapordaki audit ekinde bulunur. Tek başına uygunluk beyanı sağlamaz.
 - Chromium için üç ana sayfa düzeni referansı sürümlenir. Metin, imza, profil ve form alanları gizlenir. Yükleme ve başlıklar ayrıca denetlenir. Karşılaştırma toleransı %0,1. Varsayılan çalıştırma eksik referansı oluşturmaz. Yalnızca onaylı tasarım değişikliği için Linux üzerinde npm run test:visual -- --update-snapshots=all çalıştırıp farkları gözden geçirin.
 - Tek proje örneği için npm run test:e2e -- --project=firefox-mobile kullanın. npm run test:axe yalnızca axe grubunu yürütür.
 - Lighthouse varsayılan mobil laboratuvar profilinde her rota için tek ölçüm yapar. reports/lighthouse.json yalnızca rotayı, puanları ve denetim kimliklerini tutar. Ölçüm hataları başarısızlık sayılır. Puanlar için otomatik bir geçiş eşiği tanımlanmamıştır. Karşılaştırma için yüksüz ortamda ayrı koşuların ortancasını alın.

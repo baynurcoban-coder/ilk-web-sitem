@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
-import { createElement, useState } from "react";
+import { createElement, useEffect, useState } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -685,6 +685,33 @@ function Content() {
   }
 }
 function App() {
+  useEffect(() => {
+    function followFragment() {
+      const hash = location.hash;
+      if (!hash) return;
+      let id;
+      try {
+        id = decodeURIComponent(hash.slice(1));
+      } catch {
+        return;
+      }
+      const target = document.getElementById(id);
+      if (!target?.matches("main, main h2, main article, main details")) return;
+      if (target instanceof HTMLDetailsElement) target.open = true;
+      target.tabIndex = -1;
+      target.focus({ preventScroll: true });
+      target.scrollIntoView();
+      // Initial font loading can move the heading after React mounts.
+      document.fonts.ready.then(() => {
+        if (location.hash === hash && document.activeElement === target)
+          target.scrollIntoView();
+      });
+    }
+    followFragment();
+    window.addEventListener("hashchange", followFragment);
+    return () => window.removeEventListener("hashchange", followFragment);
+  }, []);
+
   if (current < 0) return <a href="/">Sayfa bulunamadı. Ana sayfaya dön</a>;
   const [, title, description] = pages[current];
   document.title = title + " | Psikolog Aynur Çoban";
