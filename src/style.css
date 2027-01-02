@@ -370,3 +370,28 @@ details[open] svg {
 @media (max-width: 900px) { .topic-category-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 620px) { .topic-category-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .topic-category-card { transition: none; } }
+
+/* Psikoloji Konuları: başlangıç rehberleri, içindekiler ve okuma kartları */
+.category-guide-link {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin:16px 0 38px;padding:22px 26px;background:#d7e9ef;border:1px solid #bacbbe;border-radius:18px;color:#304b40;text-decoration:none}
+.category-guide-link strong {max-width:65ch;font-family:"Lora Variable",serif;font-size:21px;line-height:1.4}
+.category-guide-link span,.article-related span {display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;white-space:nowrap}
+.psychology-article {max-width:850px;margin:0 auto;background:transparent;padding:0}
+.psychology-article .article-breadcrumbs {display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:13px;margin-bottom:30px}
+.psychology-article .article-lead {font-size:18px;line-height:1.75}
+.psychology-article section {margin-top:40px}
+.psychology-article h2 {font-size:clamp(26px,3vw,38px);margin-bottom:18px;scroll-margin-top:35px}
+.psychology-article p + p {margin-top:16px}
+.psychology-article .article-toc {margin-top:40px;padding:26px;background:#f7faf9;border:1px solid #bacbbe;border-radius:20px}
+.psychology-article .article-toc h2 {font-size:23px;margin-bottom:14px}
+.psychology-article .article-toc ul {list-style:disc;padding-left:24px;display:grid;gap:10px}
+.psychology-article .article-toc a {text-underline-offset:4px}
+.psychology-article .article-references {list-style:disc;padding-left:24px}
+.psychology-article .article-references li {padding:7px 0}
+.psychology-article .article-references a {display:inline-flex;gap:5px;align-items:center;overflow-wrap:anywhere}
+.psychology-article .article-editor-note {margin-top:20px;font-size:13px;line-height:1.65;color:#52665a}
+.psychology-article .article-related {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.psychology-article .article-related a {display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:19px;border-radius:14px;background:#e5ede6;border:1px solid #bacbbe;color:#304b40;text-decoration:none}
+.psychology-article .article-related a:nth-child(2) {background:#d7e9ef}
+.psychology-article .article-related a strong {font-family:"Lora Variable",serif;font-weight:600;font-size:17px;line-height:1.5}
+.psychology-article .article-related a:hover {border-color:#304b40;text-decoration:underline}
+@media(max-width:760px){.psychology-article .article-related {grid-template-columns:1fr}.category-guide-link {align-items:flex-start;flex-direction:column}}
