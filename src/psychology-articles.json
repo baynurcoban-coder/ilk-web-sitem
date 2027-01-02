@@ -4,7 +4,7 @@
     "categorySlug": "kaygi-stres",
     "slug": "baslangic-rehberi",
     "title": "Kaygı nedir; korku ve stresle nasıl ayrılır?",
-    "lead": "### Alt konu dizini",
+    "lead": "Gelecekle ilgili endişeler, belirli korkular, stres kaynakları ve bunların günlük yaşamdaki etkileri bu bölümde açıklanır. Kaygı yaşamak tek başına bir ruhsal bozukluk anlamına gelmez.",
     "shortAnswer": "Kaygı daha çok gelecekteki olası tehditlerin beklentisiyle, korku mevcut ya da yakın tehditle ilişkilidir. Stres ise zorlayıcı durumlara verilen psikolojik ve fizyolojik tepkileri kapsar. Bunlar gerçek hayatta bir arada yaşanabilir.",
     "sections": [
       {
@@ -48,7 +48,7 @@
     "categorySlug": "duygu-duzenleme",
     "slug": "baslangic-rehberi",
     "title": "Duygu düzenleme ne anlama gelir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Duygular yalnızca olumlu ve olumsuz olarak sınıflandırılamaz; insanların koşullara verdiği anlamlı tepkiler arasında yer alırlar. Bu kategori duyguları tanıma, adlandırma ve davranışlarla ilişkilerini ele alır.",
     "shortAnswer": "Duygu düzenleme, kişinin hangi duyguları, ne zaman ve nasıl yaşadığı ya da ifade ettiğiyle ilişkili süreçlerin genel adıdır. Duyguları düzenlemek, onları her durumda bastırmak anlamına gelmez.",
     "sections": [
       {
@@ -88,7 +88,7 @@
     "categorySlug": "oz-deger-ozguven",
     "slug": "baslangic-rehberi",
     "title": "Öz güven ile öz saygı aynı şey midir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Bu bölüm öz saygı, sosyal karşılaştırma, kendilik değerlendirmeleri, mükemmeliyetçilik ve kişinin kendisiyle kurduğu ilişkiyi anlaşılır bir dille ele alır.",
     "shortAnswer": "Öz güven belirli bir görevi yapabilme veya durumla baş edebilme beklentisiyle ilişkilendirilebilirken, öz saygı kişinin kendisine yönelik genel değerlendirmesini anlatmak için kullanılır. Kavramlar ilişkili olsa da eş anlamlı değildir.",
     "sections": [
       {
@@ -124,7 +124,7 @@
     "categorySlug": "romantik-iliskiler-baglanma",
     "slug": "baslangic-rehberi",
     "title": "Bağlanma örüntüleri ilişkilere nasıl yansıyabilir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Romantik ilişkiler güven, yakınlık, iletişim, sınır ve anlaşmazlık gibi birçok psikolojik süreci içerir. Bu bölüm ilişki dinamiklerini etiketleyici ve suçlayıcı bir dil kullanmadan açıklar.",
     "shortAnswer": "Bağlanma kuramı, yakın ilişkilerde güvenlik ve yakınlık beklentilerinin nasıl gelişebileceğini anlamaya yönelik bir çerçevedir. Tek bir davranışa bakarak kişinin bağlanma biçimini kesin olarak sınıflandırmak mümkün değildir.",
     "sections": [
       {
@@ -160,7 +160,7 @@
     "categorySlug": "aile-iliskileri",
     "slug": "baslangic-rehberi",
     "title": "Aile içi iletişim neden farklı deneyimlenir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Aile üyeleri arasındaki iletişim, değişen roller, kuşaklar arası beklentiler ve ebeveynlik deneyimleri bu kategori altında ele alınır.",
     "shortAnswer": "Aile ilişkileri bireylerin birbirinden etkilendiği, gelişimsel ve toplumsal koşullar içinde değişebilen ilişki ağlarıdır. İletişim güçlüklerini tek bir aile üyesinin kişilik özelliğine indirgemek çoğu zaman açıklayıcı değildir.",
     "sections": [
       {
@@ -200,7 +200,7 @@
     "categorySlug": "ergenlik",
     "slug": "baslangic-rehberi",
     "title": "Ergenlikte kimlik gelişimi neden önemlidir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Ergenlik dönemindeki duygusal, bilişsel ve sosyal değişimler; kimlik, okul, akran ilişkileri, aile iletişimi ve dijital yaşamla birlikte incelenir.",
     "shortAnswer": "Ergenlik; biyolojik, bilişsel ve sosyal gelişimin hızlandığı, kişinin ilişkiler, değerler ve benlik algısı üzerine daha fazla düşündüğü bir dönemdir. Değişimler herkes için aynı hızda veya biçimde yaşanmaz.",
     "sections": [
       {
@@ -236,7 +236,7 @@
     "categorySlug": "yas-kayip",
     "slug": "baslangic-rehberi",
     "title": "Yas herkes için aynı sırayla mı ilerler?",
-    "lead": "### Alt konu dizini",
+    "lead": "Ölüm, ayrılık, taşınma, göç, iş kaybı ve başka önemli değişiklikler kişinin alışılmış yaşam düzenini etkileyebilir. Bu bölüm kayıp deneyimlerini tek bir doğru yas biçimi varmış gibi ele almaz.",
     "shortAnswer": "Yas deneyimi kişiden kişiye ve kaybın özelliklerine göre değişir. İnsanlar özlem, üzüntü, öfke veya uyuşukluk gibi çeşitli duygular yaşayabilir; bu tepkilerin zorunlu ve evrensel bir sırayla ortaya çıkması gerekmez.",
     "sections": [
       {
@@ -272,7 +272,7 @@
     "categorySlug": "travma-zorlayici-yasantilar",
     "slug": "baslangic-rehberi",
     "title": "Zorlayıcı olaydan sonra verilen tepkiler neler olabilir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Zorlayıcı olayların psikolojik etkileri ve güvenlik duygusuyla ilişkisi bu bölümde bilimsel ve duyarlı bir dille açıklanır. Her zorlayıcı deneyim aynı sonuçlara yol açmaz.",
     "shortAnswer": "Travmatik ya da ciddi biçimde zorlayıcı bir olayın ardından bazı kişilerde istemsiz anılar, kaçınma, uyarılmışlık ve duygu durum değişiklikleri görülebilir. Ancak bu tepkilerin varlığı otomatik olarak travma sonrası stres bozukluğu tanısı anlamına gelmez.",
     "sections": [
       {
@@ -312,7 +312,7 @@
     "categorySlug": "dusunceler-davranislar",
     "slug": "baslangic-rehberi",
     "title": "Ruminasyon ile endişe aynı şey midir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Tekrarlayıcı düşünceler, karar verme, erteleme ve kaçınma gibi süreçleri psikolojik kavramlarla ele alıyoruz. Tek bir düşünme alışkanlığına bakılarak klinik tanı konulamaz.",
     "shortAnswer": "Endişe çoğu zaman gelecekteki belirsiz olasılıklara, ruminasyon ise sıklıkla geçmiş olaylara veya duygusal durumlara yönelen tekrarlayıcı düşünme ile açıklanır. İki süreç örtüşebilir; zaman yönelimi mutlak bir ayrım değildir.",
     "sections": [
       {
@@ -352,7 +352,7 @@
     "categorySlug": "is-orgut-psikolojisi",
     "slug": "baslangic-rehberi",
     "title": "Tükenmişlik nedir ve ne değildir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Çalışan iyi oluşu, iş stresleri, örgütsel ilişkiler, aidiyet ve iş yeri kültürü bu kategoride ele alınır. Bireysel etkenlerle örgütsel koşullar birbirine karıştırılmaz.",
     "shortAnswer": "WHO’nun ICD-11 tanımında tükenmişlik, başarıyla yönetilememiş kronik iş yeri stresinden kaynaklandığı düşünülen mesleki bir olgudur. Enerji tükenmesi, işe zihinsel uzaklaşma veya olumsuz tutum ve azalan mesleki yeterlik hissi boyutlarıyla tanımlanır; tıbbi hastalık olarak sınıflandırılmaz.",
     "sections": [
       {
@@ -396,7 +396,7 @@
     "categorySlug": "uyku-dinlenme",
     "slug": "baslangic-rehberi",
     "title": "Uyku ve stres arasındaki ilişki nedir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Uyku, dikkat, dinlenme, zihinsel yorgunluk ve gündelik işlevsellik bu bölümün konularıdır. Belirtiler fiziksel sağlıkla da ilişkili olabilir.",
     "shortAnswer": "Stres, uyku düzeninde değişikliklerle birlikte görülebilir; yetersiz veya bölünmüş uyku da günlük dikkat ve duygusal deneyimi etkileyebilir. Bununla birlikte uyku güçlüklerinin tek açıklaması psikolojik değildir.",
     "sections": [
       {
@@ -436,7 +436,7 @@
     "categorySlug": "beden-yeme-aliskanliklari",
     "slug": "baslangic-rehberi",
     "title": "Beden algısı yalnızca görünüşten mi ibarettir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Beden algısı, öz değer, sağlıkla ilgili düşünceler ve yeme davranışının psikolojik yönleri bu bölümde açıklanır. Yeme bozukluklarıyla ilgili bilgiler klinik hizmet sunumu olarak gösterilmez.",
     "shortAnswer": "Beden algısı, kişinin bedenini nasıl algıladığı ve değerlendirdiğiyle ilgilidir; yalnızca ölçülerden veya dış görünüşten ibaret değildir. Sosyal çevre ve kültürel mesajlar değerlendirmeleri etkileyebilir.",
     "sections": [
       {
@@ -476,7 +476,7 @@
     "categorySlug": "sosyal-iliskiler",
     "slug": "baslangic-rehberi",
     "title": "Hayır demekte zorlanmak neyle ilişkili olabilir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Arkadaşlıklar, yakın ilişkiler, sınırlar ve kendini ifade etme biçimleri insanın sosyal yaşamının önemli parçalarıdır.",
     "shortAnswer": "Bir isteği reddetmekte zorlanma; ilişkideki beklentiler, çatışma kaygısı, kişinin sınır anlayışı veya sosyal bağlamıyla ilişkili olabilir. Tek bir davranıştan bir kişilik özelliği ya da psikiyatrik tanı çıkarılamaz.",
     "sections": [
       {
@@ -516,7 +516,7 @@
     "categorySlug": "kisilik-bireysel-farkliliklar",
     "slug": "baslangic-rehberi",
     "title": "İçe dönüklük ile sosyal kaygı aynı şey midir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Kişilik özellikleri, mizaç, bireysel değerler ve psikolojik esneklik insan davranışlarının çeşitliliğini anlamaya katkı sağlar.",
     "shortAnswer": "İçe dönüklük kişilik eğilimleriyle ilgili bir kavramdır; sosyal kaygı ise başkalarınca değerlendirilme ve sosyal durumlarla ilişkili korku veya endişeyi içerebilir. Bir kişinin içe dönük olması tek başına sosyal kaygı yaşadığı anlamına gelmez.",
     "sections": [
       {
@@ -556,7 +556,7 @@
     "categorySlug": "gelisim-norocesitlilik",
     "slug": "baslangic-rehberi",
     "title": "Dikkat dağınıklığı her zaman DEHB anlamına gelir mi?",
-    "lead": "### Alt konu dizini",
+    "lead": "Gelişim, dikkat, öğrenme, nöroçeşitlilik ve aile-okul iş birliği bu bölümde bilimsel bilgilerle açıklanır.",
     "shortAnswer": "Hayır. Dikkat ve odaklanma güçlüğü farklı nedenlerle görülebilir. DEHB değerlendirmesi belirtilerin başlangıcı, sürekliliği, birden fazla ortamda ortaya çıkması ve işlevselliğe etkisi gibi ölçütleri kapsar.",
     "sections": [
       {
@@ -596,7 +596,7 @@
     "categorySlug": "dijital-yasam-yapay-zeka",
     "slug": "baslangic-rehberi",
     "title": "Sosyal medya herkesin psikolojisini aynı biçimde mi etkiler?",
-    "lead": "### Alt konu dizini",
+    "lead": "Sosyal medya, dijital iletişim, yapay zekâ, çevrim içi ilişkiler ve dikkat gibi konuları psikoloji araştırmaları ışığında ele alacağız.",
     "shortAnswer": "Hayır. Dijital deneyimler kişinin yaşı, kullanım biçimi, sosyal bağlamı ve içerikle kurduğu ilişki gibi etkenlere göre değişebilir. Sosyal medya kullanımının tüm insanlar üzerinde tek yönlü ve aynı etkisi olduğunu söylemek bilimsel açıdan aşırı genelleme olur.",
     "sections": [
       {
@@ -636,7 +636,7 @@
     "categorySlug": "psikolojik-degerlendirme",
     "slug": "baslangic-rehberi",
     "title": "Psikolojik test ile tanı aynı şey midir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Psikolojik değerlendirme süreçleri, bilimsel ölçme, psikoeğitim ve ruh sağlığı alanındaki temel kavramlar hakkında açıklamalar içerir.",
     "shortAnswer": "Hayır. Psikolojik ölçek ve testler belirli özellikleri veya belirtileri standartlaştırılmış biçimde ölçmek için kullanılabilir; tek bir test puanı tek başına her zaman tanı koymaz. Testin amacı, geçerliği, normları ve yorumlama yetkisi önemlidir.",
     "sections": [
       {
@@ -676,7 +676,7 @@
     "categorySlug": "yasam-donemleri-yakinlik",
     "slug": "baslangic-rehberi",
     "title": "Yakınlık ve kişisel sınırlar nasıl ilişkilidir?",
-    "lead": "### Alt konu dizini",
+    "lead": "Yaşam boyunca değişen yakın ilişkiler, mahremiyet, rıza, ebeveynliğe geçiş ve yaşlanma deneyimleri bilimsel ve kapsayıcı bir dille ele alınır.",
     "shortAnswer": "Yakın ilişkilerde yakınlık ve bireysel sınırlar birlikte bulunabilir. Rıza ve mahremiyet, kişinin kendi deneyimini anlamak ve ilişkilerde iletişim kurmak açısından önemli kavramlardır.",
     "sections": [
       {
