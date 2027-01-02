@@ -1,0 +1,6 @@
+interface:
+  display_name: "Site bakımı ve izleme"
+  short_description: "Bakım risklerini ve izleme planını çıkar"
+  default_prompt: "$website-maintenance-monitoring ile bakım risklerini ve izleme planını çıkar. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

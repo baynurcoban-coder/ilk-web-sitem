@@ -1,0 +1,6 @@
+interface:
+  display_name: "Kalite ve test"
+  short_description: "Tarayıcı ve erişilebilirlik testlerini seç"
+  default_prompt: "$quality-assurance ile tarayıcı ve erişilebilirlik testlerini seç. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

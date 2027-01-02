@@ -1,0 +1,6 @@
+interface:
+  display_name: "Randevu ve iletişim"
+  short_description: "Randevu ve bildirim akışını değerlendir"
+  default_prompt: "$appointment-communication ile randevu ve bildirim akışını değerlendir. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

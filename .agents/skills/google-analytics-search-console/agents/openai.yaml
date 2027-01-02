@@ -1,0 +1,6 @@
+interface:
+  display_name: "Analytics ve Search Console"
+  short_description: "Gizlilik odaklı ölçüm planını değerlendir"
+  default_prompt: "$google-analytics-search-console ile gizlilik odaklı ölçüm planını değerlendir. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: true

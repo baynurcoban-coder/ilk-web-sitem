@@ -1,0 +1,170 @@
+[
+  {
+    "id": "sss-01",
+    "question": "İlk psikolojik görüşmede neler konuşulabilir?",
+    "answer": "Genellikle kişinin hangi konuda destek aradığı ve görüşmeden ne beklediği konuşulur. Nereden başlayacağını bilememek de ilk konuşmanın bir parçası olabilir.",
+    "category": "Görüşmeler hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-02",
+    "question": "Nereden başlayacağımı bilmiyorsam ne yapabilirim?",
+    "answer": "Bir konuyu eksiksiz anlatmak zorunda değilsiniz. Sizi son zamanlarda düşündüren bir durumdan, duygudan ya da bu görüşmeden beklentinizden başlayabilirsiniz. Bu açıklama genel bilgilendirmedir; şu anda siteden görüşme randevusu alınmıyor.",
+    "category": "Görüşmeler hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-03",
+    "question": "Her şeyi ilk görüşmede anlatmam gerekir mi?",
+    "answer": "Hayır. Bir görüşmede neleri paylaşmak istediğinizi belirlemek kişinin kendi hızına ve koşullarına bağlıdır. Her ayrıntıyı ilk anda anlatma zorunluluğu olduğu düşünülmemelidir.",
+    "category": "Görüşmeler hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-04",
+    "question": "Görüşmenin amacı nasıl belirlenir?",
+    "answer": "Genel olarak görüşmelerin konusu, kişinin ihtiyaçları ve beklentileri birlikte değerlendirilerek netleştirilebilir. Belirli bir hedefin herkes için aynı biçimde belirlenmesi beklenmez.",
+    "category": "Görüşmeler hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-05",
+    "question": "Psikolojik destek süresi neye göre değişir?",
+    "answer": "Herkes için geçerli bir görüşme sayısı yoktur. Süre, kişinin ihtiyaçlarına ve desteğin amacına göre değişebilir.",
+    "category": "Görüşmeler hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-06",
+    "question": "Görüşmelerin sıklığı nasıl belirlenir?",
+    "answer": "Görüşme sıklığı kişinin ihtiyacına, başvurulan hizmetin kapsamına ve profesyonelin değerlendirmesine göre farklılaşabilir. Bu sitede şu anda aktif randevu hizmeti bulunmuyor.",
+    "category": "Görüşmeler hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-07",
+    "question": "Psikolog ile psikiyatrist arasındaki fark nedir?",
+    "answer": "Psikiyatrist tıp eğitimi sonrası psikiyatri uzmanlığı almış hekimdir; tıbbi değerlendirme yapabilir ve gerektiğinde ilaç reçete edebilir. Psikolog ise psikoloji lisans eğitimi alır. Uygulama yetkileri, ek eğitimler ve çalışma koşulları mevzuata göre değerlendirilmelidir.",
+    "category": "Psikoloji hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-08",
+    "question": "Psikolojik destek almak için bir tanı gerekir mi?",
+    "answer": "Psikolojik konuları öğrenmek veya bir güçlüğü değerlendirmek istemek için önceden tanı almış olmak zorunlu değildir. Bununla birlikte tanı ve tedavi gerektiren durumlar yetkili sağlık profesyonelleri tarafından değerlendirilmelidir.",
+    "category": "Psikoloji hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-09",
+    "question": "Psikoeğitim nedir?",
+    "answer": "Psikoeğitim; duygu, düşünce, davranış ve psikolojik süreçler hakkında bilimsel bilgiyi anlaşılır biçimde paylaşma yaklaşımıdır. Tek başına kişisel tanı ya da tedavi anlamına gelmez.",
+    "category": "Psikoloji hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-10",
+    "question": "Psikolojik testler tek başına tanı koyar mı?",
+    "answer": "Hayır. Bir testin amacı, geçerliği, değerlendirme bağlamı ve yorumlayan kişinin yetkisi önemlidir. Tek bir ölçek puanı çoğu zaman kapsamlı klinik değerlendirmenin yerine geçmez.",
+    "category": "Psikoloji hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-11",
+    "question": "Psikoloji yazıları kişisel değerlendirme yerine geçer mi?",
+    "answer": "Hayır. Sitedeki yazılar genel bilgilendirme amaçlıdır. Kişiye özel değerlendirme, tanı veya tedavi önerisi olarak kullanılmamalıdır.",
+    "category": "Site ve içerikler",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-12",
+    "question": "Araştırmalar bölümündeki bulgular herkes için geçerli midir?",
+    "answer": "Hayır. Bir araştırmanın sonuçları örneklemine, yöntemine ve çalışmanın yürütüldüğü koşullara bağlıdır. Her incelemede araştırmanın sınırlılıklarına da yer vermeye çalışıyoruz.",
+    "category": "Site ve içerikler",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-13",
+    "question": "Sitedeki bilimsel kaynaklara nasıl ulaşabilirim?",
+    "answer": "Araştırma incelemelerinde yayın künyeleri ve özgün DOI bağlantıları bulunur. Diğer rehberlerde ilgili temel kaynaklara bağlantılar sunulur. Bazı içeriklerin yayın öncesi kaynak eşleştirmesi hâlen devam etmektedir.",
+    "category": "Site ve içerikler",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-14",
+    "question": "Yeni psikoloji yazıları ekleniyor mu?",
+    "answer": "Sitede psikoloji kavramlarını açıklayan rehberler, gündelik yaşam üzerine yazılar ve araştırma incelemeleri için ayrı bölümler planlanmıştır. Yeni içerikler editoryal incelemenin ardından hazırlanıp yayımlanabilir.",
+    "category": "Site ve içerikler",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-15",
+    "question": "Çevrim içi görüşmelerde hangi koşullar önemlidir?",
+    "answer": "Güvenli bir bağlantı, uygun bir cihaz ve konuşmaların başkaları tarafından duyulmadığı bir ortam önemlidir. Bu sitede çevrim içi görüşme yapılmıyor.",
+    "category": "Online görüşme hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-16",
+    "question": "Çevrim içi görüşme öncesinde neler sorulabilir?",
+    "answer": "Görüşmeyi kimin yürüteceği, hangi uygulamanın kullanılacağı ve kişisel bilgilerin nasıl korunacağı önceden sorulabilir.",
+    "category": "Online görüşme hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-17",
+    "question": "Online görüşmede bağlantı kesilirse ne yapılır?",
+    "answer": "Bağlantı kesilirse hangi kanaldan yeniden iletişim kurulacağının önceden belirlenmesi yararlı olur.",
+    "category": "Online görüşme hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-18",
+    "question": "Online görüşmede mahremiyet neden önemlidir?",
+    "answer": "Görüşmenin başkaları tarafından duyulmaması, kullanılan cihazın ve iletişim kanalının güvenliği ile kişisel verilerin nasıl işlendiği dikkate alınmalıdır. Hiçbir dijital ortam için mutlak gizlilik garantisi verilmemelidir.",
+    "category": "Online görüşme hakkında",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-19",
+    "question": "Gizlilik her durumda mutlak mıdır?",
+    "answer": "Mahremiyet ve kişisel verilerin korunması önemlidir; ancak hukuki yükümlülükler ve kişinin güvenliğiyle ilgili özel durumlar bulunabilir. Geçerli koşullar kullanılacak hizmetin niteliğine ve mevzuata göre açıklanmalıdır.",
+    "category": "Gizlilik ve iletişim",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-20",
+    "question": "Bu siteden randevu alınabiliyor mu?",
+    "answer": "Hayır. Bu site psikoloji konularında bilgi sunar. İletişim kanallarından da randevu verilmiyor.",
+    "category": "Gizlilik ve iletişim",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-21",
+    "question": "Bu sitede ücret bilgisi veya randevu hizmeti var mı?",
+    "answer": "Hayır. Sitede ücret bilgisi paylaşılmıyor ve randevu alınmıyor.",
+    "category": "Gizlilik ve iletişim",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-22",
+    "question": "Site üzerinden mesaj gönderebilir miyim?",
+    "answer": "Şu anda sitede çalışan bir mesaj gönderme formu bulunmuyor. İletişim sayfasında kanalların güncel durumu hakkında bilgi alabilirsiniz.",
+    "category": "Gizlilik ve iletişim",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-23",
+    "question": "İletişim mesajında sağlık bilgilerimi paylaşmalı mıyım?",
+    "answer": "Hayır. Lütfen WhatsApp veya e-posta üzerinden sağlık geçmişinizi, tanı bilgilerinizi, raporlarınızı ya da başkalarına ait özel bilgileri göndermeyin.",
+    "category": "Gizlilik ve iletişim",
+    "status": "editorial-review"
+  },
+  {
+    "id": "sss-24",
+    "question": "Acil bir tehlike durumunda ne yapmalıyım?",
+    "answer": "Kendinizin veya başka bir kişinin güvenliği açısından acil tehlike söz konusuysa Türkiye'de 112'yi arayın veya en yakın acil servise başvurun. Bu site acil müdahale hizmeti sunmaz.",
+    "category": "Gizlilik ve iletişim",
+    "status": "editorial-review"
+  }
+]

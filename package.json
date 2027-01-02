@@ -1,0 +1,49 @@
+{
+  "name": "site",
+  "version": "1.0.0",
+  "description": "İlk web sitesi projem - Web geliştirme çalışmaları",
+  "scripts": {
+    "test": "npm run build && npm run build:preview && node test.mjs && npm run test:publication",
+    "test:publication": "node --test tests/publication.test.mjs",
+    "build:preview": "vite build --mode editorial && node routes.mjs",
+    "build": "tsc --noEmit && node production.mjs",
+    "dev": "vite",
+    "preview": "vite preview --mode editorial",
+    "preview:production": "vite preview --mode production",
+    "test:e2e": "playwright test",
+    "test:visual": "playwright test visual.spec.ts",
+    "test:axe": "playwright test axe.spec.ts",
+    "test:lh": "node tests/lighthouse.mjs",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/baynurcoban-coder/ilk-web-sitem.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/baynurcoban-coder/ilk-web-sitem/issues"
+  },
+  "homepage": "https://github.com/baynurcoban-coder/ilk-web-sitem#readme",
+  "dependencies": {
+    "@fontsource-variable/lora": "^6.0.3",
+    "@fontsource-variable/manrope": "^6.0.1",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lighthouse": "13.9.1",
+    "playwright": "1.66.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,45 @@
+name: Site tests
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  quality:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/feature/terapi-site'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run build:preview
+      - run: ./node_modules/.bin/playwright install --with-deps chromium firefox webkit
+        id: browsers
+      - run: npm run test:e2e
+      - name: Lighthouse
+        if: "!cancelled() && steps.browsers.outcome == 'success'"
+        run: npm run test:lh
+      - name: Existing smoke tests
+        if: "!cancelled() && steps.browsers.outcome == 'success'"
+        run: npm test
+      - name: Test reports
+        if: "!cancelled()"
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            playwright-report/
+            reports/lighthouse.json
+          retention-days: 7
+          if-no-files-found: warn

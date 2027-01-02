@@ -1,0 +1,6 @@
+interface:
+  display_name: "Cloudflare ve Wrangler dağıtımı"
+  short_description: "Yayın hazırlığını ve geri dönüşü incele"
+  default_prompt: "$cloudflare-wrangler-deployment ile yayın hazırlığını ve geri dönüşü incele. Bulguları değişiklik yapmadan Türkçe sun."
+policy:
+  allow_implicit_invocation: false

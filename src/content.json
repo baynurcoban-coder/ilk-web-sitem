@@ -1,0 +1,82 @@
+{
+  "profile": {
+    "name": "Aynur Çoban",
+    "role": "Psikolog",
+    "intro": "Bazen bir konuşma bittikten sonra da aklımızda sürer. Yazılarımda böyle gündelik deneyimlerden yola çıkarak duygularımızı, düşüncelerimizi ve ilişkilerimizi ele alıyorum.",
+    "bio": "Bu sayfalarda eğitimimi, geçmiş çalışmalarımı ve psikoloji alanındaki ilgi konularımı anlatıyorum.",
+    "education": []
+  },
+  "contact": {
+    "notice": "Genel sorularınız ve yazılarla ilgili görüşleriniz için iletişim kanallarını kullanabilirsiniz. Lütfen sağlık bilgilerinizi veya başkalarına ait özel bilgileri paylaşmayın.",
+    "phone": "+90 543 856 12 48",
+    "whatsapp": "905438561248",
+    "email": "b.aynurcoban@gmail.com"
+  },
+  "topics": [
+    {
+      "icon": "Waves",
+      "title": "Bireysel Psikolojik Danışmanlık",
+      "body": "Bireysel görüşmelerde duyguları, düşünceleri ve davranışları anlamlandırmaya; kişinin ihtiyaçlarını ve yaşam koşullarını değerlendirmeye yönelik geçmiş çalışmalarım bulunuyor."
+    },
+    {
+      "icon": "Sprout",
+      "title": "Çocuk Gelişimi ve Gelişimsel Süreçler",
+      "body": "İstanbul Üniversitesi Çocuk Gelişimi lisans eğitimim, bilişsel, duygusal ve sosyal gelişim ile aile ve çevrenin gelişimdeki rolünü ele aldığım akademik temelimin bir parçası."
+    },
+    {
+      "icon": "UsersRound",
+      "title": "Ergen Danışmanlığı",
+      "body": "Özellikle 15–17 yaş dönemindeki kimlik gelişimi, bağımsızlaşma, aile ve arkadaşlık ilişkileri ile duygusal değişimler üzerinde durduğum konular arasında."
+    },
+    {
+      "icon": "House",
+      "title": "Aile Danışmanlığı",
+      "body": "Ailelerle yürüttüğüm geçmiş görüşme deneyimim çerçevesinde aile içi iletişimi, farklı ihtiyaçları ve ilişkisel süreçleri önemsiyorum."
+    },
+    {
+      "icon": "HeartHandshake",
+      "title": "Çift ve İlişki Danışmanlığı",
+      "body": "Yakın ilişkilerde iletişim, güven, duygusal ihtiyaçlar, beklentiler ve kişisel sınırlar, psikolojik açıdan ilgilendiğim konular arasında yer alıyor."
+    },
+    {
+      "icon": "MessagesSquare",
+      "title": "Grup Çalışmaları ve Psikoeğitim",
+      "body": "Mesleki geçmişimde grup çalışmaları ve psikoeğitim faaliyetlerinde yer aldım. Psikoloji bilgisini anlaşılır ve gündelik yaşamla bağlantılı biçimde paylaşmayı önemsiyorum."
+    },
+    {
+      "icon": "BriefcaseBusiness",
+      "title": "İş ve Örgüt Psikolojisi",
+      "body": "Çalışan deneyimi, iş yaşamında psikolojik iyi oluş, örgütsel aidiyet, iletişim ve organizasyonel gelişim; kurumsal çalışmalarımın ve yüksek lisans eğitimimin odağında."
+    }
+  ],
+  "questions": [
+    [
+      "İlk psikolojik görüşmede neler konuşulabilir?",
+      "Genellikle kişinin hangi konuda destek aradığı ve görüşmeden ne beklediği konuşulur. Nereden başlayacağını bilememek de ilk konuşmanın bir parçası olabilir."
+    ],
+    [
+      "Çevrim içi görüşmelerde hangi koşullar önemlidir?",
+      "Güvenli bir bağlantı, uygun bir cihaz ve konuşmaların başkaları tarafından duyulmadığı bir ortam önemlidir. Bu sitede çevrim içi görüşme yapılmıyor."
+    ],
+    [
+      "Psikolojik destek süresi neye göre değişir?",
+      "Herkes için geçerli bir görüşme sayısı yoktur. Süre, kişinin ihtiyaçlarına ve desteğin amacına göre değişebilir."
+    ],
+    [
+      "Bu sitede ücret bilgisi veya randevu hizmeti var mı?",
+      "Hayır. Sitede ücret bilgisi paylaşılmıyor ve randevu alınmıyor."
+    ]
+  ],
+  "posts": [
+    [
+      "Bir duyguyu adlandırmak",
+      "“Kötü hissediyorum” dediğiniz bir anı düşünün. O anı biraz daha yakından tarif etseniz hangi kelimeleri seçerdiniz? Hayal kırıklığı, öfke ve endişe bazen bir arada bulunabilir.",
+      "Örneğin bir arkadaşınız buluşmayı iptal ettiğinde hem üzülmüş hem de rahatlamış olabilirsiniz. Birini seçmek zorunda değilsiniz. Her iki duygunun da size hangi ihtiyacınızı hatırlattığını düşünebilirsiniz."
+    ],
+    [
+      "Yanıt vermeden önce zaman istemek",
+      "Bir davet geldiğinde takviminize bakmadan evet dediğiniz oluyor mu? Bazen karşımızdakini bekletmemek için kendi ihtiyacımızı düşünmeden yanıt veririz.",
+      "“Planıma bakıp akşam sana dönebilir miyim?” gibi bir cümle size düşünme alanı açabilir. Bu arada hem zamanınızı hem enerjinizi değerlendirebilir, ardından söz verdiğiniz zamanda yanıtınızı paylaşabilirsiniz."
+    ]
+  ]
+}

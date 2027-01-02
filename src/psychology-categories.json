@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "kaygi-stres",
+    "title": "Kaygı ve Stres",
+    "description": "Kaygı, endişe ve stresin günlük yaşamdaki yansımalarını anlamaya yönelik içerik alanı.",
+    "subtopics": [
+      "Kaygı nedir?",
+      "Stres tepkisi",
+      "Sürekli endişe",
+      "Kaygının bedensel belirtileri"
+    ]
+  },
+  {
+    "slug": "duygu-duzenleme",
+    "title": "Duygular ve Duygu Düzenleme",
+    "description": "Duyguları tanıma, ifade etme ve zorlayıcı duygularla ilişki kurmaya dair başlıklar.",
+    "subtopics": [
+      "Duyguları tanımak",
+      "Öfkeyi anlamak",
+      "Duygusal yoğunluk",
+      "Duygu düzenleme stratejileri"
+    ]
+  },
+  {
+    "slug": "oz-deger-ozguven",
+    "title": "Öz Değer ve Özgüven",
+    "description": "Kendilik algısı, öz eleştiri ve kişinin kendi değerini değerlendirme biçimleri.",
+    "subtopics": [
+      "Öz değer",
+      "Özgüven",
+      "Kendini başkalarıyla kıyaslamak",
+      "Öz şefkat"
+    ]
+  },
+  {
+    "slug": "romantik-iliskiler-baglanma",
+    "title": "Romantik İlişkiler ve Bağlanma",
+    "description": "Yakın ilişkilerde bağ kurma, beklentiler ve ilişkisel örüntüler üzerine okumalar.",
+    "subtopics": [
+      "Bağlanma biçimleri",
+      "İlişkilerde güven",
+      "İlişki kaygısı",
+      "Sınırlar ve ihtiyaçlar"
+    ]
+  },
+  {
+    "slug": "aile-iliskileri",
+    "title": "Aile İlişkileri",
+    "description": "Aile içi roller, iletişim biçimleri ve aile yaşamının psikolojik yönleri.",
+    "subtopics": [
+      "Aile içi iletişim",
+      "Ebeveyn-çocuk ilişkisi",
+      "Aile içi sınırlar",
+      "Kuşaklar arası farklılıklar"
+    ]
+  },
+  {
+    "slug": "ergenlik",
+    "title": "Ergenlik ve Genç Yetişkinlik",
+    "description": "Kimlik gelişimi, bağımsızlaşma ve sosyal ilişkilerde yaşanan değişimler.",
+    "subtopics": [
+      "Ergenlikte duygular",
+      "Kimlik arayışı",
+      "Akran ilişkileri",
+      "Özerklik"
+    ]
+  },
+  {
+    "slug": "yas-kayip",
+    "title": "Yas ve Kayıp",
+    "description": "Kayıp deneyiminin duygusal ve sosyal yönlerini ele alan bilgilendirici başlıklar.",
+    "subtopics": [
+      "Yas tepkileri",
+      "Kayıpla yaşamaya uyum",
+      "Belirsiz kayıp",
+      "Yas hakkında yanlış inanışlar"
+    ]
+  },
+  {
+    "slug": "travma-zorlayici-yasantilar",
+    "title": "Travma ve Zorlayıcı Yaşantılar",
+    "description": "Zorlayıcı olayların etkilerini ve güvenlik duygusuyla ilişkisini anlamaya yönelik içerikler.",
+    "subtopics": [
+      "Travmatik stres",
+      "Güvenlik hissi",
+      "Tetikleyiciler",
+      "Destek arama"
+    ]
+  },
+  {
+    "slug": "dusunceler-davranislar",
+    "title": "Düşünceler ve Davranışlar",
+    "description": "Düşünce kalıpları, alışkanlıklar ve karar verme süreçleri üzerine bilgiler.",
+    "subtopics": [
+      "Otomatik düşünceler",
+      "Erteleme",
+      "Ruminasyon",
+      "Davranış döngüleri"
+    ]
+  },
+  {
+    "slug": "is-orgut-psikolojisi",
+    "title": "İş ve Örgüt Psikolojisi",
+    "description": "Çalışma yaşamı, çalışan iyi oluşu, aidiyet ve iş ilişkilerine psikolojik bakış.",
+    "subtopics": [
+      "İş stresi",
+      "Tükenmişlik",
+      "Örgütsel aidiyet",
+      "Psikolojik esneklik"
+    ]
+  },
+  {
+    "slug": "uyku-dinlenme",
+    "title": "Uyku ve Dinlenme",
+    "description": "Uyku alışkanlıkları, dinlenme ve psikolojik iyilik hâli arasındaki bağlantılar.",
+    "subtopics": [
+      "Uyku düzeni",
+      "Uyku ve stres",
+      "Dinlenme",
+      "Zihinsel toparlanma"
+    ]
+  },
+  {
+    "slug": "beden-yeme-aliskanliklari",
+    "title": "Beden Algısı ve Yeme Davranışları",
+    "description": "Beden algısı, yemekle ilişki ve öz değerlendirme süreçleri hakkında içerikler.",
+    "subtopics": [
+      "Beden algısı",
+      "Yeme davranışlarını etkileyen duygular",
+      "Sosyal karşılaştırma",
+      "Kendilik algısı"
+    ]
+  },
+  {
+    "slug": "sosyal-iliskiler",
+    "title": "Sosyal İlişkiler ve İletişim",
+    "description": "Arkadaşlık, sosyal aidiyet, yalnızlık ve kişilerarası sınırlarla ilgili başlıklar.",
+    "subtopics": [
+      "Arkadaşlık ilişkileri",
+      "Yalnızlık",
+      "İletişim güçlükleri",
+      "Hayır diyebilmek"
+    ]
+  },
+  {
+    "slug": "kisilik-bireysel-farkliliklar",
+    "title": "Kişilik ve Bireysel Farklılıklar",
+    "description": "Kişilik özellikleri, mizaç ve bireysel farklılıkların gündelik yaşama yansımaları.",
+    "subtopics": [
+      "Kişilik özellikleri",
+      "Mizaç",
+      "İçe dönüklük ve dışa dönüklük",
+      "Bireysel farklılıklar"
+    ]
+  },
+  {
+    "slug": "gelisim-norocesitlilik",
+    "title": "Gelişim ve Nöroçeşitlilik",
+    "description": "Yaşam boyu gelişim ile farklı gelişim ve öğrenme örüntülerine ilişkin temel bilgiler.",
+    "subtopics": [
+      "Gelişim dönemleri",
+      "Nöroçeşitlilik",
+      "Öğrenme farklılıkları",
+      "Gelişimsel ihtiyaçlar"
+    ]
+  },
+  {
+    "slug": "dijital-yasam-yapay-zeka",
+    "title": "Dijital Yaşam ve Yapay Zekâ",
+    "description": "Dijital teknolojiler, sosyal medya ve yapay zekâ etkileşimlerinin psikolojik yönleri.",
+    "subtopics": [
+      "Sosyal medya ve karşılaştırma",
+      "Dijital sınırlar",
+      "Yapay zekâ ile etkileşim",
+      "Teknoloji ve dikkat"
+    ]
+  },
+  {
+    "slug": "psikolojik-degerlendirme",
+    "title": "Psikolojik Değerlendirme ve Psikoeğitim",
+    "description": "Psikolojik kavramları, değerlendirme süreçlerini ve bilimsel bilginin sınırlarını tanıtan içerikler.",
+    "subtopics": [
+      "Psikolojik değerlendirme nedir?",
+      "Psikoeğitim",
+      "Testler hakkında merak edilenler",
+      "Bilimsel kaynak okumak"
+    ]
+  },
+  {
+    "slug": "yasam-donemleri-yakinlik",
+    "title": "Yaşam Dönemleri ve Yakınlık",
+    "description": "Yaşam geçişleri, yakınlık, kişisel sınırlar ve ilişkisel değişimler üzerine bilgiler.",
+    "subtopics": [
+      "Yaşam geçişleri",
+      "Yakınlık ve mahremiyet",
+      "Yetişkinlikte değişim",
+      "Kişisel sınırlar"
+    ]
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "slug": "gizlilik-kvkk",
+    "title": "Gizlilik Politikası",
+    "intro": "Bu sayfa, psikoloji içeriklerini okumak ve iletişim kanallarına ulaşmak için tasarlanan web sitesinin mevcut geliştirme sürümünü açıklayan yayın öncesi bir taslaktır. Nihai veri işleme koşulları henüz doğrulanmamıştır.",
+    "sections": [
+      {
+        "title": "Sitenin amacı",
+        "paragraphs": [
+          "Bu internet sitesi psikolojiye ilişkin genel bilgilendirme, yazı ve araştırma incelemeleri sunmak amacıyla hazırlanmıştır. Sitedeki içerikler kişisel tanı, tedavi ya da psikolojik danışmanlık hizmetinin yerine geçmez."
+        ]
+      },
+      {
+        "title": "Web sitesi içi işlemler",
+        "paragraphs": [
+          "Mevcut geliştirme sürümünde site içinde çalışan mesaj gönderme, randevu, hesap oluşturma veya yorum yayımlama formu bulunmamaktadır. Sık Sorulan Sorular araması tarayıcıda yapılacak şekilde tasarlanmıştır; arama ifadesinin bir sunucuya gönderilmesi için özel bir uygulama bağlantısı tanımlanmamıştır.",
+          "Barındırma altyapısında IP adresi, erişim zamanı ve teknik istek bilgileri işlenip işlenmediği, varsa hangi sağlayıcıda ne kadar tutulduğu ve yurt dışına aktarım koşulları yayın öncesinde teyit edilecektir."
+        ]
+      },
+      {
+        "title": "Harici iletişim kanalları",
+        "paragraphs": [
+          "İletişim sayfasındaki WhatsApp, e-posta ve telefon bağlantıları ziyaretçinin kendi tercih ettiği harici iletişim uygulamasını açar. Bu bağlantılar üzerinden paylaşılan içerikler ilgili hizmet sağlayıcıların veri işleme koşullarına da tabi olabilir.",
+          "Lütfen ilk mesajınızda sağlık geçmişi, tanı, tedavi veya benzeri hassas kişisel bilgileri paylaşmayın. Bu kanallar acil destek hattı değildir."
+        ]
+      },
+      {
+        "title": "Güvenlik ve saklama",
+        "paragraphs": [
+          "Uygulamaya bağlı yeni bir form veya veri tabanı henüz etkinleştirilmemiştir. Sunucu logları, olası yedeklemeler, e-posta ve mesaj saklama süreleri ile bunlara erişen taraflar belirlenmeden kesin bir saklama süresi veya mutlak güvenlik taahhüdü verilemez."
+        ]
+      },
+      {
+        "title": "Diğer belgeler",
+        "paragraphs": [
+          "KVKK kapsamında hangi veri işleme faaliyetlerinin gerçekleştiği, hukuki sebepleri ve ilgili kişi hakları ayrı aydınlatma metninde açıklanacaktır. Çerezlerin teknik denetimi tamamlandığında çerez tablosu ayrıca güncellenecektir."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kvkk-aydinlatma",
+    "title": "KVKK Aydınlatma Metni",
+    "intro": "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında hazırlanmakta olan yayın öncesi metindir. Fiilî veri akışları, veri sorumlusu sıfatı ve hizmet sağlayıcılar tam olarak doğrulanmadan nihai aydınlatma olarak kullanılmamalıdır.",
+    "sections": [
+      {
+        "title": "Veri sorumlusunun kimliği",
+        "paragraphs": [
+          "Web sitesinin kişisel veri işleme amaç ve vasıtalarını belirleyen veri sorumlusu, varsa temsilcisi, tebligata elverişli adresi ve başvuru kanalları yayın öncesi kesinleştirilmelidir. Site sahibinin adı tek başına bütün veri sorumlusu yükümlülüklerinin doğrulandığı anlamına gelmez."
+        ]
+      },
+      {
+        "title": "Kişisel veriler ve toplama yöntemi",
+        "paragraphs": [
+          "Site içinde kullanıcı hesabı, gönderim formu veya yorum toplama sistemi etkin değildir. SSS araması tarayıcıda çalışır. Barındırma hizmetine ait IP adresi, erişim zamanı ve güvenlik loglarının niteliği; isteğe bağlı WhatsApp, telefon veya e-posta iletişimindeki veri akışları ayrı ayrı tespit edilmelidir."
+        ]
+      },
+      {
+        "title": "İşleme amaçları ve hukuki sebepler",
+        "paragraphs": [
+          "Teknik hizmetin sunulması, güvenlik olaylarının yönetimi ve doğrudan iletişim taleplerine yanıt verilmesi gibi olası faaliyetler birbirinden ayrılmalıdır. Her faaliyetin dayandığı 6698 sayılı Kanun'un 5. maddesindeki somut işleme şartı, varsa özel nitelikli veri için 6. madde koşulu belirlenmeden genel bir hukuki sebep beyanı yapılmayacaktır."
+        ]
+      },
+      {
+        "title": "Aktarımlar ve saklama süreleri",
+        "paragraphs": [
+          "Barındırma sağlayıcısı, ağ/güvenlik hizmetleri, e-posta ve mesajlaşma uygulamalarının veri işleme rolleri; yurt içi/yurt dışı aktarım ihtimali; aktarım amacı, alıcı grupları ve saklama ölçütleri henüz denetlenmemiştir. Doğrulanmayan bilgiler kesin gerçekmiş gibi sunulmaz."
+        ]
+      },
+      {
+        "title": "İlgili kişilerin hakları ve başvuru",
+        "paragraphs": [
+          "6698 sayılı Kanun'un 11. maddesi kapsamındaki haklar; verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işleme amacını öğrenme, mevzuattaki koşullara göre düzeltme veya silme isteme ve diğer kanuni hakları içerir.",
+          "Bu hakların kullanılmasına yönelik usul ve veri sorumlusuna ulaşılabilecek doğrulanmış başvuru adresi, yayın öncesinde açıkça eklenecektir. Genel iletişim e-postasının otomatik olarak hukuki başvuru kanalı olduğu varsayılmamalıdır."
+        ]
+      },
+      {
+        "title": "Aydınlatma ve açık rıza ayrımı",
+        "paragraphs": [
+          "Aydınlatma, açık rıza talebinden ayrı yürütülür. İleride isteğe bağlı çerez, iletişim formu veya başka bir açık rıza gerektiren özellik eklenirse her faaliyetin bilgi verme ve rıza adımları ayrıca tasarlanacaktır."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cerez-politikasi",
+    "title": "Çerez Politikası",
+    "intro": "Bu sayfa geliştirme sürümündeki çerez yaklaşımına ilişkin taslaktır. Tarayıcı depolaması, CDN, güvenlik araçları ve gerçek barındırma davranışı teknik olarak doğrulanmadan çerez kullanımı hakkında kesin bir liste verilmez.",
+    "sections": [
+      {
+        "title": "Çerez nedir?",
+        "paragraphs": [
+          "Çerezler, bir web sitesini ziyaret ettiğinizde tarayıcınızda saklanabilen küçük veri parçalarıdır. Benzer amaçlarla tarayıcı depolama alanları veya üçüncü taraf teknolojiler de kullanılabilir."
+        ]
+      },
+      {
+        "title": "Mevcut uygulama kodu",
+        "paragraphs": [
+          "İncelenen geliştirme kodunda reklam, ziyaretçi analitiği veya isteğe bağlı pazarlama çerezi oluşturan bir entegrasyon tanımlı değildir. Bu tespit, barındırma altyapısının hiçbir çerez veya benzeri teknolojiyi kullanmadığını kanıtlamaz.",
+          "Siteye entegre edilen bir çerez tercih paneli veya rıza banner'ı şu anda bulunmamaktadır. Gerekmeyen veya doğrulanmamış bir rıza bildirimi göstermemek için bu alan yayın öncesinde teknik denetime bırakılmıştır."
+        ]
+      },
+      {
+        "title": "Zorunlu ve isteğe bağlı teknolojiler",
+        "paragraphs": [
+          "Eğer altyapıda hizmeti sağlamak veya güvenliği korumak için zorunlu çerezler bulunursa adları, sağlayıcıları, amaçları ve kullanım süreleri doğrulanarak burada listelenecektir. İsteğe bağlı analitik, reklam veya benzer çerezler sonradan eklenirse uygulanacak hukuki şartlar ve gerekiyorsa tercih mekanizması ayrıca kurulacaktır."
+        ]
+      },
+      {
+        "title": "Tarayıcı ayarları",
+        "paragraphs": [
+          "Tarayıcınızın çerez ve site verisi ayarlarından mevcut kayıtları inceleyebilir veya silebilirsiniz. Bazı teknik kayıtlar için tarayıcı dışında hizmet sağlayıcı ayarları da geçerli olabilir."
+        ]
+      },
+      {
+        "title": "Yayın öncesi teknik denetim",
+        "paragraphs": [
+          "Gerçek alan adında ağ istekleri, Set-Cookie başlıkları, document.cookie, localStorage ve sessionStorage kullanımının, üçüncü taraf içeriklerin ve güvenlik servislerinin kontrolü gerekmektedir. Denetim sonucunda çerez envanteri ve aydınlatma metni somut bilgilerle güncellenecektir."
+        ]
+      }
+    ]
+  }
+]
