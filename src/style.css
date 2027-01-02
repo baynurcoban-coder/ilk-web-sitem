@@ -455,3 +455,29 @@ details[open] svg {
 .contact-emergency {margin-top:32px;border-top:1px solid #bacbbe;padding-top:20px;font-size:14px}
 @media(max-width:850px){.contact-channel-grid{grid-template-columns:1fr}.contact-channel a{margin-top:16px;padding-top:0}}
 @media(max-width:520px){.contact-safety{flex-direction:column;gap:10px}}
+
+/* Hukuki bilgi taslakları: bölümlenmiş okunabilir sayfa düzeni */
+.legal-policy { max-width: 850px; margin-inline: auto; }
+.legal-draft-status {
+  display: flex; align-items: center; gap: 12px;
+  padding: 15px 19px; border: 1px solid #bacbbe; border-radius: 14px;
+  background: #f7faf9; color: #304b40; font-size: 13px; margin-bottom: 28px;
+}
+.legal-draft-status svg { flex: none; }
+.legal-links { display: flex; gap: 12px; flex-wrap: wrap; margin: 22px 0 36px; }
+.legal-links a {
+  display: inline-flex; gap: 7px; align-items: center; padding: 10px 15px;
+  border: 1px solid #bacbbe; border-radius: 16px; background: #f7faf9;
+  color: #304b40; font-size: 13px; overflow-wrap: anywhere;
+}
+.legal-policy section + section { border-top: 1px solid #bacbbe; padding-top: 32px; }
+.legal-policy section { margin-top: 36px; }
+.legal-policy section h2 { color: #304b40; font-size: clamp(24px,2.7vw,34px); margin-bottom: 18px; }
+.legal-policy section p + p { margin-top: 18px; }
+.legal-policy-footer { border-top: 1px solid #bacbbe; padding-top: 24px; margin-top: 40px; font-size: 14px; overflow-wrap: anywhere; }
+.contact-legal-links { display: flex; gap: 12px 20px; flex-wrap: wrap; margin-top: 20px; }
+@media (max-width: 620px) {
+  .legal-draft-status { align-items: flex-start; }
+  .legal-links { flex-direction: column; align-items: flex-start; }
+  .contact-legal-links { flex-direction: column; align-items: flex-start; }
+}
