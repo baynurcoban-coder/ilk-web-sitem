@@ -14,18 +14,38 @@
   "topics": [
     {
       "icon": "Waves",
-      "title": "Kaygı ve Stres",
-      "body": "Günlük yaşamda baskı hissettiğiniz anları, bedeninizdeki işaretleri ve kaygıya eşlik eden düşünceleri birlikte inceleyebiliriz."
-    },
-    {
-      "icon": "HeartHandshake",
-      "title": "İlişkiler ve İletişim",
-      "body": "Yakın ilişkilerde tekrarlayan çatışmaları, ihtiyaçlarınızı ifade etmeyi ve kişisel sınırlarınızı konuşabiliriz."
+      "title": "Bireysel Psikolojik Danışmanlık",
+      "body": "Bireysel görüşmelerde duyguları, düşünceleri ve davranışları anlamlandırmaya; kişinin ihtiyaçlarını ve yaşam koşullarını değerlendirmeye yönelik geçmiş çalışmalarım bulunuyor."
     },
     {
       "icon": "Sprout",
-      "title": "Öz Değer ve Özgüven",
-      "body": "Kendinizi başkalarıyla kıyasladığınız anlarda iç sesinizin size nasıl yaklaştığını ve seçimlerinizi nasıl etkilediğini araştırabiliriz."
+      "title": "Çocuk Gelişimi ve Gelişimsel Süreçler",
+      "body": "İstanbul Üniversitesi Çocuk Gelişimi lisans eğitimim, bilişsel, duygusal ve sosyal gelişim ile aile ve çevrenin gelişimdeki rolünü ele aldığım akademik temelimin bir parçası."
+    },
+    {
+      "icon": "UsersRound",
+      "title": "Ergen Danışmanlığı",
+      "body": "Özellikle 15–17 yaş dönemindeki kimlik gelişimi, bağımsızlaşma, aile ve arkadaşlık ilişkileri ile duygusal değişimler üzerinde durduğum konular arasında."
+    },
+    {
+      "icon": "House",
+      "title": "Aile Danışmanlığı",
+      "body": "Ailelerle yürüttüğüm geçmiş görüşme deneyimim çerçevesinde aile içi iletişimi, farklı ihtiyaçları ve ilişkisel süreçleri önemsiyorum."
+    },
+    {
+      "icon": "HeartHandshake",
+      "title": "Çift ve İlişki Danışmanlığı",
+      "body": "Yakın ilişkilerde iletişim, güven, duygusal ihtiyaçlar, beklentiler ve kişisel sınırlar, psikolojik açıdan ilgilendiğim konular arasında yer alıyor."
+    },
+    {
+      "icon": "MessagesSquare",
+      "title": "Grup Çalışmaları ve Psikoeğitim",
+      "body": "Mesleki geçmişimde grup çalışmaları ve psikoeğitim faaliyetlerinde yer aldım. Psikoloji bilgisini anlaşılır ve gündelik yaşamla bağlantılı biçimde paylaşmayı önemsiyorum."
+    },
+    {
+      "icon": "BriefcaseBusiness",
+      "title": "İş ve Örgüt Psikolojisi",
+      "body": "Çalışan deneyimi, iş yaşamında psikolojik iyi oluş, örgütsel aidiyet, iletişim ve organizasyonel gelişim; kurumsal çalışmalarımın ve yüksek lisans eğitimimin odağında."
     }
   ],
   "questions": [
