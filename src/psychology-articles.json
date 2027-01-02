@@ -1,0 +1,714 @@
+[
+  {
+    "id": "kaygi-stres",
+    "categorySlug": "kaygi-stres",
+    "slug": "baslangic-rehberi",
+    "title": "Kaygı nedir; korku ve stresle nasıl ayrılır?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Kaygı daha çok gelecekteki olası tehditlerin beklentisiyle, korku mevcut ya da yakın tehditle ilişkilidir. Stres ise zorlayıcı durumlara verilen psikolojik ve fizyolojik tepkileri kapsar. Bunlar gerçek hayatta bir arada yaşanabilir.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Bir görüşme öncesinde olumsuz değerlendirilmekten endişelenmek kaygıya; yaklaşan gerçek bir tehlikeden irkilmek korkuya örnek olabilir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Çarpıntı veya nefes darlığı yalnızca kaygıya bağlanmamalıdır; yeni, şiddetli veya açıklanamayan belirtilerde tıbbi değerlendirme gerekir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      },
+      {
+        "label": "NIMH — Health Topics",
+        "url": "https://www.nimh.nih.gov/health/topics"
+      },
+      {
+        "label": "NHS — Mental Health Conditions",
+        "url": "https://www.nhs.uk/mental-health/conditions/"
+      }
+    ],
+    "related": [
+      "duygu-duzenleme",
+      "dusunceler-davranislar",
+      "sosyal-iliskiler"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "duygu-duzenleme",
+    "categorySlug": "duygu-duzenleme",
+    "slug": "baslangic-rehberi",
+    "title": "Duygu düzenleme ne anlama gelir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Duygu düzenleme, kişinin hangi duyguları, ne zaman ve nasıl yaşadığı ya da ifade ettiğiyle ilişkili süreçlerin genel adıdır. Duyguları düzenlemek, onları her durumda bastırmak anlamına gelmez.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Öfkelendiğinde hemen tepki vermek yerine duygusunu fark edip bir sonraki adımı düşünmek, duygularla davranışlar arasında ayrım kurmaya örnektir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Yoğun ve kalıcı duygusal belirtilerin nedenini tek bir kişilik özelliğine bağlamamak gerekir. İşlevsellik etkileniyorsa profesyonel değerlendirme uygun olabilir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      },
+      {
+        "label": "WHO — Depressive Disorder",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
+      }
+    ],
+    "related": [
+      "kaygi-stres",
+      "oz-deger-ozguven",
+      "sosyal-iliskiler"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "oz-deger-ozguven",
+    "categorySlug": "oz-deger-ozguven",
+    "slug": "baslangic-rehberi",
+    "title": "Öz güven ile öz saygı aynı şey midir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Öz güven belirli bir görevi yapabilme veya durumla baş edebilme beklentisiyle ilişkilendirilebilirken, öz saygı kişinin kendisine yönelik genel değerlendirmesini anlatmak için kullanılır. Kavramlar ilişkili olsa da eş anlamlı değildir.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Bir insan sunum yaparken kendini yeterli hissetmeyebilir; bu, hayatının bütün alanlarında kendine aynı şekilde değer verdiği veya vermediği anlamına gelmez."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Bu başlıklar tanı değildir; öz eleştiri veya karşılaştırma konusunda herkes için geçerli tek bir açıklama ya da yöntem varsayılmamalıdır."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      }
+    ],
+    "related": [
+      "duygu-duzenleme",
+      "romantik-iliskiler-baglanma",
+      "kisilik-bireysel-farkliliklar"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "romantik-iliskiler-baglanma",
+    "categorySlug": "romantik-iliskiler-baglanma",
+    "slug": "baslangic-rehberi",
+    "title": "Bağlanma örüntüleri ilişkilere nasıl yansıyabilir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Bağlanma kuramı, yakın ilişkilerde güvenlik ve yakınlık beklentilerinin nasıl gelişebileceğini anlamaya yönelik bir çerçevedir. Tek bir davranışa bakarak kişinin bağlanma biçimini kesin olarak sınıflandırmak mümkün değildir.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Birinin mesajına geç cevap verilmesi, bazı insanlarda belirsizlik hissi yaratabilir; bu tepkinin nedeni her kişide aynı olmak zorunda değildir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Bağlanma etiketleri tanı değildir. Şiddet ve istismar içeren ilişkilerde sorun yalnızca “iletişim güçlüğü” olarak sunulmamalıdır."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Marriage and Relationships",
+        "url": "https://www.apa.org/topics/marriage-relationships"
+      }
+    ],
+    "related": [
+      "aile-iliskileri",
+      "sosyal-iliskiler",
+      "yasam-donemleri-yakinlik"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "aile-iliskileri",
+    "categorySlug": "aile-iliskileri",
+    "slug": "baslangic-rehberi",
+    "title": "Aile içi iletişim neden farklı deneyimlenir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Aile ilişkileri bireylerin birbirinden etkilendiği, gelişimsel ve toplumsal koşullar içinde değişebilen ilişki ağlarıdır. İletişim güçlüklerini tek bir aile üyesinin kişilik özelliğine indirgemek çoğu zaman açıklayıcı değildir.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Bir ergenin daha fazla özerklik istemesi ve ebeveynin güvenliği önemsemesi aynı konuda farklı beklentiler doğurabilir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Aile içi şiddet veya ihmal durumlarında öncelik güvenlik ve uygun uzman desteğidir; sıradan çatışma önerileri bu durumların yerine geçmez."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Parenting",
+        "url": "https://www.apa.org/topics/parenting"
+      },
+      {
+        "label": "APA — Marriage and Relationships",
+        "url": "https://www.apa.org/topics/marriage-relationships"
+      }
+    ],
+    "related": [
+      "romantik-iliskiler-baglanma",
+      "ergenlik",
+      "sosyal-iliskiler"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "ergenlik",
+    "categorySlug": "ergenlik",
+    "slug": "baslangic-rehberi",
+    "title": "Ergenlikte kimlik gelişimi neden önemlidir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Ergenlik; biyolojik, bilişsel ve sosyal gelişimin hızlandığı, kişinin ilişkiler, değerler ve benlik algısı üzerine daha fazla düşündüğü bir dönemdir. Değişimler herkes için aynı hızda veya biçimde yaşanmaz.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Arkadaş grubunun görüşlerine önem verme ile aileden daha fazla bağımsızlık isteme aynı dönemde görülebilir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Bu sayfa 15–17 yaş grubuyla ilgili bilgilendirme içerir. Ergenlerdeki yoğun ruhsal belirtiler yaşa uygun değerlendirmeyi gerektirir; çocuk ve ergenlere yönelik hizmet iddialarından ayrı tutulur."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "WHO — Mental Health of Adolescents",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+      }
+    ],
+    "related": [
+      "aile-iliskileri",
+      "sosyal-iliskiler",
+      "gelisim-norocesitlilik"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "yas-kayip",
+    "categorySlug": "yas-kayip",
+    "slug": "baslangic-rehberi",
+    "title": "Yas herkes için aynı sırayla mı ilerler?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Yas deneyimi kişiden kişiye ve kaybın özelliklerine göre değişir. İnsanlar özlem, üzüntü, öfke veya uyuşukluk gibi çeşitli duygular yaşayabilir; bu tepkilerin zorunlu ve evrensel bir sırayla ortaya çıkması gerekmez.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Yakınını kaybeden biri bazı günler gündelik işlerini sürdürebilir, başka bir gün yoğun özlem yaşayabilir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Yasın uzun sürmesi tek başına tanı belirlemez. Belirgin işlev kaybı, yoğun umutsuzluk veya güvenlik riski söz konusuysa uygun değerlendirme önemlidir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Grief and Loss",
+        "url": "https://www.apa.org/topics/grief/tools"
+      }
+    ],
+    "related": [
+      "duygu-duzenleme",
+      "travma-zorlayici-yasantilar",
+      "yasam-donemleri-yakinlik"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "travma-zorlayici-yasantilar",
+    "categorySlug": "travma-zorlayici-yasantilar",
+    "slug": "baslangic-rehberi",
+    "title": "Zorlayıcı olaydan sonra verilen tepkiler neler olabilir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Travmatik ya da ciddi biçimde zorlayıcı bir olayın ardından bazı kişilerde istemsiz anılar, kaçınma, uyarılmışlık ve duygu durum değişiklikleri görülebilir. Ancak bu tepkilerin varlığı otomatik olarak travma sonrası stres bozukluğu tanısı anlamına gelmez.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Ciddi bir olaydan sonra kişi belli ortamlardan uzak durmak isteyebilir; bu davranışın değerlendirilmesi yaşanan olayın özelliklerini de gerektirir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Bu içerik travma tedavisi sunduğuna ilişkin beyan değildir. Devam eden şiddet, güvenlik tehlikesi veya ağır belirtilerde uygun sağlık ve koruma mekanizmaları önceliklidir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "NIMH — Health Topics",
+        "url": "https://www.nimh.nih.gov/health/topics"
+      },
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      }
+    ],
+    "related": [
+      "kaygi-stres",
+      "yas-kayip",
+      "sosyal-iliskiler"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "dusunceler-davranislar",
+    "categorySlug": "dusunceler-davranislar",
+    "slug": "baslangic-rehberi",
+    "title": "Ruminasyon ile endişe aynı şey midir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Endişe çoğu zaman gelecekteki belirsiz olasılıklara, ruminasyon ise sıklıkla geçmiş olaylara veya duygusal durumlara yönelen tekrarlayıcı düşünme ile açıklanır. İki süreç örtüşebilir; zaman yönelimi mutlak bir ayrım değildir.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "“Yarın ne ters gidebilir?” düşüncesi endişeye, “Dün neden böyle konuştum?” düşüncesini yinelemek ruminasyona örnek olabilir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Tekrarlayıcı düşünceleri yalnızca irade eksikliği saymak doğru değildir. Kontrol güçlüğü ve işlev kaybı belirginse değerlendirme gerekir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      },
+      {
+        "label": "NIMH — Anxiety Disorders",
+        "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders"
+      }
+    ],
+    "related": [
+      "kaygi-stres",
+      "duygu-duzenleme",
+      "is-orgut-psikolojisi"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "is-orgut-psikolojisi",
+    "categorySlug": "is-orgut-psikolojisi",
+    "slug": "baslangic-rehberi",
+    "title": "Tükenmişlik nedir ve ne değildir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "WHO’nun ICD-11 tanımında tükenmişlik, başarıyla yönetilememiş kronik iş yeri stresinden kaynaklandığı düşünülen mesleki bir olgudur. Enerji tükenmesi, işe zihinsel uzaklaşma veya olumsuz tutum ve azalan mesleki yeterlik hissi boyutlarıyla tanımlanır; tıbbi hastalık olarak sınıflandırılmaz.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Çalışanın işine karşı giderek uzaklaşmış hissetmesi, süregelen iş stresinin etkilerinden biri olabilir; bunun tek nedeninin bireysel baş etme becerileri olduğu varsayılmamalıdır."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "WHO tükenmişliği özellikle iş bağlamıyla sınırlar. Ev, aile veya diğer alanlardaki her yorgunluğa aynı etiketi vermemeliyiz."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "WHO — Burn-out as an Occupational Phenomenon",
+        "url": "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon"
+      },
+      {
+        "label": "APA — Psychology Subfields",
+        "url": "https://www.apa.org/education-career/guide/subfields"
+      },
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      }
+    ],
+    "related": [
+      "dusunceler-davranislar",
+      "uyku-dinlenme",
+      "sosyal-iliskiler"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "uyku-dinlenme",
+    "categorySlug": "uyku-dinlenme",
+    "slug": "baslangic-rehberi",
+    "title": "Uyku ve stres arasındaki ilişki nedir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Stres, uyku düzeninde değişikliklerle birlikte görülebilir; yetersiz veya bölünmüş uyku da günlük dikkat ve duygusal deneyimi etkileyebilir. Bununla birlikte uyku güçlüklerinin tek açıklaması psikolojik değildir.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Yoğun bir dönemde uykuya dalmakta zorlanan bir kişinin gündüz dikkatini toplamakta güçlük çekmesi olasıdır."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Süregelen uykusuzluk, gündüz aşırı uykululuk veya başka yeni bedensel belirtiler varsa tıbbi nedenlerin de değerlendirilmesi gerekir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "CDC — Stress",
+        "url": "https://www.cdc.gov/howrightnow/emotion/stress/"
+      },
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      }
+    ],
+    "related": [
+      "kaygi-stres",
+      "duygu-duzenleme",
+      "is-orgut-psikolojisi"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "beden-yeme-aliskanliklari",
+    "categorySlug": "beden-yeme-aliskanliklari",
+    "slug": "baslangic-rehberi",
+    "title": "Beden algısı yalnızca görünüşten mi ibarettir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Beden algısı, kişinin bedenini nasıl algıladığı ve değerlendirdiğiyle ilgilidir; yalnızca ölçülerden veya dış görünüşten ibaret değildir. Sosyal çevre ve kültürel mesajlar değerlendirmeleri etkileyebilir.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Bir kişi farklı ortamlarda görünüşü hakkında farklı duygular yaşayabilir; bu durum tek başına bir tanı anlamına gelmez."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Yeme davranışında ciddi kısıtlama, fiziksel sağlık riskleri veya belirgin işlev kaybı söz konusu olduğunda uygun multidisipliner sağlık değerlendirmesi önemlidir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      },
+      {
+        "label": "NIMH — Health Topics",
+        "url": "https://www.nimh.nih.gov/health/topics"
+      }
+    ],
+    "related": [
+      "oz-deger-ozguven",
+      "sosyal-iliskiler",
+      "dijital-yasam-yapay-zeka"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "sosyal-iliskiler",
+    "categorySlug": "sosyal-iliskiler",
+    "slug": "baslangic-rehberi",
+    "title": "Hayır demekte zorlanmak neyle ilişkili olabilir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Bir isteği reddetmekte zorlanma; ilişkideki beklentiler, çatışma kaygısı, kişinin sınır anlayışı veya sosyal bağlamıyla ilişkili olabilir. Tek bir davranıştan bir kişilik özelliği ya da psikiyatrik tanı çıkarılamaz.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Bir arkadaşın davetini kabul etmek istemeyen kişi, karşı tarafı kırmamak için gereğinden uzun açıklamalar yapabilir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Sınır koyma önerileri şiddet, tehdit veya güç eşitsizliği bulunan ilişkilerde güvenlik değerlendirmesinin yerine geçmemelidir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Marriage and Relationships",
+        "url": "https://www.apa.org/topics/marriage-relationships"
+      },
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      }
+    ],
+    "related": [
+      "oz-deger-ozguven",
+      "romantik-iliskiler-baglanma",
+      "aile-iliskileri"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "kisilik-bireysel-farkliliklar",
+    "categorySlug": "kisilik-bireysel-farkliliklar",
+    "slug": "baslangic-rehberi",
+    "title": "İçe dönüklük ile sosyal kaygı aynı şey midir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "İçe dönüklük kişilik eğilimleriyle ilgili bir kavramdır; sosyal kaygı ise başkalarınca değerlendirilme ve sosyal durumlarla ilişkili korku veya endişeyi içerebilir. Bir kişinin içe dönük olması tek başına sosyal kaygı yaşadığı anlamına gelmez.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Kalabalık etkinliklerden sonra yalnız zaman geçirerek dinlenmeyi tercih etmek, insanların yanında yoğun korku yaşamakla aynı deneyim değildir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Kişilik testleri klinik tanı aracı gibi sunulmamalı; sonuçların geçerliliği ve yorum kapsamı değerlendirilmelidir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Psychology Subfields",
+        "url": "https://www.apa.org/education-career/guide/subfields"
+      },
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      }
+    ],
+    "related": [
+      "oz-deger-ozguven",
+      "sosyal-iliskiler",
+      "gelisim-norocesitlilik"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "gelisim-norocesitlilik",
+    "categorySlug": "gelisim-norocesitlilik",
+    "slug": "baslangic-rehberi",
+    "title": "Dikkat dağınıklığı her zaman DEHB anlamına gelir mi?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Hayır. Dikkat ve odaklanma güçlüğü farklı nedenlerle görülebilir. DEHB değerlendirmesi belirtilerin başlangıcı, sürekliliği, birden fazla ortamda ortaya çıkması ve işlevselliğe etkisi gibi ölçütleri kapsar.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Uykusuz geçen birkaç günün ardından odaklanmakta zorlanmak, tek başına DEHB tanısı koymaya yeterli değildir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Psikolojik testlere ve tanıya ilişkin bilgileri yetkili profesyonellerin değerlendirmesinden ayrı tutmalıyız; otomatik çevrim içi tanı sunulmayacak."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "NIMH — ADHD: What You Need to Know",
+        "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
+      },
+      {
+        "label": "APA — Psychology Subfields",
+        "url": "https://www.apa.org/education-career/guide/subfields"
+      }
+    ],
+    "related": [
+      "ergenlik",
+      "uyku-dinlenme",
+      "psikolojik-degerlendirme"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "dijital-yasam-yapay-zeka",
+    "categorySlug": "dijital-yasam-yapay-zeka",
+    "slug": "baslangic-rehberi",
+    "title": "Sosyal medya herkesin psikolojisini aynı biçimde mi etkiler?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Hayır. Dijital deneyimler kişinin yaşı, kullanım biçimi, sosyal bağlamı ve içerikle kurduğu ilişki gibi etkenlere göre değişebilir. Sosyal medya kullanımının tüm insanlar üzerinde tek yönlü ve aynı etkisi olduğunu söylemek bilimsel açıdan aşırı genelleme olur.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Bir kişi sosyal medyayı arkadaşlarıyla bağlantı kurmak için, başka biri ise kendini sürekli başkalarıyla karşılaştırmak için kullanabilir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Belirli bir teknoloji kullanımından kişisel tanı çıkarılmamalı; yapay zekâ içeriklerinde araştırma bulguları ile olası riskler ayrı belirtilmelidir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      },
+      {
+        "label": "APA — Psychology Topics (AI, social media)",
+        "url": "https://www.apa.org/topics"
+      }
+    ],
+    "related": [
+      "sosyal-iliskiler",
+      "is-orgut-psikolojisi",
+      "oz-deger-ozguven"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "psikolojik-degerlendirme",
+    "categorySlug": "psikolojik-degerlendirme",
+    "slug": "baslangic-rehberi",
+    "title": "Psikolojik test ile tanı aynı şey midir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Hayır. Psikolojik ölçek ve testler belirli özellikleri veya belirtileri standartlaştırılmış biçimde ölçmek için kullanılabilir; tek bir test puanı tek başına her zaman tanı koymaz. Testin amacı, geçerliği, normları ve yorumlama yetkisi önemlidir.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Kısa bir öz bildirim ölçeğinde yüksek puan almak, tek başına kişinin kesin bir klinik tanısı olduğu anlamına gelmez."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Web sitesinde ziyaretçiye otomatik tanı veren, yanlış kesinlik yaratan testler sunulmayacak; değerlendirme yöntemleri bilgilendirme amacıyla anlatılacaktır."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Psychology Subfields",
+        "url": "https://www.apa.org/education-career/guide/subfields"
+      },
+      {
+        "label": "NIMH — Health Topics",
+        "url": "https://www.nimh.nih.gov/health/topics"
+      }
+    ],
+    "related": [
+      "gelisim-norocesitlilik",
+      "kaygi-stres",
+      "dusunceler-davranislar"
+    ],
+    "status": "editorial-review"
+  },
+  {
+    "id": "yasam-donemleri-yakinlik",
+    "categorySlug": "yasam-donemleri-yakinlik",
+    "slug": "baslangic-rehberi",
+    "title": "Yakınlık ve kişisel sınırlar nasıl ilişkilidir?",
+    "lead": "### Alt konu dizini",
+    "shortAnswer": "Yakın ilişkilerde yakınlık ve bireysel sınırlar birlikte bulunabilir. Rıza ve mahremiyet, kişinin kendi deneyimini anlamak ve ilişkilerde iletişim kurmak açısından önemli kavramlardır.",
+    "sections": [
+      {
+        "id": "gunluk-yasamdan-ornek",
+        "title": "Günlük yaşamdan örnek",
+        "paragraphs": [
+          "Bir kişi partneriyle yakın olmak isterken bazı konularda özel alanını korumayı da tercih edebilir."
+        ]
+      },
+      {
+        "id": "nelere-dikkat-edilmeli",
+        "title": "Değerlendirirken nelere dikkat edilmeli?",
+        "paragraphs": [
+          "Bu kategori cinsel terapi veya çift terapisi hizmeti verildiği anlamına gelmez. Zorlayıcı veya güvenliği tehdit eden durumlarda sıradan ilişki tavsiyeleri yeterli olmayabilir."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "label": "APA — Marriage and Relationships",
+        "url": "https://www.apa.org/topics/marriage-relationships"
+      },
+      {
+        "label": "APA — Psychology Topics",
+        "url": "https://www.apa.org/topics"
+      }
+    ],
+    "related": [
+      "romantik-iliskiler-baglanma",
+      "aile-iliskileri",
+      "yas-kayip"
+    ],
+    "status": "editorial-review"
+  }
+]
