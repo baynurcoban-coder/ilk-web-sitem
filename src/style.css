@@ -406,3 +406,11 @@ details[open] svg {
   .research-detail .research-facts { grid-template-columns: 1fr; row-gap: 6px; }
   .research-detail .research-facts dd + dt { margin-top: 16px; }
 }
+
+/* Araştırmalar ve Literatür: yöntem/örneklem okuma düzeni */
+.research-index > .article-editor-note { margin: -15px 0 36px; font-size: 14px; }
+.research-detail .research-facts { display:grid;grid-template-columns:minmax(150px,1fr) 2fr;gap:16px 24px; }
+.research-detail .research-facts dt { font-weight:700;color:#304b40; }
+.research-detail .research-facts dd {color:#45564e;line-height:1.75;overflow-wrap:anywhere;}
+.research-detail #kaynak p {overflow-wrap:anywhere;}
+@media (max-width:620px) {.research-detail .research-facts {grid-template-columns:1fr;row-gap:6px;} .research-detail .research-facts dd + dt {margin-top:16px;}}
