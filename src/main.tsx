@@ -4,6 +4,9 @@ import {
   ArrowRight,
   ArrowUpRight,
   Mail,
+  Phone,
+  MessageCircle,
+  ShieldCheck,
   Menu,
   X,
   Waves,
@@ -529,6 +532,44 @@ function Home() {
     </>
   );
 }
+function ContactPage() {
+  return (
+    <div className="contact-page">
+      <p className="topics-lead">Psikoloji içerikleri hakkında bir sorunuz mu var? Sitedeki yazılara ilişkin görüşlerinizi ya da genel sorularınızı aşağıdaki iletişim kanallarından paylaşabilirsiniz.</p>
+      <div className="contact-channel-grid">
+        <section className="contact-channel" aria-labelledby="contact-whatsapp">
+          <MessageCircle size={30} strokeWidth={1.6} aria-hidden="true" />
+          <h2 id="contact-whatsapp">WhatsApp</h2>
+          <p>Genel sorularınız için WhatsApp üzerinden iletişim kurabilirsiniz. Bu bağlantı WhatsApp uygulamasını veya web sitesini açar.</p>
+          <a className="more" href={"https://wa.me/" + contact.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp'ta iletişime geç <ArrowUpRight size={17} aria-hidden="true" /></a>
+        </section>
+        <section className="contact-channel" aria-labelledby="contact-email">
+          <Mail size={30} strokeWidth={1.6} aria-hidden="true" />
+          <h2 id="contact-email">E-posta</h2>
+          <p>Site içeriğine ilişkin öneri, geri bildirim ve genel sorularınız için yazabilirsiniz.</p>
+          <a className="more" href={"mailto:" + contact.email}>{contact.email} <ArrowUpRight size={17} aria-hidden="true" /></a>
+        </section>
+        <section className="contact-channel" aria-labelledby="contact-phone">
+          <Phone size={30} strokeWidth={1.6} aria-hidden="true" />
+          <h2 id="contact-phone">Telefon</h2>
+          <p>Telefon numarası üzerinden doğrudan iletişime geçebilirsiniz. Aramalara her zaman anında dönüş sağlanacağı garanti edilmez.</p>
+          <a className="more" href={"tel:+" + contact.whatsapp}>{contact.phone} <ArrowUpRight size={17} aria-hidden="true" /></a>
+        </section>
+      </div>
+      <section className="contact-safety" aria-labelledby="contact-safety-heading">
+        <ShieldCheck size={26} strokeWidth={1.6} aria-hidden="true"/>
+        <div>
+          <h2 id="contact-safety-heading">İletişim ve gizlilik hakkında</h2>
+          <p>{contact.notice}</p>
+          <p>WhatsApp ve e-posta bağlantıları üçüncü taraf uygulamalara yönlendirir. Bu kanallarda paylaşılan bilgilerin işlenmesi ilgili hizmet sağlayıcıların koşullarına da tabidir.</p>
+          <p>Bu sayfada çalışan bir mesaj gönderme veya randevu formu bulunmuyor. Site üzerinden terapi, danışmanlık veya acil müdahale hizmeti sunulmuyor.</p>
+          <a className="more" href={link(7)}>Gizlilik ve KVKK ön bilgilendirmesi <ArrowRight size={17} aria-hidden="true" /></a>
+        </div>
+      </section>
+      <p className="contact-emergency">Acil bir güvenlik tehlikesi yaşıyorsanız Türkiye'de 112'yi arayın veya en yakın acil servise başvurun. Bu iletişim kanalları acil destek hattı değildir.</p>
+    </div>
+  );
+}
 function Content() {
   if (currentPath.startsWith("arastirmalar-literatur/")) return <ResearchDetail />;
   if (currentPath === "arastirmalar-literatur") return <ResearchIndex />;
@@ -593,29 +634,7 @@ function Content() {
     case 5:
       return <FaqPage />;
     case 6:
-      return (
-        <>
-          <h2>Randevu ve iletişim</h2>
-          <p>{contact.notice}</p>
-          {contact.phone && (
-            <p>
-              <a href={"tel:" + contact.phone}>{contact.phone}</a>
-            </p>
-          )}
-          {contact.email && (
-            <p>
-              <a href={"mailto:" + contact.email}>{contact.email}</a>
-            </p>
-          )}
-          <a className="more" href={link(3)}>
-            <Video /> Online görüşmeye hazırlık
-          </a>
-          <p>
-            Acil bir tehlike durumunda Türkiye’de 112’yi arayın veya en yakın
-            acil servise başvurun.
-          </p>
-        </>
-      );
+      return <ContactPage />;
     default:
       return (
         <>
