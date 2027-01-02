@@ -1,3 +1,4 @@
+import { preview } from "vite";
 import { chromium, firefox } from "playwright";
 import assert from "node:assert/strict";
 import pages from "./src/pages.json" with { type: "json" };
@@ -5,8 +6,10 @@ const engine = process.env.BROWSER === "firefox" ? firefox : chromium;
 const browser = await engine.launch({
   executablePath: engine === chromium ? process.env.CHROME_PATH : undefined,
 });
+let server;
 try {
-  const tab = await browser.newPage({ baseURL: "http://127.0.0.1:4173" });
+  server = await preview({ mode: "editorial", preview: { port: 0, strictPort: true } });
+  const tab = await browser.newPage({ baseURL: server.resolvedUrls.local[0] });
   const errors = [];
   tab.on("pageerror", (e) => errors.push(e));
   for (const width of [1440, 1280, 768, 375, 320]) {
@@ -92,5 +95,6 @@ try {
   }
   assert.deepEqual(errors, []);
 } finally {
+  await server?.close();
   await browser.close();
 }

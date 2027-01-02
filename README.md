@@ -9,25 +9,18 @@ Node.js 24 ve npm kurulu olmalı. Proje klasöründe terminal açın.
 1. `npm ci` ile kilit dosyasındaki paketleri kurun.
 2. `npm run dev` ile geliştirme sunucusunu başlatın. Terminaldeki yerel adresi açın.
 3. `npm run build` ile TypeScript kontrolünü yapıp yayın dosyalarını dist klasöründe oluşturun.
-4. `npm run preview` ile bu sürümü inceleyin. Test için 4173 numaralı port boş olmalı.
-5. Sunucu çalışırken ikinci terminalde `npx playwright install chromium` ve ardından `npm test` çalıştırın. Kurulu Chromium için CHROME_PATH ortam değişkenine tarayıcı yolunu verebilirsiniz.
+4. `npm run build:preview` ve `npm run preview` ile yerel editoryal sürümü inceleyin. Üretimi incelemek için `npm run preview:production` kullanın.
+5. Chromium hazırken `npm test` çalıştırın. Test kendi sunucusunu açar. [Yayın güvenliği ve içerik kararları](docs/decisions/0002-yayin.md).
 
 ## Dosyalar
 
 - src/main.tsx içinde ortak menü, altbilgi, konu kartları, açılır sorular ve sayfa içerikleri bulunur. src/content.json içinde profile, education (profile altında), contact, topics, posts ve questions alanlarını düzenleyin. Yalnızca herkese açık, onaylı bilgiler girin. Boş eğitim, telefon ve e-posta alanları gösterilmez.
-- src/pages.json sayfa yollarını, başlıkları ve arama açıklamalarını içerir. Dizinin sırası menü ve sayfa eşleşmelerinde kullanılır.
+- src/pages.json sayfa yollarını, başlıkları ve arama açıklamalarını içerir.
 - src/style.css görünümü ve ekran boyutlarına uyumu belirler.
 - public/vadi.webp özgün manzara çizimidir. Manrope ve Lora paketlerden yerel olarak yüklenir.
-- routes.mjs derlemeden sonra her adres için ayrı HTML başlığı ve açıklaması yazar. Sayfa gövdesi tarayıcıda JavaScript ile görüntülenir.
-- test.mjs sekiz sayfayı dört genişlikte kontrol eder. Mobil menüyü, iletişim bağlantısını, görselleri, blog geçişini ve klavye ile soru açmayı dener.
+- routes.mjs tam yerel önizlemeyi hazırlar. production.mjs yalnız izinli sürümlerden statik HTML üretir.
+- test.mjs 84 adresi beş genişlikte kontrol eder. tests/publication.test.mjs üretim sınırlarını denetler.
 
 ## Yayın öncesi
 
-Çalışma alanlarını, yazıları ve görüşme açıklamalarını Aynur Çoban ile doğrulayın. Eğitim ve iletişim yer tutucularını güncelleyin. Gizlilik ve KVKK taslağını gerçek barındırma koşulları ve veri akışlarına göre hukuk uzmanıyla tamamlayın. Hassas bilgileri GitHub'a eklemeyin.
-
-## Cloudflare Pages
-
-1. Yalnızca onay ve birleştirme sonrasında Cloudflare panelinde Workers & Pages bölümünden Pages projesi oluşturup GitHub bağlantısını seçin.
-2. baynurcoban-coder/ilk-web-sitem deposunu ve üretim dalı olarak main dalını seçin.
-3. Kök dizini boş bırakın. Derleme komutu olarak `npm run build`, çıktı klasörü olarak `dist` ve ortam değişkeni olarak NODE_VERSION değerini 24 girin.
-4. Kaydedip dağıtımı başlatın. Verilen pages.dev adresinde menüyü ve /online-terapi gibi alt sayfaları doğrudan açarak kontrol edin. Sonraki main güncellemeleri otomatik yayınlanabilir.
+Henüz hiçbir kayıt yayın izni taşımıyor. Boş üretim çıktısını veya dist-preview dizinini dağıtmayın. Yayın ve indeksleme ayrı onay gerektirir.

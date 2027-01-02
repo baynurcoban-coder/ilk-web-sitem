@@ -7,4 +7,5 @@ Her kayıt şu alanları taşısın: kimlik, durum, tarih veya Git sürümü, ka
 ## Dizin
 
 - [0001 · Çalışma kuralları ve uzmanlık yapısı](0001-calisma-kurallari.md) — kabul edildi.
+- [0002 · İçerik onayı ve üretim güvenliği](0002-yayin.md) — kabul edildi.
 - [Açık seçimler ve değerlendirme ölçütleri](bekleyen.md) — uygulama onayı yok.

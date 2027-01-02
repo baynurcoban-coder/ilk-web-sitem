@@ -19,10 +19,7 @@ import {
   Plus,
   Video,
 } from "lucide-react";
-import "@fontsource-variable/manrope";
-import "@fontsource-variable/lora";
-import "@fontsource-variable/lora/wght-italic.css";
-import "./style.css";
+import "./fonts";
 import pages from "./pages.json";
 import psychologyCategories from "./psychology-categories.json";
 import psychologyArticles from "./psychology-articles.json";
@@ -31,15 +28,26 @@ import researchReviews from "./research-reviews.json";
 import legalPolicies from "./legal-policies.json";
 import faqItems from "./faq.json";
 
-const currentPath = decodeURI(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
-const current = pages.findIndex(([path]) => path === currentPath);
-const link = (i: number) => "/" + pages[i][0];
 import content from "./content.json";
+const source = { pages, psychologyCategories, psychologyArticles, psychologyPosts, researchReviews, legalPolicies, faqItems, content };
+
+// Each render closes over one catalogue. The browser preview uses the full source.
+export function createSite(data: typeof source, currentPath: string) {
+const { pages, psychologyCategories, psychologyArticles, psychologyPosts, researchReviews, legalPolicies, faqItems, content } = data;
+const current = pages.findIndex(([path]) => path === currentPath);
+
 const { profile, topics, posts, contact } = content;
+const paths = new Set(pages.filter(row => row.length).map(([path]) => "/" + path));
+function Link(props: React.AnchorHTMLAttributes<HTMLAnchorElement>) {
+  const href = props.href ?? "";
+  if (href.startsWith("/") && !paths.has(href.split("#")[0]))
+    return href === "/" ? <>{props.children}</> : null;
+  return <a {...props} />;
+}
 const icons: Record<string, typeof Waves> = { Waves, HeartHandshake, Sprout, UsersRound, House, MessagesSquare, BriefcaseBusiness };
 function Brand() {
   return (
-    <a href="/" aria-label={profile.name + " ana sayfa"}>
+    <Link href="/" aria-label={profile.name + " ana sayfa"}>
       <img
         className="signature"
         width="1267"
@@ -47,11 +55,11 @@ function Brand() {
         src="/imza.png"
         alt={profile.name}
       />
-    </a>
+    </Link>
   );
 }
 function Intro() {
-  const home = current === 0;
+  const home = currentPath === "";
   return (
     <section className="intro">
       <img
@@ -68,9 +76,9 @@ function Intro() {
           Merhaba, ben <em>{profile.name}.</em>
         </h2>
         <p>{profile.intro}</p>
-        <a className="more" href={link(home ? 1 : 5)}>
+        <Link className="more" href={home ? "/hakkimda" : "/sss"}>
           {home ? "Hakkımda" : "Sıkça sorulan sorular"} <ArrowRight size={18} />
-        </a>
+        </Link>
       </div>
     </section>
   );
@@ -104,10 +112,10 @@ function About() {
 }
 function ContactLink() {
   return (
-    <a className="button" href={link(6)}>
+    <Link className="button" href="/iletisim">
       <Mail size={18} />
       İletişim
-    </a>
+    </Link>
   );
 }
 function Header() {
@@ -137,15 +145,14 @@ function Header() {
           id="nav"
           className={(open ? "flex" : "hidden") + " xl:flex items-center gap-6"}
         >
-          {[0, 1, 8, 45, 71, 2, 5].map((i) => (
-            <a
-              key={pages[i][0]}
-              href={link(i)}
-              aria-current={current === i || (i === 8 && currentPath.startsWith("psikoloji-konulari/")) || (i === 45 && currentPath.startsWith("psikoloji-yazilari/")) || (i === 71 && currentPath.startsWith("arastirmalar-literatur/")) ? "page" : undefined}
-            >
-              {i === 5 ? "SSS" : pages[i][1]}
-            </a>
-          ))}
+          {["", "hakkimda", "psikoloji-konulari", "psikoloji-yazilari", "arastirmalar-literatur", "calisma-alanlarim", "sss"].map(path => {
+            const row = pages.find(([slug]) => slug === path);
+            if (!row) return null;
+            const active = currentPath === path || currentPath.startsWith(path + "/");
+            return <Link key={path} href={"/" + path} aria-current={active ? "page" : undefined}>
+              {path === "sss" ? "SSS" : row[1]}
+            </Link>;
+          })}
           <ContactLink />
         </nav>
       </div>
@@ -153,8 +160,10 @@ function Header() {
   );
 }
 function Topics() {
-  const home = current === 0;
-  const featured = home ? [0, 2, 6] : topics.map((_, i) => i);
+  const home = currentPath === "";
+  const featured = topics.map((_, i) => i).filter(i =>
+    !home || ["Waves", "UsersRound", "BriefcaseBusiness"].includes(topics[i].icon)
+  );
   return (
     <div className="grid md:grid-cols-3 gap-5 working-areas">
       {featured.map((i) => {
@@ -165,9 +174,9 @@ function Topics() {
             <h3>{title}</h3>
             <p>{body}</p>
             {home && (
-              <a className="more mt-5" href={link(2) + "#alan-" + i}>
+              <Link className="more mt-5" href={"/calisma-alanlarim" + "#alan-" + i}>
                 Alanı incele <ArrowUpRight size={17} />
-              </a>
+              </Link>
             )}
           </article>
         );
@@ -181,12 +190,12 @@ function PsychologyTopicsIndex() {
       <p className="topics-lead">İnsan davranışını, duyguları ve ilişkileri farklı yönleriyle anlamak için hazırlanan konu rehberlerini keşfedebilirsiniz. Bu alan genel psikoeğitim amaçlıdır; tanı veya kişisel değerlendirme yerine geçmez.</p>
       <div className="topic-category-grid">
         {psychologyCategories.map((category) => (
-          <a className="topic-category-card" key={category.slug} href={"/psikoloji-konulari/" + category.slug}>
+          <Link className="topic-category-card" key={category.slug} href={"/psikoloji-konulari/" + category.slug}>
             <span className="topic-category-label">PSİKOLOJİ KONULARI</span>
             <h2>{category.title}</h2>
             <p>{category.description}</p>
             <span className="topic-category-link">Konuları keşfet <ArrowUpRight size={17} aria-hidden="true" /></span>
-          </a>
+          </Link>
         ))}
       </div>
     </div>
@@ -197,14 +206,14 @@ function PsychologyCategory() {
   if (!category) return <p>Bu kategori henüz hazırlanmadı.</p>;
   return (
     <div className="psychology-category">
-      <a className="more" href="/psikoloji-konulari"><ArrowRight className="back-arrow" size={17} aria-hidden="true" /> Tüm psikoloji konuları</a>
+      <Link className="more" href="/psikoloji-konulari"><ArrowRight className="back-arrow" size={17} aria-hidden="true" /> Tüm psikoloji konuları</Link>
       <p className="topics-lead">{category.description}</p>
-      <h2>Bu kategorinin başlangıç rehberi</h2>
+      {psychologyArticles.some(a => a.categorySlug === category.slug) && <h2>Bu kategorinin başlangıç rehberi</h2>}
       {psychologyArticles.filter((article) => article.categorySlug === category.slug).map((article) => (
-        <a className="category-guide-link" key={article.slug} href={"/psikoloji-konulari/" + article.categorySlug + "/" + article.slug}>
+        <Link className="category-guide-link" key={article.slug} href={"/psikoloji-konulari/" + article.categorySlug + "/" + article.slug}>
           <strong>{article.title}</strong>
           <span>Rehberi oku <ArrowUpRight size={17} aria-hidden="true" /></span>
-        </a>
+        </Link>
       ))}
       <h2>Gelecek yazıların konu başlıkları</h2>
       <ul className="category-subtopics">
@@ -222,9 +231,9 @@ function PsychologyArticle() {
   return (
     <article className="psychology-article">
       <nav aria-label="İçerik yolu" className="article-breadcrumbs">
-        <a href="/psikoloji-konulari">Psikoloji Konuları</a>
+        <Link href="/psikoloji-konulari">Psikoloji Konuları</Link>
         <span aria-hidden="true">/</span>
-        <a href={"/psikoloji-konulari/" + article.categorySlug}>{category?.title}</a>
+        <Link href={"/psikoloji-konulari/" + article.categorySlug}>{category?.title}</Link>
       </nav>
       <p className="article-lead">{article.lead}</p>
       <section aria-labelledby="kisa-yanit">
@@ -234,10 +243,10 @@ function PsychologyArticle() {
       <nav aria-label="Bu yazının içindekiler" className="article-toc">
         <h2>Bu yazıda</h2>
         <ul>
-          <li><a href="#kisa-yanit">Kısa yanıt</a></li>
-          {article.sections.map((section) => <li key={section.id}><a href={"#" + section.id}>{section.title}</a></li>)}
-          <li><a href="#kaynaklar">Temel kaynaklar</a></li>
-          <li><a href="#ilgili-okumalar">İlgili okumalar</a></li>
+          <li><Link href="#kisa-yanit">Kısa yanıt</Link></li>
+          {article.sections.map((section) => <li key={section.id}><Link href={"#" + section.id}>{section.title}</Link></li>)}
+          <li><Link href="#kaynaklar">Temel kaynaklar</Link></li>
+          <li><Link href="#ilgili-okumalar">İlgili okumalar</Link></li>
         </ul>
       </nav>
       {article.sections.map((section) => (
@@ -249,7 +258,7 @@ function PsychologyArticle() {
       <section aria-labelledby="kaynaklar">
         <h2 id="kaynaklar">Temel kaynaklar</h2>
         <ul className="article-references">
-          {article.references.map((reference) => <li key={reference.url}><a href={reference.url} target="_blank" rel="noopener noreferrer">{reference.label} <ArrowUpRight size={14} aria-hidden="true" /></a></li>)}
+          {article.references.map((reference) => <li key={reference.url}><Link href={reference.url} target="_blank" rel="noopener noreferrer">{reference.label} <ArrowUpRight size={14} aria-hidden="true" /></Link></li>)}
         </ul>
         <p className="article-editor-note">Bu sayfadaki kaynaklar genel kavramsal çerçeveye yönlendirir. İddiaların doğrudan araştırmalarla eşleştirilmesi ve yayın öncesi editoryal kontrol sürmektedir.</p>
       </section>
@@ -257,10 +266,10 @@ function PsychologyArticle() {
         <h2 id="ilgili-okumalar">İlgili okumalar</h2>
         <div className="article-related">
           {related.map((item) => (
-            <a href={"/psikoloji-konulari/" + item.categorySlug + "/" + item.slug} key={item.categorySlug}>
+            <Link href={"/psikoloji-konulari/" + item.categorySlug + "/" + item.slug} key={item.categorySlug}>
               <strong>{item.title}</strong>
               <span>Rehberi oku <ArrowUpRight size={16} aria-hidden="true" /></span>
-            </a>
+            </Link>
           ))}
         </div>
       </section>
@@ -274,12 +283,12 @@ function PsychologyPostsIndex() {
       <p className="topics-lead">Gündelik yaşamda bazen fark ettiğimiz ama adını koymakta zorlandığımız düşünce, duygu ve ilişkileri birlikte keşfetmek için yazılmış okumalar. Bu yazılar genel bilgilendirme amaçlıdır; kişisel değerlendirme yerine geçmez.</p>
       <div className="topic-category-grid">
         {psychologyPosts.map((post) => (
-          <a className="topic-category-card" key={post.slug} href={"/psikoloji-yazilari/" + post.slug}>
+          <Link className="topic-category-card" key={post.slug} href={"/psikoloji-yazilari/" + post.slug}>
             <span className="topic-category-label">{post.category}</span>
             <h2>{post.title}</h2>
             <p>{post.intro}</p>
             <span className="topic-category-link">Yazıyı oku <ArrowUpRight size={17} aria-hidden="true"/></span>
-          </a>
+          </Link>
         ))}
       </div>
     </div>
@@ -292,14 +301,14 @@ function PsychologyPost() {
   return (
     <div className="psychology-article psychology-post">
       <nav aria-label="İçerik yolu" className="article-breadcrumbs">
-        <a href="/psikoloji-yazilari">Psikoloji Yazıları</a>
+        <Link href="/psikoloji-yazilari">Psikoloji Yazıları</Link>
         <span aria-hidden="true">/</span>
         <span>{post.category}</span>
       </nav>
       <p className="article-lead">{post.intro}</p>
       <nav aria-label="Bu yazının içindekiler" className="article-toc">
         <h2>Bu yazıda</h2>
-        <ul>{post.sections.map((section) => <li key={section.id}><a href={"#" + section.id}>{section.title}</a></li>)}</ul>
+        <ul>{post.sections.map((section) => <li key={section.id}><Link href={"#" + section.id}>{section.title}</Link></li>)}</ul>
       </nav>
       {post.sections.map((section) => (
         <section key={section.id} aria-labelledby={section.id}>
@@ -309,12 +318,12 @@ function PsychologyPost() {
       ))}
       {post.closing && <p className="post-closing">{post.closing}</p>}
       <section aria-labelledby="ilgili-okumalar">
-        <h2 id="ilgili-okumalar">İlginizi çekebilecek üç yazı</h2>
+        <h2 id="ilgili-okumalar">{related.length === 3 ? "İlginizi çekebilecek üç yazı" : "İlgili okumalar"}</h2>
         <div className="article-related">{related.map((item) => (
-          <a key={item.slug} href={"/psikoloji-yazilari/" + item.slug}>
+          <Link key={item.slug} href={"/psikoloji-yazilari/" + item.slug}>
             <strong>{item.title}</strong>
             <span>Yazıyı oku <ArrowUpRight size={16} aria-hidden="true"/></span>
-          </a>
+          </Link>
         ))}</div>
       </section>
       <p className="article-editor-note">Bu yazı genel bilgilendirme amaçlıdır; tanı veya kişiye özel değerlendirme değildir. Bilimsel dayanakların yazıdaki iddialarla eşleştirilmesine yönelik editoryal kontrol sürmektedir.</p>
@@ -328,12 +337,12 @@ function ResearchIndex() {
       <p className="article-editor-note">Bu incelemeler yayın öncesi editoryal taslaklardır. Tam metin ve bibliyografik doğrulama devam ediyor.</p>
       <div className="topic-category-grid">
         {researchReviews.map((review) => (
-          <a className="topic-category-card" key={review.slug} href={"/arastirmalar-literatur/" + review.slug}>
+          <Link className="topic-category-card" key={review.slug} href={"/arastirmalar-literatur/" + review.slug}>
             <span className="topic-category-label">{review.category}</span>
             <h2>{review.title}</h2>
             <p>{review.shortAnswer}</p>
             <span className="topic-category-link">Araştırmayı incele <ArrowUpRight size={17} aria-hidden="true" /></span>
-          </a>
+          </Link>
         ))}
       </div>
     </div>
@@ -345,22 +354,22 @@ function ResearchDetail() {
   const related = review.relatedPosts.map((slug) => psychologyPosts.find((post) => post.slug === slug)).filter((post) => post !== undefined);
   return (
     <div className="psychology-article research-detail">
-      <nav aria-label="İçerik yolu" className="article-breadcrumbs"><a href="/arastirmalar-literatur">Araştırmalar & Literatür</a><span aria-hidden="true">/</span><span>{review.category}</span></nav>
+      <nav aria-label="İçerik yolu" className="article-breadcrumbs"><Link href="/arastirmalar-literatur">Araştırmalar & Literatür</Link><span aria-hidden="true">/</span><span>{review.category}</span></nav>
       <p className="article-lead">{review.intro}</p>
       <section aria-labelledby="arastirma-sorusu"><h2 id="arastirma-sorusu">Araştırmanın sorusu ve kısa yanıt</h2><p><strong>{review.title}</strong></p><p>{review.shortAnswer}</p></section>
       <nav aria-label="Araştırmanın içindekiler" className="article-toc">
         <h2>Bu incelemede</h2>
         <ul>
-          {[["arastirma-sorusu","Araştırma sorusu ve kısa yanıt"],["yontem","Yöntem ve örneklem"],["bulgular","Bulgular"],["sinirliliklar","Sınırlılıklar"],["neden-onemli","Neden önemli?"],["kaynak","Orijinal yayın"],["ilgili-okumalar","İlgili okumalar"]].map(([id,label]) => <li key={id}><a href={"#"+id}>{label}</a></li>)}
+          {[["arastirma-sorusu","Araştırma sorusu ve kısa yanıt"],["yontem","Yöntem ve örneklem"],["bulgular","Bulgular"],["sinirliliklar","Sınırlılıklar"],["neden-onemli","Neden önemli?"],["kaynak","Orijinal yayın"],["ilgili-okumalar","İlgili okumalar"]].map(([id,label]) => <li key={id}><Link href={"#"+id}>{label}</Link></li>)}
         </ul>
       </nav>
       <section aria-labelledby="yontem"><h2 id="yontem">Yöntem ve örneklem</h2><dl className="research-facts"><dt>Yayın türü ve yöntem</dt><dd>{review.method}</dd><dt>Örneklem</dt><dd>{review.sample}</dd><dt>İncelenen kavramlar</dt><dd>{review.concepts}</dd></dl></section>
       <section aria-labelledby="bulgular"><h2 id="bulgular">Temel bulgular</h2><p>{review.findings}</p></section>
       <section aria-labelledby="sinirliliklar"><h2 id="sinirliliklar">Sınırlılıklar ve yorum sınırı</h2><p>{review.limitations}</p></section>
       <section aria-labelledby="neden-onemli"><h2 id="neden-onemli">Neden dikkate değer?</h2><p>{review.why}</p></section>
-      <section aria-labelledby="kaynak"><h2 id="kaynak">Orijinal yayın</h2><p>{review.citation}</p><a className="more" href={review.doi} target="_blank" rel="noopener noreferrer">DOI ve kaynak sayfası <ArrowUpRight size={16} aria-hidden="true" /></a></section>
+      <section aria-labelledby="kaynak"><h2 id="kaynak">Orijinal yayın</h2><p>{review.citation}</p><Link className="more" href={review.doi} target="_blank" rel="noopener noreferrer">DOI ve kaynak sayfası <ArrowUpRight size={16} aria-hidden="true" /></Link></section>
       <section aria-labelledby="ilgili-okumalar"><h2 id="ilgili-okumalar">İlgili okumalar</h2><div className="article-related">
-        {related.map((post) => <a key={post.slug} href={"/psikoloji-yazilari/"+post.slug}><strong>{post.title}</strong><span>Yazıyı oku <ArrowUpRight size={16} aria-hidden="true" /></span></a>)}
+        {related.map((post) => <Link key={post.slug} href={"/psikoloji-yazilari/"+post.slug}><strong>{post.title}</strong><span>Yazıyı oku <ArrowUpRight size={16} aria-hidden="true" /></span></Link>)}
       </div></section>
       <p className="article-editor-note">Bu içerik araştırma özetleri esas alınarak hazırlanmış bir editoryal taslaktır. Tam metin, APA künyesi ve iddia-kaynak eşleşmesi yayın öncesinde yeniden kontrol edilecektir. Kişisel tanı veya terapi önerisi değildir.</p>
     </div>
@@ -375,7 +384,7 @@ function FaqPreview() {
       <div>
         <h2 id="faq-preview-title">Sıkça Sorulan Sorular</h2>
         <p>Psikolojik bilgilendirme ve site hakkında merak edilenler.</p>
-        <a className="more" href="/sss">Tüm soruları gör <ArrowRight size={18} aria-hidden="true" /></a>
+        <Link className="more" href="/sss">Tüm soruları gör <ArrowRight size={18} aria-hidden="true" /></Link>
       </div>
       <div>
         {faqItems.slice(0, 2).map((item) => (
@@ -415,7 +424,7 @@ function FaqPage() {
       <section className="faq-contact" aria-labelledby="faq-contact-title">
         <h2 id="faq-contact-title">Aradığınız cevabı bulamadınız mı?</h2>
         <p>Sorularınız ve görüşleriniz için iletişim sayfasını inceleyebilirsiniz. Henüz etkin bir mesaj formu yoktur; hassas sağlık bilgilerinizi açık kanallarda paylaşmayın.</p>
-        <a className="button" href="/iletisim">İletişim bilgilerine git <ArrowRight size={18} aria-hidden="true" /></a>
+        <Link className="button" href="/iletisim">İletişim bilgilerine git <ArrowRight size={18} aria-hidden="true" /></Link>
       </section>
     </div>
   );
@@ -425,8 +434,8 @@ function Rows({ items }: { items: string[][] }) {
     <>
       {items.map(([title, ...body], i) => (
         <details
-          id={current === 4 ? "yazi-" + i : undefined}
-          open={current === 4 && location.hash === "#yazi-" + i}
+          id={currentPath === "blog" ? "yazi-" + i : undefined}
+          open={!import.meta.env.SSR && currentPath === "blog" && location.hash === "#yazi-" + i}
           key={title}
           className="border-b border-green-900/20 py-5"
         >
@@ -463,33 +472,33 @@ function Home() {
           </p>
           <div className="flex gap-4 flex-wrap mt-8">
             <ContactLink />
-            <a className="button outline-btn" href="/psikoloji-konulari">
+            <Link className="button outline-btn" href="/psikoloji-konulari">
               Psikoloji Konuları <ArrowRight size={18} />
-            </a>
+            </Link>
           </div>
         </div>
       </section>
       <div className="wrap">
         <Intro />
       </div>
-      <section className="wrap py-16 border-t border-green-900/15">
+      {topics.length > 0 && <section className="wrap py-16 border-t border-green-900/15">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <h2>Çalışma Alanlarım</h2>
-          <a className="more" href={link(2)}>
+          <Link className="more" href="/calisma-alanlarim">
             Tüm alanları gör <ArrowRight size={18} />
-          </a>
+          </Link>
         </div>
         <p className="mb-6">Bu başlıklar eğitimimi, geçmiş deneyimlerimi ve bilimsel ilgi alanlarımı tanıtır. Aktif hizmet veya randevu duyurusu içermez.</p>
         <Topics />
-      </section>
+      </section>}
       <section className="process">
         <div className="wrap split">
           <div>
             <span className="label">Araştırmalar ve literatür</span>
             <h2>Bir araştırmayı okurken</h2>
-            <a className="more" href="/arastirmalar-literatur">
+            <Link className="more" href="/arastirmalar-literatur">
               Araştırmaları inceleyin <ArrowRight size={18} />
-            </a>
+            </Link>
           </div>
           <ol>
             {[
@@ -505,32 +514,32 @@ function Home() {
           </ol>
         </div>
       </section>
-      <section className="wrap py-16">
+      {psychologyPosts.length > 0 && <section className="wrap py-16">
         <div className="flex items-center justify-between mb-8 gap-4 flex-wrap">
           <h2>Psikoloji Yazıları</h2>
-          <a className="more" href="/psikoloji-yazilari">
+          <Link className="more" href="/psikoloji-yazilari">
             Tüm yazılar <ArrowRight size={18} />
-          </a>
+          </Link>
         </div>
         <div className="grid md:grid-cols-2 gap-8">
           {psychologyPosts.slice(0, 2).map((post) => (
-            <a className="reading" key={post.slug} href={"/psikoloji-yazilari/" + post.slug}>
+            <Link className="reading" key={post.slug} href={"/psikoloji-yazilari/" + post.slug}>
               <h3>{post.title} <ArrowUpRight size={22} /></h3>
               <p>{post.intro}</p>
-            </a>
+            </Link>
           ))}
         </div>
-      </section>
-      <FaqPreview />
-      <section className="wrap contact">
+      </section>}
+      {paths.has("/sss") && faqItems.length > 0 && <FaqPreview />}
+      {paths.has("/iletisim") && <section className="wrap contact">
         <div>
           <h2>İletişim</h2>
           <p>{contact.notice}</p>
         </div>
-        <a className="button" href={link(6)}>
+        <Link className="button" href="/iletisim">
           İletişim bilgileri <ArrowRight size={18} />
-        </a>
-      </section>
+        </Link>
+      </section>}
     </>
   );
 }
@@ -543,19 +552,19 @@ function ContactPage() {
           <MessageCircle size={30} strokeWidth={1.6} aria-hidden="true" />
           <h2 id="contact-whatsapp">WhatsApp</h2>
           <p>Bu bağlantı WhatsApp’ı açar. Lütfen mesajınızda sağlık bilgilerinizi paylaşmayın.</p>
-          <a className="more" href={"https://wa.me/" + contact.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp'ta iletişime geç <ArrowUpRight size={17} aria-hidden="true" /></a>
+          <Link className="more" href={"https://wa.me/" + contact.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp'ta iletişime geç <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </section>
         <section className="contact-channel" aria-labelledby="contact-email">
           <Mail size={30} strokeWidth={1.6} aria-hidden="true" />
           <h2 id="contact-email">E-posta</h2>
           <p>Yazılar hakkında görüşlerinizi iletebilirsiniz. Lütfen sağlık bilgisi veya tıbbi belge göndermeyin.</p>
-          <a className="more" href={"mailto:" + contact.email}>{contact.email} <ArrowUpRight size={17} aria-hidden="true" /></a>
+          <Link className="more" href={"mailto:" + contact.email}>{contact.email} <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </section>
         <section className="contact-channel" aria-labelledby="contact-phone">
           <Phone size={30} strokeWidth={1.6} aria-hidden="true" />
           <h2 id="contact-phone">Telefon</h2>
           <p>Telefon numarası üzerinden doğrudan iletişime geçebilirsiniz. Aramalara her zaman anında dönüş sağlanacağı garanti edilmez.</p>
-          <a className="more" href={"tel:+" + contact.whatsapp}>{contact.phone} <ArrowUpRight size={17} aria-hidden="true" /></a>
+          <Link className="more" href={"tel:+" + contact.whatsapp}>{contact.phone} <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </section>
       </div>
       <section className="contact-safety" aria-labelledby="contact-safety-heading">
@@ -566,9 +575,9 @@ function ContactPage() {
           <p>WhatsApp ve e-posta bağlantıları üçüncü taraf uygulamalara yönlendirir. Bu kanallarda paylaşılan bilgilerin işlenmesi ilgili hizmet sağlayıcıların koşullarına da tabidir.</p>
           <p>Bu sayfada çalışan bir mesaj gönderme veya randevu formu bulunmuyor. Site üzerinden terapi, danışmanlık veya acil müdahale hizmeti sunulmuyor.</p>
           <div className="contact-legal-links">
-            <a className="more" href={link(7)}>Gizlilik Politikası <ArrowRight size={17} aria-hidden="true" /></a>
-            <a className="more" href="/kvkk-aydinlatma">KVKK Aydınlatma <ArrowRight size={17} aria-hidden="true" /></a>
-            <a className="more" href="/cerez-politikasi">Çerez Politikası <ArrowRight size={17} aria-hidden="true" /></a>
+            <Link className="more" href="/gizlilik-kvkk">Gizlilik Politikası <ArrowRight size={17} aria-hidden="true" /></Link>
+            <Link className="more" href="/kvkk-aydinlatma">KVKK Aydınlatma <ArrowRight size={17} aria-hidden="true" /></Link>
+            <Link className="more" href="/cerez-politikasi">Çerez Politikası <ArrowRight size={17} aria-hidden="true" /></Link>
           </div>
         </div>
       </section>
@@ -585,7 +594,7 @@ function LegalPolicyPage() {
       <p className="topics-lead">{policy.intro}</p>
       <nav aria-label="Diğer bilgilendirme sayfaları" className="legal-links">
         {legalPolicies.filter((item) => item.slug !== policy.slug).map((item) => (
-          <a key={item.slug} href={"/" + item.slug}>{item.title} <ArrowUpRight size={14} aria-hidden="true" /></a>
+          <Link key={item.slug} href={"/" + item.slug}>{item.title} <ArrowUpRight size={14} aria-hidden="true" /></Link>
         ))}
       </nav>
       {policy.sections.map((section, i) => (
@@ -594,7 +603,7 @@ function LegalPolicyPage() {
           {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
         </section>
       ))}
-      <p className="legal-policy-footer">İletişim: <a href={"mailto:" + contact.email}>{contact.email}</a>. Bu adres, KVKK kapsamındaki başvurular için kesinleşmiş resmî bir başvuru kanalı olarak ilan edilmemektedir.</p>
+      {paths.has("/iletisim") && <p className="legal-policy-footer">İletişim: <Link href={"mailto:" + contact.email}>{contact.email}</Link>. Bu adres, KVKK kapsamındaki başvurular için kesinleşmiş resmî bir başvuru kanalı olarak ilan edilmemektedir.</p>}
     </div>
   );
 }
@@ -605,13 +614,13 @@ function Content() {
   if (currentPath.startsWith("psikoloji-yazilari/")) return <PsychologyPost />;
   if (currentPath === "psikoloji-yazilari") return <PsychologyPostsIndex />;
   if (currentPath.split("/").length === 3 && currentPath.startsWith("psikoloji-konulari/")) return <PsychologyArticle />;
-  if (current > 8) return <PsychologyCategory />;
-  switch (current) {
-    case 1:
+  if (currentPath.startsWith("psikoloji-konulari/")) return <PsychologyCategory />;
+  switch (currentPath) {
+    case "hakkimda":
       return <About />;
-    case 8:
+    case "psikoloji-konulari":
       return <PsychologyTopicsIndex />;
-    case 2:
+    case "calisma-alanlarim":
       return (
         <>
           <div className="working-intro">
@@ -628,7 +637,7 @@ function Content() {
           </p>
         </>
       );
-    case 3:
+    case "online-terapi":
       return (
         <>
           <p><strong>Bilgilendirme taslağı.</strong> Bu sitede çevrim içi görüşme yapılmıyor ve randevu alınmıyor.</p>
@@ -636,10 +645,10 @@ function Content() {
           <p>Çevrim içi görüşmelerde konuşmanın kimler tarafından duyulabileceği ve kişisel bilgilerin nasıl korunduğu önemlidir.</p>
           <h3>Bağlantı güvenliği</h3>
           <p>Kullanılan uygulamanın verileri nerede sakladığı ve bağlantı kesilirse nasıl iletişim kurulacağı önceden açıklığa kavuşturulmalıdır.</p>
-          <a className="more" href="/sss">Sık sorulan sorular <ArrowRight size={18} /></a>
+          <Link className="more" href="/sss">Sık sorulan sorular <ArrowRight size={18} /></Link>
         </>
       );
-    case 4:
+    case "blog":
       return (
         <>
           <p>
@@ -649,9 +658,9 @@ function Content() {
           <Rows items={posts} />
         </>
       );
-    case 5:
+    case "sss":
       return <FaqPage />;
-    case 6:
+    case "iletisim":
       return <ContactPage />;
     default:
       return (
@@ -702,20 +711,22 @@ function App() {
     return () => window.removeEventListener("hashchange", followFragment);
   }, []);
 
-  if (current < 0) return <a href="/">Sayfa bulunamadı. Ana sayfaya dön</a>;
+  if (current < 0) return <Link href="/">Sayfa bulunamadı. Ana sayfaya dön</Link>;
   const [, title, description] = pages[current];
-  document.title = title + " | Psikolog Aynur Çoban";
-  document
-    .querySelector("meta[name=description]")
-    ?.setAttribute("content", description);
+  if (!import.meta.env.SSR) {
+    document.title = title + " | Psikolog Aynur Çoban";
+    document
+      .querySelector("meta[name=description]")
+      ?.setAttribute("content", description);
+  }
   return (
     <>
-      <a className="sr-only focus:not-sr-only" href="#icerik">
+      <Link className="sr-only focus:not-sr-only" href="#icerik">
         İçeriğe geç
-      </a>
+      </Link>
       <Header />
       <main id="icerik">
-        {current === 0 ? (
+        {currentPath === "" ? (
           <Home />
         ) : (
           <>
@@ -727,7 +738,7 @@ function App() {
             <section
               className={
                 "wrap content py-16 " +
-                (current === 2 || current === 1 || current >= 8 ? "" : "narrow")
+                (!["online-terapi", "blog", "sss", "iletisim", "gizlilik-kvkk"].includes(currentPath) ? "" : "narrow")
               }
             >
               <Content />
@@ -738,13 +749,20 @@ function App() {
       <footer>
         <div className="wrap flex flex-wrap items-center justify-between gap-6 py-10">
           <Brand />
-          <a href={link(6)}>İletişim</a>
-          <a href={link(7)}>Gizlilik Politikası</a>
-          <a href="/kvkk-aydinlatma">KVKK Aydınlatma</a>
-          <a href="/cerez-politikasi">Çerez Politikası</a>
+          <Link href="/iletisim">İletişim</Link>
+          <Link href="/gizlilik-kvkk">Gizlilik Politikası</Link>
+          <Link href="/kvkk-aydinlatma">KVKK Aydınlatma</Link>
+          <Link href="/cerez-politikasi">Çerez Politikası</Link>
         </div>
       </footer>
     </>
   );
 }
-createRoot(document.getElementById("root")!).render(<App />);
+return App;
+}
+
+if (!import.meta.env.SSR) {
+  const path = decodeURI(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
+  const Site = createSite(source, path);
+  createRoot(document.getElementById("root")!).render(<Site />);
+}

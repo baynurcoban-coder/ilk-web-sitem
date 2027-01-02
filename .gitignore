@@ -10,3 +10,4 @@ dist/
 /playwright/.cache/
 /.playwright/
 *.trace.zip
+/dist-preview/

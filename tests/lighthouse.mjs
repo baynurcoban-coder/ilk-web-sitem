@@ -4,6 +4,7 @@ import { preview } from "vite";
 import { mkdir, writeFile } from "node:fs/promises";
 import pages from "../src/pages.json" with { type: "json" };
 const server = await preview({
+  mode: "editorial",
   preview: { host: "127.0.0.1", port: 4291, strictPort: true },
 });
 const results = {};
