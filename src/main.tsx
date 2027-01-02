@@ -9,6 +9,10 @@ import {
   Waves,
   HeartHandshake,
   Sprout,
+  UsersRound,
+  House,
+  MessagesSquare,
+  BriefcaseBusiness,
   Plus,
   Video,
 } from "lucide-react";
@@ -24,7 +28,7 @@ const current = pages.findIndex(
 const link = (i: number) => "/" + pages[i][0];
 import content from "./content.json";
 const { profile, topics, questions, posts, contact } = content;
-const icons: Record<string, typeof Waves> = { Waves, HeartHandshake, Sprout };
+const icons: Record<string, typeof Waves> = { Waves, HeartHandshake, Sprout, UsersRound, House, MessagesSquare, BriefcaseBusiness };
 function Brand() {
   return (
     <a href="/" aria-label={profile.name + " ana sayfa"}>
@@ -141,21 +145,25 @@ function Header() {
   );
 }
 function Topics() {
+  const home = current === 0;
+  const featured = home ? [0, 2, 6] : topics.map((_, i) => i);
   return (
-    <div className="grid md:grid-cols-3 gap-5">
-      {topics.map(({ icon, title, body }, i) => (
-        <article key={title} id={"alan-" + i} className="rounded-3xl p-7">
-          {createElement(icons[icon] ?? Waves, { size: 38, strokeWidth: 1.4 })}
-          <h3>{title}</h3>
-          <p>{body}</p>
-          {current === 0 && (
-            <a className="more mt-5" href={link(2) + "#alan-" + i}>
-              {"İncele"}
-              <ArrowUpRight size={17} />
-            </a>
-          )}
-        </article>
-      ))}
+    <div className="grid md:grid-cols-3 gap-5 working-areas">
+      {featured.map((i) => {
+        const { icon, title, body } = topics[i];
+        return (
+          <article key={title} id={home ? undefined : "alan-" + i} className="rounded-3xl p-7">
+            {createElement(icons[icon] ?? Waves, { size: 38, strokeWidth: 1.4, "aria-hidden": true })}
+            <h3>{title}</h3>
+            <p>{body}</p>
+            {home && (
+              <a className="more mt-5" href={link(2) + "#alan-" + i}>
+                Alanı incele <ArrowUpRight size={17} />
+              </a>
+            )}
+          </article>
+        );
+      })}
     </div>
   );
 }
@@ -286,11 +294,17 @@ function Content() {
     case 2:
       return (
         <>
+          <div className="working-intro">
+            <p>
+              Psikoloji alanındaki mesleki deneyimlerim ve farklı disiplinlerdeki eğitimlerim,
+              bireyi yalnızca yaşadığı güçlükler üzerinden değil; gelişimi, ilişkileri ve
+              içinde bulunduğu yaşam koşullarıyla birlikte değerlendirmeme katkı sağlıyor.
+            </p>
+          </div>
           <Topics />
-          <h2>Nereden başlayabilirim?</h2>
-          <p>
-            Bir başlık seçmeniz gerekmiyor. Son zamanlarda zorlandığınız bir anı
-            anlatmak ilk görüşme için bir başlangıç olabilir.
+          <p className="working-disclaimer">
+            Bu başlıklar eğitim, geçmiş deneyim ve mesleki ilgi alanlarımı tanıtır.
+            Her biri aktif olarak sunulan bağımsız bir danışmanlık veya terapi hizmeti anlamına gelmez.
           </p>
         </>
       );
