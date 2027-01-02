@@ -24,6 +24,7 @@ import pages from "./pages.json";
 import psychologyCategories from "./psychology-categories.json";
 import psychologyArticles from "./psychology-articles.json";
 import psychologyPosts from "./psychology-posts.json";
+import researchReviews from "./research-reviews.json";
 
 const currentPath = decodeURI(location.pathname).replace(/^\/+|\/+$/g, "").replace(/\.html$/, "");
 const current = pages.findIndex(([path]) => path === currentPath);
@@ -131,11 +132,11 @@ function Header() {
           id="nav"
           className={(open ? "flex" : "hidden") + " xl:flex items-center gap-6"}
         >
-          {[0, 1, 8, 45, 2, 5].map((i) => (
+          {[0, 1, 8, 45, 71, 2, 5].map((i) => (
             <a
               key={pages[i][0]}
               href={link(i)}
-              aria-current={current === i || (i === 8 && currentPath.startsWith("psikoloji-konulari/")) || (i === 45 && currentPath.startsWith("psikoloji-yazilari/")) ? "page" : undefined}
+              aria-current={current === i || (i === 8 && currentPath.startsWith("psikoloji-konulari/")) || (i === 45 && currentPath.startsWith("psikoloji-yazilari/")) || (i === 71 && currentPath.startsWith("arastirmalar-literatur/")) ? "page" : undefined}
             >
               {i === 5 ? "SSS" : pages[i][1]}
             </a>
@@ -315,6 +316,51 @@ function PsychologyPost() {
     </div>
   );
 }
+function ResearchIndex() {
+  return (
+    <div className="research-index">
+      <p className="topics-lead">Bir araştırmanın sonucunu anlamak için neyi, kimlerle ve nasıl incelediğine de bakmak gerekir. Burada psikolojinin farklı alanlarındaki araştırmaların sorularını, bulgularını, yöntemlerini ve sınırlarını kaynaklarıyla birlikte ele alıyoruz.</p>
+      <p className="article-editor-note">Bu incelemeler yayın öncesi editoryal taslaklardır. Tam metin ve bibliyografik doğrulama devam ediyor.</p>
+      <div className="topic-category-grid">
+        {researchReviews.map((review) => (
+          <a className="topic-category-card" key={review.slug} href={"/arastirmalar-literatur/" + review.slug}>
+            <span className="topic-category-label">{review.category}</span>
+            <h2>{review.title}</h2>
+            <p>{review.shortAnswer}</p>
+            <span className="topic-category-link">Araştırmayı incele <ArrowUpRight size={17} aria-hidden="true" /></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+}
+function ResearchDetail() {
+  const review = researchReviews.find((item) => "arastirmalar-literatur/" + item.slug === currentPath);
+  if (!review) return <p>Aradığınız inceleme bulunamadı.</p>;
+  const related = review.relatedPosts.map((slug) => psychologyPosts.find((post) => post.slug === slug)).filter((post) => post !== undefined);
+  return (
+    <div className="psychology-article research-detail">
+      <nav aria-label="İçerik yolu" className="article-breadcrumbs"><a href="/arastirmalar-literatur">Araştırmalar & Literatür</a><span aria-hidden="true">/</span><span>{review.category}</span></nav>
+      <p className="article-lead">{review.intro}</p>
+      <section aria-labelledby="arastirma-sorusu"><h2 id="arastirma-sorusu">Araştırmanın sorusu ve kısa yanıt</h2><p><strong>{review.title}</strong></p><p>{review.shortAnswer}</p></section>
+      <nav aria-label="Araştırmanın içindekiler" className="article-toc">
+        <h2>Bu incelemede</h2>
+        <ul>
+          {[["arastirma-sorusu","Araştırma sorusu ve kısa yanıt"],["yontem","Yöntem ve örneklem"],["bulgular","Bulgular"],["sinirliliklar","Sınırlılıklar"],["neden-onemli","Neden önemli?"],["kaynak","Orijinal yayın"],["ilgili-okumalar","İlgili okumalar"]].map(([id,label]) => <li key={id}><a href={"#"+id}>{label}</a></li>)}
+        </ul>
+      </nav>
+      <section aria-labelledby="yontem"><h2 id="yontem">Yöntem ve örneklem</h2><dl className="research-facts"><dt>Yayın türü ve yöntem</dt><dd>{review.method}</dd><dt>Örneklem</dt><dd>{review.sample}</dd><dt>İncelenen kavramlar</dt><dd>{review.concepts}</dd></dl></section>
+      <section aria-labelledby="bulgular"><h2 id="bulgular">Temel bulgular</h2><p>{review.findings}</p></section>
+      <section aria-labelledby="sinirliliklar"><h2 id="sinirliliklar">Sınırlılıklar ve yorum sınırı</h2><p>{review.limitations}</p></section>
+      <section aria-labelledby="neden-onemli"><h2 id="neden-onemli">Neden dikkate değer?</h2><p>{review.why}</p></section>
+      <section aria-labelledby="kaynak"><h2 id="kaynak">Orijinal yayın</h2><p>{review.citation}</p><a className="more" href={review.doi} target="_blank" rel="noopener noreferrer">DOI ve kaynak sayfası <ArrowUpRight size={16} aria-hidden="true" /></a></section>
+      <section aria-labelledby="ilgili-okumalar"><h2 id="ilgili-okumalar">İlgili okumalar</h2><div className="article-related">
+        {related.map((post) => <a key={post.slug} href={"/psikoloji-yazilari/"+post.slug}><strong>{post.title}</strong><span>Yazıyı oku <ArrowUpRight size={16} aria-hidden="true" /></span></a>)}
+      </div></section>
+      <p className="article-editor-note">Bu içerik araştırma özetleri esas alınarak hazırlanmış bir editoryal taslaktır. Tam metin, APA künyesi ve iddia-kaynak eşleşmesi yayın öncesinde yeniden kontrol edilecektir. Kişisel tanı veya terapi önerisi değildir.</p>
+    </div>
+  );
+}
 function Rows({ items }: { items: string[][] }) {
   return (
     <>
@@ -434,6 +480,8 @@ function Home() {
   );
 }
 function Content() {
+  if (currentPath.startsWith("arastirmalar-literatur/")) return <ResearchDetail />;
+  if (currentPath === "arastirmalar-literatur") return <ResearchIndex />;
   if (currentPath.startsWith("psikoloji-yazilari/")) return <PsychologyPost />;
   if (currentPath === "psikoloji-yazilari") return <PsychologyPostsIndex />;
   if (currentPath.split("/").length === 3 && currentPath.startsWith("psikoloji-konulari/")) return <PsychologyArticle />;
